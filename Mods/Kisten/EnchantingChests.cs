@@ -166,6 +166,19 @@ internal static class EnchantingChests
 	/// <summary>EpicLoot zählt Kosten: Menge in den Kisten (wie V+ beim Craften: passende Weltstufe, ohne rot fixierte).</summary>
 	private static int Count(string sharedName)
 	{
+		KeepOne.Plugin.TableScope++; // „ein Stück bleibt“ mit dem Schalter für den Verzaubertisch
+		try
+		{
+			return CountChests(sharedName);
+		}
+		finally
+		{
+			KeepOne.Plugin.TableScope--;
+		}
+	}
+
+	private static int CountChests(string sharedName)
+	{
 		MonoBehaviour? table = CurrentTable();
 		if (table == null || string.IsNullOrEmpty(sharedName))
 		{
@@ -181,6 +194,19 @@ internal static class EnchantingChests
 
 	/// <summary>EpicLoot bezahlt: was Inventar und Tischlager nicht hatten, aus den Kisten (V+s Entnahme, gleiche Sperren).</summary>
 	private static int Remove(string sharedName, int amount)
+	{
+		KeepOne.Plugin.TableScope++;
+		try
+		{
+			return RemoveFromChests(sharedName, amount);
+		}
+		finally
+		{
+			KeepOne.Plugin.TableScope--;
+		}
+	}
+
+	private static int RemoveFromChests(string sharedName, int amount)
 	{
 		MonoBehaviour? table = CurrentTable();
 		if (table == null || amount <= 0 || string.IsNullOrEmpty(sharedName))

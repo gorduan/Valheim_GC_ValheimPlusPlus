@@ -1,0 +1,9 @@
+# GC_Kisten - English. Adds to the menu texts from the core (vpp.menu).
+vpp_t_keepone_name: "One stays in the chest"
+vpp_t_keepone_desc: "When ValheimPlus takes from chests (crafting, fires, smelters, cooking stations, fermenters, enchanting table, input and output chests), one of each kind stays in the chest, for sorting and stack all."
+vpp_t_keepone_craft_name: "… when crafting and building"
+vpp_t_keepone_craft_desc: "Also when you craft or build from chests (ValheimPlus craft from chest)."
+vpp_t_keepone_machines_name: "… for machines"
+vpp_t_keepone_machines_desc: "Also when fires, smelters, cooking stations, fermenters and shield generators refill from chests, through input and output chests too."
+vpp_t_keepone_table_name: "… at the enchanting table"
+vpp_t_keepone_table_desc: "Also when the EpicLoot enchanting table pays from chests."

@@ -1,0 +1,9 @@
+# GC_Kisten - Deutsch. Ergänzt die Menütexte aus dem Kern (vpp.menu).
+vpp_t_keepone_name: "Ein Stück bleibt in der Kiste"
+vpp_t_keepone_desc: "Nimmt ValheimPlus etwas aus Kisten (Herstellen, Feuer, Schmelze, Kochstelle, Gärbottich, Verzaubertisch, Ein- und Ausgangskisten), bleibt von jeder Sorte ein Stück in der Kiste, fürs Sortieren und Stapel ablegen."
+vpp_t_keepone_craft_name: "… beim Herstellen und Bauen"
+vpp_t_keepone_craft_desc: "Auch wenn du aus Kisten herstellst oder baust (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… bei Maschinen"
+vpp_t_keepone_machines_desc: "Auch wenn Feuer, Schmelzen, Kochstelle, Gärbottich und Schildgenerator aus Kisten nachfüllen, auch über Ein- und Ausgangskisten."
+vpp_t_keepone_table_name: "… am Verzaubertisch"
+vpp_t_keepone_table_desc: "Auch wenn der EpicLoot-Verzaubertisch aus Kisten bezahlt."

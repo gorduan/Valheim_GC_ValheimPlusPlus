@@ -45,5 +45,10 @@
     "title": "EpicLoot-Verzaubertisch aus Kisten",
     "short": "Server-Regel: Der EpicLoot-Verzaubertisch darf Kosten auch aus Kisten bezahlen.",
     "body": "Zurzeit {gc_kisten_stationchests_table}. Wie das abläuft, steht unter [[gc.kisten.table]]. Es braucht EpicLoot und ValheimPlus, die eingeschalteten [[gc.kisten.stationchests|Ein- und Ausgangskisten]] und die Mod auch auf dem Server; die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Ein Stück bleibt in der Kiste",
+    "short": "Server-Regel: Nimmt ValheimPlus etwas aus Kisten, bleibt von jeder Sorte ein Stück darin.",
+    "body": "Zurzeit {gc_kisten_keepone}. Beim Herstellen aus Kisten, beim Nachfüllen von Feuer, Schmelze, Kochstelle, Gärbottich und Schildgenerator, am EpicLoot-Verzaubertisch und über [[gc.kisten.stationchests|Ein- und Ausgangskisten]] bleibt von jeder Sorte ein Stück in jeder Kiste. So weiß die Kiste weiter, was in sie gehört, und Stapel ablegen und Sortieren legen diese Sorte wieder dorthin. Das letzte Stück zählt beim Herstellen nicht mit. Liegt ein rot [[gc.schloesser.itemlock|fixiertes]] Stück der Sorte in der Kiste, darf der Rest weg. Was du selbst herausnimmst und „Alles nehmen“ sind nicht betroffen. Wann die Regel greift, stellst du darunter ein: beim Herstellen und Bauen, bei Maschinen, am Verzaubertisch. Es braucht ValheimPlus; die Einstellungen sind [[gc.serverrules|Server-Regeln]]."
   }
 }

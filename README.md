@@ -2,7 +2,7 @@
 
 Extends ValheimPlus: item and chest locks, linked chests, chests that feed smelters, auto-stack for armor and EpicLoot items. Also tree regrowth and less hunger at base. More on GitHub. Gorduan Community (GC). Free to use, modify, re-upload (MIT).
 
-Version 1.6.0 · Author: Gorduan · License: MIT
+Version 1.7.0 · Author: Gorduan · License: MIT
 
 ## Included mods
 

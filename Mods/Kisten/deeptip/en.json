@@ -45,5 +45,10 @@
     "title": "EpicLoot enchanting table from chests",
     "short": "Server rule: the EpicLoot enchanting table may also pay costs from chests.",
     "body": "Currently {gc_kisten_stationchests_table}. How it works is described under [[gc.kisten.table]]. It needs EpicLoot and ValheimPlus, the [[gc.kisten.stationchests|input and output chests]] switched on and the mod on the server too; the setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "One stays in the chest",
+    "short": "Server rule: when ValheimPlus takes from chests, one of each kind stays inside.",
+    "body": "Currently {gc_kisten_keepone}. When crafting from chests, refuelling fires, smelters, cooking stations, fermenters and shield generators, at the EpicLoot enchanting table and through [[gc.kisten.stationchests|input and output chests]], one of each kind stays in every chest. That way the chest still knows what belongs in it, and stack all and sorting put that kind back there. The last one does not count for crafting. If a red [[gc.schloesser.itemlock|locked]] item of the kind lies in the chest, the rest may go. What you take out yourself and “take all” are not affected. When the rule applies is set below it: when crafting and building, for machines, at the enchanting table. It needs ValheimPlus; the settings are [[gc.serverrules|server rules]]."
   }
 }
