@@ -1,0 +1,51 @@
+{
+  "$locale": "lv",
+  "gc.schloesser": {
+    "title": "Slēdzenes",
+    "short": "Baltā un sarkanā slēdzene mantām un slēdzene, kas notur kastes tālāk no ValheimPlus automātikas.",
+    "body": "Modifikācija pievieno divas funkcijas: [[gc.schloesser.itemlock|mantu slēdzenes]] ar [[gc.schloesser.white|balto]] un [[gc.schloesser.red|sarkano slēdzeni]] un [[gc.schloesser.chestlock|kastes slēdzeni pret automātiku]]. Ar EpicLoot slēdzenes aizsargā arī pie [[gc.schloesser.epicloot|aizburtā galda]].\n\nTā pieder pie pakotnes **ValheimPlusPlus** ([[gc.kern.stufe|pakāpe]] 2 “Vanilla”). Mantu slēdzenes darbojas, ja modifikācija ir tikai pie tevis, kastes slēdzenei tā vajadzīga arī serverī; ja serverī modifikācija ir, tā vajadzīga visiem spēlētājiem. Iestati to [[gc.option|izvēlnē GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Fiksēt mantas",
+    "short": "Alt+kreisais klikšķis uzliek mantai balto slēdzeni, Alt+labais klikšķis sarkano.",
+    "body": "Turi slēdzenes taustiņu (pašlaik {gc_schloesser_itemlock_key}) un noklikšķini uz mantas: kreisais klikšķis uzliek vai noņem [[gc.schloesser.white|balto slēdzeni]], labais klikšķis [[gc.schloesser.red|sarkano]]. Tas darbojas tavā inventārā un atvērtās kastēs, kravas ratos un kuģos; slēdzenes ikona vietas stūrī un rinda norādē to parāda.\n\nFiksētās mantas paliek savā vietā: kaudzēšana un “Paņemt visu” tās neskar, un pēc nāves tās atgriežas [[gc.schloesser.itemlock_grave|savā vietā]]. Slēdzene saglabājas, saglabājot, nometot, paceļot un uzlabojot. Ar EpicLoot tā aizsargā arī pie [[gc.schloesser.epicloot|aizburtā galda]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Baltā slēdzene",
+    "short": "Manta paliek savā vietā: netiek noglabāta vai kārtota un pēc nāves atgriežas.",
+    "body": "Ar balto slēdzeni fiksēta manta kaudzējot nenonāk kastēs (kaudžu novietošana, E turēšana, ValheimPlus automātiskā kaudzēšana) un paliek vietā, izmantojot “Paņemt visu” no kastēm un transportlīdzekļiem. Kārtošana un iznīcināšana to neskar, un, iztukšojot savu kapakmeni, tā nonāk [[gc.schloesser.itemlock_grave|savā vecajā vietā]].\n\nAmatniecība un būvniecība to drīkst izlietot; ja tas nekad nedrīkst notikt, izmanto [[gc.schloesser.red|sarkano slēdzeni]]. Pēc noklusējuma jaunas viena veida mantas nonāk baltajā kaudzē. Pie EpicLoot aizburtā galda tā ir [[gc.schloesser.epicloot|aizsargāta]], bet drīkst tur maksāt izmaksas.",
+    "aliases": [
+      "Baltā slēdzene"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Sarkanā slēdzene",
+    "short": "Kā baltā slēdzene, un arī amatniecība, uzlabošana un būvniecība mantu neizlieto nekad, pat ne no kastēm.",
+    "body": "Ar sarkano slēdzeni fiksēta manta netiek ieskaitīta amatniecībā, uzlabošanā un būvniecībā, arī ne caur ValheimPlus “Craft from Chest”, un daudzuma attēlojums to izlaiž. ValheimPlus iekārtas, piemēram, kausētavas, krāsnis vai ugunskuri, to no kastēm neņem. Pārējais ir kā ar [[gc.schloesser.white|balto slēdzeni]].\n\nPēc noklusējuma jaunas viena veida mantas saņem savu kaudzi; ja tās tomēr nonāk sarkanajā kaudzē, tās arī tiek fiksētas. Pie EpicLoot aizburtā galda sarkanās mantas [[gc.schloesser.epicloot|nekad nemaksā]].",
+    "aliases": [
+      "Sarkanā slēdzene"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Slēdzenes pie aizburtā galda",
+    "short": "Ar EpicLoot mantas ar slēdzeni netiek piedāvātas upurēšanai, burvestību noņemšanai, identificēšanai vai kā rūnu avots.",
+    "body": "Katrs EpicLoot aizburtā galda logs, kas izlieto mantu vai kaut ko no tās paņem, izlaiž mantas ar [[gc.schloesser.white|balto]] vai [[gc.schloesser.red|sarkano slēdzeni]]: upurēšanu, burvestību noņemšanu, identificēšanu, rūnas izņemšanu, kā arī rūnas un komplekta rūnas kā avotu. Fiksētas mantas apburšana un pastiprināšana paliek atļauta, jo manta tiek mainīta, nevis izlietota.\n\nMaksāšanai ir tāds pats noteikums kā amatniecībai: baltās mantas drīkst segt izmaksas, sarkanās nekad. Bez EpicLoot nekas nemainās."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Pēc nāves atpakaļ savā vietā",
+    "short": "Iztukšojot savu kapakmeni, visas mantas atgriežas savā vecajā vietā.",
+    "body": "Tas attiecas arī uz hotbar joslu (1–8). Ja šajā vietā jau atrodas kaut kas cits, tas pārvietojas uz brīvu vietu, ja iespējams, ārpus hotbar joslas. Ja brīvas nav, fiksētās mantas apmainās vietām, un izkustinātā manta paliek kapakmenī; nefiksētas mantas tad neko neizkustina. Uzvilktās mantas un uzdevumu mantas šādi kapakmenī nenonāk nekad. Ziņojums nosauc, cik mantu atgriezās un cik tika pārkārtotas; kas vairs neietilpst inventārā, paliek kapakmenī kā vanilla spēlē."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Slēgt kastes automātikai",
+    "short": "Alt+L slēdz kasti ValheimPlus iekārtām, amatniecībai no kastēm un automātiskajai kaudzēšanai.",
+    "body": "Paskaties uz uzbūvētu kasti un nospied Alt+L (regulējams): tā tiek slēgta automātikai, un otrs nospiediens to atbrīvo. ValheimPlus tad no tās neņem ne degvielu, ne rūdu, neliek tajā produktus un neizmanto to Craft from Chest un automātiskajai kaudzēšanai; arī GC modifikācijas to neskar. Kastes uzvedes teksts rāda “Slēgts automātikai”.\n\nSlēdzene ir [[gc.serverrules|servera noteikums]], un tai modifikācija vajadzīga arī serverī; izvēlnē tā ir redzama tikai ar ValheimPlus.",
+    "aliases": [
+      "Automātikas slēdzene",
+      "Slēgts automātikai"
+    ]
+  }
+}

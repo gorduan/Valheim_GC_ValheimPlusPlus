@@ -1,0 +1,32 @@
+{
+  "$locale": "pt-br",
+  "gc.baeume": {
+    "title": "Árvores se regeneram",
+    "short": "Cepos de árvore voltam a ser uma árvore após o tempo de crescimento de uma muda.",
+    "body": "O mod faz as árvores derrubadas [[gc.baeume.treeregrow|voltarem a crescer]]: após o tempo de espera, o cepo se transforma de novo na mesma árvore. Ele faz parte do pacote **ValheimPlusPlus** ([[gc.kern.stufe|nível]] 4 “GC leve”), e o servidor e todos os jogadores precisam dele.\n\nO interruptor e os tempos de espera são [[gc.serverrules|regras do servidor]]; apenas o [[gc.baeume.treeregrowhover|tempo restante nos cepos]] fica por sua conta.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Árvores voltam a crescer",
+    "short": "Cepos voltam a ser a mesma árvore após o tempo de crescimento da muda dela.",
+    "body": "Quando uma árvore é derrubada, seu cepo lembra qual árvore estava ali e a faz reaparecer com uma animação de crescimento após o tempo de espera. O tempo de espera é o da muda correspondente no jogo; árvores sem muda, por exemplo no [[valheim.biome.swamp|Pântano]] ou nas [[valheim.biome.ashlands|Terras Cinzentas]], precisam de {gc_baeume_treeregrow_fallback}, e um [[gc.baeume.treeregrow_override|tempo de espera fixo]] substitui ambos. O tempo corre no tempo do jogo e fica guardado no cepo, mesmo após reinicializações.\n\nSe você remover o cepo ou construir algo diretamente sobre ele, nada volta a crescer. Cepos da geração do mundo continuam sendo cepos."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Tempo de espera fixo",
+    "short": "0 usa o tempo de crescimento da muda; acima de 0, esse tempo de jogo vale para todas as árvores.",
+    "body": "Atualmente {gc_baeume_treeregrow_override}. Em 0, cada cepo espera tanto quanto a muda da sua árvore; se outro mod alterar esse tempo, o valor dele vale. Acima de 0, o tempo vale para todas as árvores, inclusive as sem muda; um dia de Valheim dura 30 minutos. Os tempos fixos variam conforme a [[gc.baeume.treeregrow_spread|variação aleatória]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Variação aleatória",
+    "short": "Varia os tempos de espera fixos para que nem todas as árvores voltem a crescer ao mesmo tempo.",
+    "body": "Atualmente {gc_baeume_treeregrow_spread}; 0,25 significa mais ou menos 25%. Vale para o [[gc.baeume.treeregrow_override|tempo de espera fixo]] e para o tempo sem muda, pois os tempos das mudas já têm sua própria faixa."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Tempo restante nos cepos",
+    "short": "O texto ao passar o mouse sobre um cepo mostra quando a árvore volta a crescer.",
+    "body": "Ao olhar para um cepo, o estado dele aparece como nas plantas: o tempo restante, “volta a crescer a qualquer momento” ou “bloqueado por uma peça de construção”. Cepos que não [[gc.baeume.treeregrow|voltam a crescer]] não mostram nada disso. Essa exibição é uma configuração sua."
+  }
+}

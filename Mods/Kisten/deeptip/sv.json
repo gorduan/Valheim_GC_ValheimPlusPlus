@@ -1,0 +1,72 @@
+{
+  "$locale": "sv",
+  "gc.kisten": {
+    "title": "Länkade kistor och byggnadsmeny",
+    "short": "Länkade kistor visar sitt innehåll tillsammans; byggnadsmenyn visar smältugnar med mera och väljer kistor åt ValheimPlus.",
+    "body": "Modden lägger till tre funktioner:\n- [[gc.kisten.linked]]: flera kistor som ett stort lager\n- [[gc.kisten.stationmenu]]: se, ta tillbaka och fylla på innehållet i smältugnar med mera\n- [[gc.kisten.stationchests]] för ValheimPlus, plus [[gc.kisten.table|förtrollningsbordet från kistor]]\n\nDen tillhör paketet **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”). Alla tre funktionerna är [[gc.serverrules|serverregler]] och kräver modden på servern också, vilket alltid är fallet i din egen värld; om servern har modden behöver alla spelare den.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Länkade kistor",
+    "short": "Alt+K länkar kistor till en huvudkista; öppna en av dem så ser du innehållet i alla.",
+    "body": "Titta på en kista och tryck Alt+K (går att ändra): den blir [[gc.kisten.mainchest|huvudkistan]]. Tryck sedan på samma tangent på varje kista som ska ansluta; trycker du på en länkad kista igen tas den kistan bort. När du öppnar en kista i gruppen visar fönstret platserna i alla kistor under varandra, och du kan ta, lägga in, sortera och [[gc.schloesser.itemlock|låsa]] var som helst.\n\nVarje kista behåller sina egna föremål, även om modden skulle saknas; en kista som någon annan har öppen saknas i vyn. Länkade kistor är en [[gc.serverrules|serverregel]].",
+    "aliases": [
+      "Länkade kistor",
+      "länkad kista",
+      "Länka kistor"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Huvudkista",
+    "short": "Kistan som andra kistor kopplas till; dess platser kommer först i den gemensamma vyn.",
+    "body": "Varje grupp av [[gc.kisten.linked|länkade kistor]] har exakt en huvudkista, och en huvudkista kan inte själv kopplas till en annan. Bara byggda kistor med samma slags ägande (offentliga eller privata) som du har åtkomst till, inom samma gårdsvakter och högst {gc_kisten_linked_distance} från huvudkistan, kan länkas.\n\nHåll Alt och titta på en kista för att lysa upp dess grupp: huvudkistan orange, de andra gröna. Texten när du pekar på den anger antalet länkade kistor.",
+    "aliases": [
+      "Huvudkista"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Byggnadsmeny",
+    "short": "Skift+E vid smältugnar med mera: se innehållet, ta tillbaka malm och bränsle, lägg in allt.",
+    "body": "Använd en produktionsbyggnad som en smältugn, ett smältverk, en kolmila, en väderkvarn, en spinnrock eller ett eterraffinaderi med Skift+E: menyn visar kön och bränslet, du tar ut råvaror, bränsle eller produkter som väntar där, och ”Lägg till allt” fyller på från ditt inventarium. Vid bikupor, fågelbon och savtappar visar den nivån och skördar; bara E fungerar som vanligt överallt.\n\nMed ValheimPlus väljer du också [[gc.kisten.stationchests|ingångs- och utgångskistor]] här, och vid EpicLoots förtrollningsbord kistorna för dess [[gc.kisten.table|material]]. Menyn är en [[gc.serverrules|serverregel]].",
+    "aliases": [
+      "Byggnadsmeny",
+      "Innehåll och kistor"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Ingångs- och utgångskistor",
+    "short": "Kistor per byggnad för ValheimPlus-automatisering: varifrån den fylls på och vart dess avkastning går.",
+    "body": "I [[gc.kisten.stationmenu|byggnadsmenyn]] väljer du [[gc.kisten.inputchests|ingångskistor]] per råvara och för bränslet i smältugnar med mera, plus utgångskistor för produkterna; bikupor, fågelbon och savtappar har bara utgångskistor. Utan en tilldelning använder ValheimPlus varje kista inom räckhåll som förut.\n\nOm du vill lyser tilldelade kistor medan menyn är öppen: ingångar gröna, utgångar röda, båda blå. Funktionen kräver ValheimPlus och är en [[gc.serverrules|serverregel]]; med den kan även EpicLoots [[gc.kisten.table|förtrollningsbord från kistor]] betala."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Ingångskistor",
+    "short": "Kistor som en byggnad eller förtrollningsbordet tar sitt material från, i stället för alla kistor runt omkring.",
+    "body": "Om en råvara eller bränslet i en byggnad har ingångskistor tar ValheimPlus-automatiseringen det bara från dem; det som saknar tilldelning kommer fortfarande från varje kista inom räckhåll. EpicLoots förtrollningsbord har en uppsättning ingångskistor för allt [[gc.kisten.table|material]].\n\nKlicka på ”Välj” i [[gc.kisten.stationmenu|byggnadsmenyn]] och sedan på kistan; ett högerklick avbryter. Kistan måste vara offentlig, inom samma gårdsvakter som byggnaden och högst {gc_kisten_stationchests_distance} bort; en [[gc.kisten.linked|länkad kista]] tar med hela sin grupp. Kistor som är [[gc.schloesser.chestlock|låsta]] med Alt+L räknas aldrig.",
+    "aliases": [
+      "Ingångskistor",
+      "ingångskista"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Förtrollningsbord från kistor",
+    "short": "EpicLoots förtrollningsbord betalar kostnader först från ditt inventarium, sedan från kistor.",
+    "body": "Om ditt inventarium saknar material, mynt eller runor vid EpicLoots förtrollningsbord betalar bordet resten från kistor. Utan en tilldelning använder det, som ValheimPlus tillverkning (Craft from Chest), varje kista inom dess räckhåll och enligt dess inställningar; om Craft from Chest är av stannar det vid ditt inventarium. Om du väljer [[gc.kisten.inputchests|ingångskistor]] med Skift+E vid bordet betalar det bara från dem, även med Craft from Chest av.\n\nKistor som är [[gc.schloesser.chestlock|låsta]] med Alt+L och [[gc.schloesser.red|rödlåsta]] föremål betalar aldrig. Föremål i kistor visas inte i listorna för offer eller förtrollning; de betalar bara kostnader.",
+    "aliases": [
+      "Material för förtrollningsbordet"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoots förtrollningsbord från kistor",
+    "short": "Serverregel: EpicLoots förtrollningsbord får också betala kostnader från kistor.",
+    "body": "Just nu {gc_kisten_stationchests_table}. Hur det fungerar beskrivs under [[gc.kisten.table]]. Det kräver EpicLoot och ValheimPlus, att [[gc.kisten.stationchests|ingångs- och utgångskistor]] är påslagna och modden på servern också; inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Ett stannar kvar i kistan",
+    "short": "Serverregel: när ValheimPlus tar från kistor stannar ett av varje slag kvar inuti.",
+    "body": "Just nu {gc_kisten_keepone}. Vid tillverkning från kistor, påfyllning av eldar, smältugnar, grillställ, jästunnor och sköldgeneratorer, vid EpicLoots förtrollningsbord och genom [[gc.kisten.stationchests|ingångs- och utgångskistor]] stannar ett av varje slag kvar i varje kista. På så sätt vet kistan fortfarande vad som hör hemma i den, och stapla allt och sortering lägger tillbaka slaget där. Det sista räknas inte för tillverkning. Om ett rött [[gc.schloesser.itemlock|låst]] föremål av slaget ligger i kistan får resten gå. Det du tar ut själv och ”ta allt” påverkas inte. När regeln gäller ställs in under den: vid tillverkning och byggande, för maskiner, vid förtrollningsbordet. Den kräver ValheimPlus; inställningarna är [[gc.serverrules|serverregler]]."
+  }
+}

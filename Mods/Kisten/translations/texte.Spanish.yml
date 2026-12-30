@@ -1,0 +1,9 @@
+# texte.Spanish.yml - Spanish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Una unidad se queda en el cofre"
+vpp_t_keepone_desc: "Cuando ValheimPlus saca algo de cofres (elaboración, fuegos, hornos de fundición, estaciones de cocina, fermentadores, mesa de encantamientos, cofres de entrada y salida), de cada clase se queda una unidad en el cofre, para ordenar y colocar montones."
+vpp_t_keepone_craft_name: "… al elaborar y construir"
+vpp_t_keepone_craft_desc: "También cuando elaboras o construyes desde cofres (Craft from Chest de ValheimPlus)."
+vpp_t_keepone_machines_name: "… en máquinas"
+vpp_t_keepone_machines_desc: "También cuando fuegos, hornos de fundición, estaciones de cocina, fermentadores y generadores de escudo se rellenan desde cofres, también a través de cofres de entrada y salida."
+vpp_t_keepone_table_name: "… en la mesa de encantamientos"
+vpp_t_keepone_table_desc: "También cuando la mesa de encantamientos de EpicLoot paga desde cofres."

@@ -30,8 +30,8 @@
   },
   "gc.schloesser.itemlock_grave": {
     "title": "Nach dem Tod auf den alten Platz",
-    "short": "Beim Leeren des eigenen Grabsteins kehren fixierte Items auf ihren Platz zurück.",
-    "body": "Liegt auf dem Platz eines fixierten Items schon etwas anderes, rückt es auf einen freien Platz; ist keiner frei, tauschen beide, und das verdrängte Item bleibt im Grabstein. Angelegte Items und Quest-Items wandern dabei nie in den Grabstein. Eine Meldung nennt, wie viele Items zurückkamen und wie viele umgeräumt wurden; was nicht mehr ins Inventar passt, bleibt wie in Vanilla im Grabstein."
+    "short": "Beim Leeren des eigenen Grabsteins kehren alle Items auf ihren alten Platz zurück.",
+    "body": "Das gilt auch für die Hauptleiste (1–8). Liegt auf dem Platz schon etwas anderes, rückt es auf einen freien Platz, möglichst nicht in die Hauptleiste. Ist keiner frei, tauschen fixierte Items den Platz, und das verdrängte Item bleibt im Grabstein; nicht fixierte Items verdrängen dann nichts. Angelegte Items und Quest-Items wandern dabei nie in den Grabstein. Eine Meldung nennt, wie viele Items zurückkamen und wie viele umgeräumt wurden; was nicht mehr ins Inventar passt, bleibt wie in Vanilla im Grabstein."
   },
   "gc.schloesser.chestlock": {
     "title": "Kisten für Automatik sperren",

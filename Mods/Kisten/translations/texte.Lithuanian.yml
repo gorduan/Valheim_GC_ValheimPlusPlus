@@ -1,0 +1,9 @@
+# texte.Lithuanian.yml - Lithuanian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Vienas lieka skrynioje"
+vpp_t_keepone_desc: "Kai ValheimPlus ima daiktus iš skrynių (gamyba, ugnis, lydyklos, maisto gaminimo stotys, rauginimo statinės, užkeikimų stalas, įvesties ir išvesties skrynios), skrynioje lieka po vieną kiekvienos rūšies, kad veiktų rūšiavimas ir krūvų sudėjimas."
+vpp_t_keepone_craft_name: "… gaminant ir statant"
+vpp_t_keepone_craft_desc: "Taip pat kai gaminate ar statote iš skrynių (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… mašinoms"
+vpp_t_keepone_machines_desc: "Taip pat kai ugnys, lydyklos, maisto gaminimo stotys, rauginimo statinės ir skydų generatoriai pasipildo iš skrynių, taip pat per įvesties ir išvesties skrynias."
+vpp_t_keepone_table_name: "… prie užkeikimų stalo"
+vpp_t_keepone_table_desc: "Taip pat kai EpicLoot užkeikimų stalas moka iš skrynių."

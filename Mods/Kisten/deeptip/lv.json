@@ -1,0 +1,72 @@
+{
+  "$locale": "lv",
+  "gc.kisten": {
+    "title": "Savienotās kastes un ēku izvēlne",
+    "short": "Savienotās kastes rāda saturu kopā; ēku izvēlne rāda kausētavas un citu un izvēlas kastes ValheimPlus.",
+    "body": "Modifikācija pievieno trīs funkcijas:\n- [[gc.kisten.linked|Savienotās kastes]]: vairākas kastes kā viena liela glabātuve\n- [[gc.kisten.stationmenu|Ēku izvēlne]]: redzēt, paņemt atpakaļ un iepildīt kausētavu un citu saturu\n- [[gc.kisten.stationchests|Ieejas un izejas kastes]] priekš ValheimPlus, kā arī [[gc.kisten.table|aizburtā galds no kastēm]]\n\nTā pieder pie pakotnes **ValheimPlusPlus** ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”). Visas trīs funkcijas ir [[gc.serverrules|servera noteikumi]], un tām modifikācija vajadzīga arī serverī, savā pasaulē tas vienmēr tā ir; ja serverī modifikācija ir, tā vajadzīga visiem spēlētājiem.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Savienotās kastes",
+    "short": "Alt+K savieno kastes ar galveno kasti; atverot vienu no tām, tu redzi visu saturu.",
+    "body": "Paskaties uz kasti un nospied Alt+K (regulējams): tā kļūst par [[gc.kisten.mainchest|galveno kasti]]. Pēc tam nospied to pašu taustiņu uz katras kastes, kurai jāpievienojas; vēl viens nospiediens uz savienotas kastes to atkal atvieno. Kad atver kādu grupas kasti, logs rāda visu kastu vietas vienu zem otras, un tu vari jebkur ņemt, likt, kārtot un [[gc.schloesser.itemlock|fiksēt]].\n\nKatra kaste patur savas mantas, pat ja modifikācijas kādreiz nav; kaste, ko tobrīd kāds cits ir atvēris, skatā nav redzama. Savienotās kastes ir [[gc.serverrules|servera noteikums]].",
+    "aliases": [
+      "Savienotās kastes",
+      "savienotā kaste",
+      "Savienot kastes"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Galvenā kaste",
+    "short": "Kaste, kurai pievieno citas kastes; tās vietas kopīgajā skatā ir pirmās.",
+    "body": "Katrai [[gc.kisten.linked|savienoto kastu]] grupai ir tieši viena galvenā kaste, un galveno kasti nevar pievienot citai. Savienot var tikai uzbūvētas kastes ar vienādu privātumu (publiskas vai privātas), uz kurām tev ir piekļuve, tajos pašos sargakmeņos un ne tālāk kā {gc_kisten_linked_distance} no galvenās kastes.\n\nTurot Alt un skatoties uz kasti, iedegas tās grupa: galvenā kaste oranža, pārējās zaļas. Uzvedes teksts nosauc savienoto kastu skaitu.",
+    "aliases": [
+      "Galvenā kaste"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Ēku izvēlne",
+    "short": "Shift+E pie kausētavām un citām: redzēt saturu, paņemt atpakaļ rūdu un degvielu, iepildīt visu.",
+    "body": "Izmanto ražošanas ēku, piemēram, metāla kausētavu, domnas krāsni, ogļu cepli, vējdzirnavas, vērpjamo ratiņu vai Eitr rafinētavu, ar Shift+E: izvēlne rāda rindu un degvielu, tu izņem tur gaidošās izejvielas, degvielu vai produktus, un ar “Pievienot visu” to papildini no sava inventāra. Pie strupiem, putnu ligzdām un sulas ekstraktoriem tā rāda piepildījumu un novāc ražu; tikai E visur darbojas kā parasti.\n\nAr ValheimPlus šeit izvēlies arī [[gc.kisten.stationchests|ieejas un izejas kastes]], bet pie EpicLoot aizburtā galda kastes tā [[gc.kisten.table|materiālam]]. Izvēlne ir [[gc.serverrules|servera noteikums]].",
+    "aliases": [
+      "Ēku izvēlne",
+      "Saturs un kastes"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Ieejas un izejas kastes",
+    "short": "Katrai ēkai kastes ValheimPlus automātikai: no kurām tā tiek papildināta un kurp iet raža.",
+    "body": "[[gc.kisten.stationmenu|Ēku izvēlnē]] kausētavām un citām tu izvēlies [[gc.kisten.inputchests|ieejas kastes]] katrai izejvielai un degvielai, kā arī izejas kastes produktiem; strupiem, putnu ligzdām un sulas ekstraktoriem ir tikai izejas kastes. Bez piešķiršanas ValheimPlus kā līdz šim izmanto visas kastes sasniedzamībā.\n\nPiešķirtās kastes, ja vēlies, spīd, kamēr izvēlne ir atvērta: ieeja zaļa, izeja sarkana, abas zilas. Funkcijai vajadzīgs ValheimPlus, un tā ir [[gc.serverrules|servera noteikums]]; ar to arī EpicLoot [[gc.kisten.table|aizburtā galds no kastēm]] var maksāt."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Ieejas kastes",
+    "short": "Kastes, no kurām ēka vai aizburtā galds ņem materiālu, nevis no visām kastēm apkārt.",
+    "body": "Ja ēkas izejvielai vai degvielai ir ieejas kastes, ValheimPlus automātika to ņem tikai no tām; kam piešķīruma nav, tas joprojām nāk no visām kastēm sasniedzamībā. EpicLoot aizburtā galdam ir viens ieejas kastu kopums visam [[gc.kisten.table|materiālam]].\n\n[[gc.kisten.stationmenu|Ēku izvēlnē]] noklikšķini uz “Izvēlēties” un tad uz kastes, labais klikšķis atceļ. Kastei jābūt publiskai, tajos pašos sargakmeņos kā ēkai un ne tālāk kā {gc_kisten_stationchests_distance}; [[gc.kisten.linked|savienota kaste]] atnes visu savu grupu. Ar Alt+L [[gc.schloesser.chestlock|slēgtas kastes]] netiek ņemtas vērā nekad.",
+    "aliases": [
+      "Ieejas kastes",
+      "Ieejas kaste"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Aizburtā galds no kastēm",
+    "short": "EpicLoot aizburtā galds izmaksas maksā vispirms no inventāra, tad no kastēm.",
+    "body": "Ja tavā inventārā pie EpicLoot aizburtā galda trūkst materiāla, monētu vai rūnu, galds atlikumu samaksā no kastēm. Bez piešķiršanas tas kā ValheimPlus amatniecībā (Craft from Chest) ņem visas kastes tā sasniedzamībā un pēc tā uzstādījumiem; ja Craft from Chest ir atslēgts, paliek tikai inventārs. Ja pie galda ar Shift+E izvēlies [[gc.kisten.inputchests|ieejas kastes]], tas maksā tikai no tām, arī ja Craft from Chest ir atslēgts.\n\nAr Alt+L [[gc.schloesser.chestlock|slēgtas kastes]] un [[gc.schloesser.red|sarkani fiksētas]] mantas nemaksā nekad. Mantas kastēs neparādās upurēšanas vai apburšanas sarakstos, tās tikai sedz izmaksas.",
+    "aliases": [
+      "Materiāls aizburtā galdam"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoot aizburtā galds no kastēm",
+    "short": "Servera noteikums: EpicLoot aizburtā galds drīkst izmaksas maksāt arī no kastēm.",
+    "body": "Pašlaik {gc_kisten_stationchests_table}. Kā tas darbojas, aprakstīts sadaļā [[gc.kisten.table]]. Vajadzīgs EpicLoot un ValheimPlus, ieslēgtas [[gc.kisten.stationchests|ieejas un izejas kastes]] un modifikācija arī serverī; uzstādījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Viens gabals paliek kastē",
+    "short": "Servera noteikums: kad ValheimPlus kaut ko ņem no kastēm, no katra veida viens gabals paliek iekšā.",
+    "body": "Pašlaik {gc_kisten_keepone}. Amatniecībā no kastēm, papildinot ugunskurus, kausētavas, pavārmākslas vietas, fermentētājus un vairogu ģeneratorus, pie EpicLoot aizburtā galda un caur [[gc.kisten.stationchests|ieejas un izejas kastēm]] no katra veida viens gabals paliek katrā kastē. Tā kaste joprojām zina, kas tajā pieder, un kaudžu novietošana un kārtošana šo veidu liek atpakaļ turp. Pēdējais gabals amatniecībā netiek ieskaitīts. Ja kastē atrodas sarkani [[gc.schloesser.itemlock|fiksēts]] šī veida gabals, pārējo drīkst paņemt. Tas, ko tu pats izņem, un “Paņemt visu” netiek skarts. Kad noteikums iedarbojas, iestata zem tā: amatniecībā un būvniecībā, iekārtām, pie aizburtā galda. Vajadzīgs ValheimPlus; uzstādījumi ir [[gc.serverrules|servera noteikumi]]."
+  }
+}

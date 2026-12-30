@@ -1,0 +1,32 @@
+{
+  "$locale": "da",
+  "gc.baeume": {
+    "title": "Træer vokser igen",
+    "short": "Træstubbe vokser igen til et træ efter et skuds vækstid.",
+    "body": "Modden lader fældede træer [[gc.baeume.treeregrow|vokse igen]]: Efter ventetiden bliver stubben til det samme træ igen. Den hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 4 “GC let”), og serveren og alle spillere har brug for den.\n\nKontakten og ventetiderne er [[gc.serverrules|serverregler]]; kun [[gc.baeume.treeregrowhover|den resterende tid på stubbe]] bestemmer du selv.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Træer vokser igen",
+    "short": "Stubbe bliver til det samme træ igen efter vækstiden for dets skud.",
+    "body": "Når et træ fældes, husker stubben, hvilket træ der stod der, og får det til at dukke op igen med en vækstanimation efter ventetiden. Ventetiden er den for det tilsvarende skud i spillet; træer uden skud, f.eks. i [[valheim.biome.swamp|Sumpen]] eller [[valheim.biome.ashlands|Askelandet]], bruger {gc_baeume_treeregrow_fallback}, og en [[gc.baeume.treeregrow_override|fast ventetid]] erstatter begge. Tiden løber i spiltid og gemmes i stubben, også over genstarter.\n\nHvis du fjerner stubben eller bygger noget lige på den, vokser der ikke noget igen. Stubbe fra verdensgenereringen forbliver stubbe."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fast ventetid",
+    "short": "0 bruger skuddets vækstid; over 0 gælder denne spiltid for alle træer.",
+    "body": "Lige nu {gc_baeume_treeregrow_override}. Ved 0 venter hver stub lige så længe som skuddet til dets træ; ændrer en anden mod den tid, gælder dens værdi. Over 0 gælder tiden for alle træer, også dem uden skud; en Valheim-dag varer 30 minutter. Faste tider varierer med den [[gc.baeume.treeregrow_spread|tilfældige spredning]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Tilfældig spredning",
+    "short": "Varierer faste ventetider, så ikke alle træer vokser op igen på én gang.",
+    "body": "Lige nu {gc_baeume_treeregrow_spread}; 0,25 betyder plus/minus 25 %. Den gælder for den [[gc.baeume.treeregrow_override|faste ventetid]] og tiden uden skud, fordi skudtider allerede har deres eget spænd."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Resterende tid på stubbe",
+    "short": "Teksten ved en stub viser, hvornår træet vokser igen.",
+    "body": "Når du ser på en stub, vises dens tilstand som på planter: den resterende tid, “vokser igen når som helst” eller “blokeret af et byggestykke”. Stubbe, der ikke [[gc.baeume.treeregrow|vokser igen]], viser intet af dette. Denne visning er din egen indstilling."
+  }
+}

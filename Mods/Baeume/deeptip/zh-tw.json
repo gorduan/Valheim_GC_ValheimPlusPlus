@@ -1,0 +1,32 @@
+{
+  "$locale": "zh-tw",
+  "gc.baeume": {
+    "title": "樹木會重新生長",
+    "short": "樹樁會在樹苗的生長時間過後，重新長成一棵樹。",
+    "body": "此模組會讓被砍倒的樹木[[gc.baeume.treeregrow|重新長出]]：等待時間過後，樹樁會再次變回同一種樹。它屬於 **ValheimPlusPlus** 套件（[[gc.kern.stufe|等級]] 4「GC 輕量」），伺服器與所有玩家都需要它。\n\n開關與等待時間都是[[gc.serverrules|伺服器規則]]；只有[[gc.baeume.treeregrowhover|樹樁上的剩餘時間]]由你自己決定。",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "樹木重新生長",
+    "short": "樹樁會在其樹苗的生長時間過後，變回同一種樹。",
+    "body": "樹木被砍倒時，它的樹樁會記住原本是哪一種樹，並在等待時間過後，以生長動畫讓它重新出現。等待時間與遊戲中對應樹苗的相同；沒有樹苗的樹木，例如在[[valheim.biome.swamp|沼澤]]或[[valheim.biome.ashlands|灰燼之地]]，需要 {gc_baeume_treeregrow_fallback}，而[[gc.baeume.treeregrow_override|固定等待時間]]會取代兩者。時間以遊戲時間計算，並儲存在樹樁中，重新啟動後也會保留。\n\n如果你移除樹樁，或直接在它上面建造東西，就不會再長出任何東西。世界生成時就有的樹樁則永遠維持樹樁。"
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "固定等待時間",
+    "short": "0 代表使用樹苗的生長時間；大於 0 時，這個遊戲時間適用於所有樹木。",
+    "body": "目前為 {gc_baeume_treeregrow_override}。為 0 時，每個樹樁等待的時間與其樹木的樹苗相同；如果其他模組改變了這個時間，就採用它的值。大於 0 時，這個時間適用於所有樹木，包括沒有樹苗的；Valheim 的一天為 30 分鐘。固定時間會依[[gc.baeume.treeregrow_spread|隨機偏差]]而變動。"
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "隨機偏差",
+    "short": "讓固定的等待時間產生變動，避免所有樹木同時重新生長。",
+    "body": "目前為 {gc_baeume_treeregrow_spread}；0.25 代表正負 25 %。它適用於[[gc.baeume.treeregrow_override|固定等待時間]]以及沒有樹苗時的等待時間，因為樹苗的時間本來就有自己的範圍。"
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "樹樁上的剩餘時間",
+    "short": "樹樁的游標提示文字會顯示樹木何時重新長出。",
+    "body": "當你看著樹樁時，它的狀態會像植物一樣顯示：剩餘時間、「即將重新長出」或「被建材擋住」。不會[[gc.baeume.treeregrow|重新長出]]的樹樁不會顯示這些。這項顯示是你自己的設定。"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "sk",
+  "gc.basisessen": {
+    "title": "Menej hladu v základni (mod)",
+    "short": "Jedlo sa pri pracovnom stole a v oblasti strážneho kameňa míňa pomalšie.",
+    "body": "Mod zabezpečuje [[gc.basisessen.basefood|menej hladu v základni]]: v dosahu pracovného stola alebo aktívneho strážneho kameňa ti jedlo vydrží dlhšie. Patrí do balíka **ValheimPlusPlus** ([[gc.kern.stufe|úroveň]] 4 „GC light“); potrebuje ho server aj všetci hráči a všetky jeho hodnoty sú [[gc.serverrules|pravidlá servera]].\n\nKeďže hru uľahčuje, pridáva do [[gc.kern.bossscale|postupu bossov]] vyrovnanie 1 % za každého porazeného bossa, kým je zapnutý; počíta sa najvyššia hodnota zo všetkých bežiacich modov.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Menej hladu v základni",
+    "short": "Jedlo vydrží dlhšie v dosahu pracovného stola alebo aktívneho strážneho kameňa.",
+    "body": "V stavebnom okruhu [[valheim.station.workbench|pracovného stola]] ti strata hladu klesne o {gc_basisessen_basefood_workbench}, takže tvoje [[valheim.food.food|jedlo]] vydrží dlhšie; v oblasti aktívneho strážneho kameňa klesne o {gc_basisessen_basefood_ward}. 100 % znamená žiadnu stratu hladu a ak stojíš v oboch oblastiach, platí väčšia hodnota.\n\nPredvolene sa ako stanica počíta len pracovný stôl a len strážne kamene, ku ktorým máš [[gc.basisessen.basefood_access|prístup]]. Iné mody, ktoré menia trvanie jedla, napríklad ValheimPlus, fungujú ďalej; úspora sa pripočíta."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Len strážne kamene s prístupom",
+    "short": "Hlad znižujú len tvoje vlastné alebo povolené strážne kamene.",
+    "body": "Zap.: počíta sa len aktívny strážny kameň, ku ktorému máš prístup, teda tvoj vlastný alebo ten, na ktorom si povolený. Vyp.: počíta sa každý aktívny strážny kameň, aj cudzí. Nastavenie je [[gc.serverrules|pravidlo servera]]."
+  }
+}

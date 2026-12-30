@@ -1,0 +1,21 @@
+{
+  "$locale": "lv",
+  "gc.basisessen": {
+    "title": "Mazāk bada bāzē (modifikācija)",
+    "short": "Ēdiens beidzas lēnāk pie darba galda un sargakmens darbības zonā.",
+    "body": "Modifikācija nodrošina [[gc.basisessen.basefood|mazāk bada bāzē]]: darba galda vai ieslēgta sargakmens tuvumā tavs ēdiens ilgst ilgāk. Tā pieder pie pakotnes **ValheimPlusPlus** ([[gc.kern.stufe|pakāpe]] 4 “GC light”); tā vajadzīga serverim un visiem spēlētājiem, un visas tās vērtības ir [[gc.serverrules|servera noteikumi]].\n\nTā kā tā padara spēli vieglāku, kamēr tā ir ieslēgta, tā [[gc.kern.bossscale|priekšnieku progresijai]] pievieno kompensāciju 1 % par katru uzvarēto priekšnieku; tiek ņemta lielākā vērtība no visām darbojošajām modifikācijām.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Mazāk bada bāzē",
+    "short": "Ēdiens ilgst ilgāk darba galda vai ieslēgta sargakmens tuvumā.",
+    "body": "[[valheim.station.workbench|Darba galda]] būvēšanas rādiusā tavs bada zudums samazinās par {gc_basisessen_basefood_workbench}, tāpēc tavs [[valheim.food.food|ēdiens]] ilgst ilgāk; ieslēgta sargakmens zonā tas samazinās par {gc_basisessen_basefood_ward}. 100 % nozīmē, ka bada zuduma nav vispār, un, ja tu stāvi abās zonās, tiek ņemta lielākā vērtība.\n\nPēc noklusējuma kā stacija tiek ieskaitīts tikai darba galds un tikai tie sargakmeņi, uz kuriem tev ir [[gc.basisessen.basefood_access|piekļuve]]. Citas modifikācijas, kas maina ēdiena ilgumu, piemēram, ValheimPlus, turpina darboties; ietaupījums tiek pieskaitīts."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Tikai sargakmeņi ar piekļuvi",
+    "short": "Badu mazina tikai tavi paša vai atļautie sargakmeņi.",
+    "body": "Ieslēgts: tiek ieskaitīts tikai ieslēgts sargakmens, uz kuru tev ir piekļuve, proti, tavs paša vai tāds, kurā tev ir atļauts. Atslēgts: tiek ieskaitīts katrs ieslēgts sargakmens, arī svešs. Uzstādījums ir [[gc.serverrules|servera noteikums]]."
+  }
+}

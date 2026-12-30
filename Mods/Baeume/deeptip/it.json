@@ -1,0 +1,32 @@
+{
+  "$locale": "it",
+  "gc.baeume": {
+    "title": "Gli alberi ricrescono",
+    "short": "I ceppi degli alberi tornano a essere un albero dopo il tempo di crescita di un arboscello.",
+    "body": "La mod fa [[gc.baeume.treeregrow|ricrescere]] gli alberi abbattuti: dopo il tempo di attesa il ceppo torna a essere lo stesso albero. Fa parte del pacchetto **ValheimPlusPlus** ([[gc.kern.stufe|livello]] 4 “GC leggero”) e servono sia al server sia a tutti i giocatori.\n\nL'interruttore e i tempi di attesa sono [[gc.serverrules|regole del server]]; solo il [[gc.baeume.treeregrowhover|tempo rimanente sui ceppi]] lo imposti tu.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Gli alberi tornano a crescere",
+    "short": "I ceppi tornano a essere lo stesso albero dopo il tempo di crescita del relativo arboscello.",
+    "body": "Quando un albero viene abbattuto, il suo ceppo ricorda quale albero si trovava lì e lo fa riapparire con un'animazione di crescita dopo il tempo di attesa. Il tempo di attesa è quello dell'arboscello corrispondente nel gioco; gli alberi senza arboscello, per esempio nella [[valheim.biome.swamp|Palude]] o nelle [[valheim.biome.ashlands|Lande desolate]], richiedono {gc_baeume_treeregrow_fallback}, e un [[gc.baeume.treeregrow_override|tempo di attesa fisso]] sostituisce entrambi. Il tempo scorre nel tempo di gioco ed è salvato nel ceppo, anche dopo i riavvii.\n\nSe rimuovi il ceppo o costruisci qualcosa proprio sopra, non ricresce nulla. I ceppi generati con il mondo restano ceppi."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Tempo di attesa fisso",
+    "short": "0 usa il tempo di crescita dell'arboscello; sopra 0 questo tempo di gioco vale per tutti gli alberi.",
+    "body": "Attualmente {gc_baeume_treeregrow_override}. Con 0 ogni ceppo aspetta quanto l'arboscello del suo albero; se un'altra mod cambia questo tempo, vale il suo valore. Sopra 0 il tempo vale per tutti gli alberi, anche quelli senza arboscello; un giorno di Valheim dura 30 minuti. I tempi fissi variano secondo la [[gc.baeume.treeregrow_spread|variazione casuale]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Variazione casuale",
+    "short": "Fa variare i tempi di attesa fissi, così non tutti gli alberi tornano a crescere insieme.",
+    "body": "Attualmente {gc_baeume_treeregrow_spread}; 0,25 significa più o meno 25%. Vale per il [[gc.baeume.treeregrow_override|tempo di attesa fisso]] e per il tempo senza arboscello, perché i tempi degli arboscelli hanno già un proprio intervallo."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Tempo rimanente sui ceppi",
+    "short": "Il testo al passaggio del cursore su un ceppo mostra quando l'albero ricresce.",
+    "body": "Quando guardi un ceppo, lì compare il suo stato come per le piante: il tempo rimanente, “ricresce a momenti” oppure “elemento di costruzione in mezzo, non ricresce”. I ceppi che non [[gc.baeume.treeregrow|ricrescono]] non mostrano nulla di tutto ciò. Questa visualizzazione è una tua impostazione."
+  }
+}

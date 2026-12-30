@@ -1,0 +1,72 @@
+{
+  "$locale": "ro",
+  "gc.kisten": {
+    "title": "Cufere conectate și meniul clădirilor",
+    "short": "Cuferele conectate își arată conținutul împreună; meniul clădirilor arată topitoare și altele și alege cufere pentru ValheimPlus.",
+    "body": "Modul adaugă trei funcții:\n- [[gc.kisten.linked]]: mai multe cufere ca un singur depozit mare\n- [[gc.kisten.stationmenu]]: vezi, ia înapoi și umple conținutul topitoarelor și al altor clădiri\n- [[gc.kisten.stationchests]] pentru ValheimPlus, plus [[gc.kisten.table|Masa de Încântare din cufere]]\n\nFace parte din pachetul **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 3 „Vanilla+”). Toate cele trei funcții sunt [[gc.serverrules|reguli de server]] și necesită modul și pe server, ceea ce este mereu cazul în propria ta lume; dacă serverul are modul, toți jucătorii au nevoie de el.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Cufere conectate",
+    "short": "Alt+K conectează cufere la un cufăr principal; deschide unul dintre ele și vezi conținutul tuturor.",
+    "body": "Uită-te la un cufăr și apasă Alt+K (reglabil): devine [[gc.kisten.mainchest|cufărul principal]]. Apoi apasă aceeași tastă pe fiecare cufăr care trebuie să se alăture; apăsând-o din nou pe un cufăr conectat, acel cufăr este scos. Când deschizi un cufăr din grup, fereastra arată locurile tuturor cuferelor unul sub altul, și poți lua, depozita, sorta și [[gc.schloesser.itemlock|bloca]] oriunde.\n\nFiecare cufăr își păstrează propriile obiecte, chiar dacă modul lipsește vreodată; un cufăr pe care altcineva îl are deschis lipsește din vedere. Cuferele conectate sunt o [[gc.serverrules|regulă de server]].",
+    "aliases": [
+      "Cufere conectate",
+      "cufăr conectat",
+      "Conectează cufere"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Cufăr principal",
+    "short": "Cufărul la care sunt atașate celelalte cufere; locurile lui apar primele în vederea comună.",
+    "body": "Fiecare grup de [[gc.kisten.linked|cufere conectate]] are exact un cufăr principal, iar un cufăr principal nu poate fi atașat la altul. Pot fi conectate doar cufere construite cu aceeași confidențialitate (publice sau private), la care ai acces, în interiorul acelorași bariere și la cel mult {gc_kisten_linked_distance} de cufărul principal.\n\nȚine apăsat Alt și uită-te la un cufăr ca să luminezi grupul lui: cufărul principal portocaliu, celelalte verzi. Textul afișat la trecerea cursorului numește numărul de cufere conectate.",
+    "aliases": [
+      "Cufăr principal"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Meniul clădirii",
+    "short": "Shift+E la topitoare și altele: vezi conținutul, ia înapoi minereul și combustibilul, adaugă tot.",
+    "body": "Folosește o clădire de producție, cum este un topitor, un furnal, un cuptor de cărbune, o moară de vânt, o roată de tors sau o rafinărie de Eitr, cu Shift+E: meniul arată coada și combustibilul, poți scoate materiile prime, combustibilul sau produsele care așteaptă acolo, iar „Adaugă tot” o umple din inventarul tău. La stupi, cuiburi de păsări și extractoare de sevă arată nivelul și recoltează; E singur funcționează ca de obicei peste tot.\n\nCu ValheimPlus alegi aici și [[gc.kisten.stationchests|cuferele de intrare și de ieșire]], iar la Masa de Încântare EpicLoot cuferele pentru [[gc.kisten.table|materialul]] ei. Meniul este o [[gc.serverrules|regulă de server]].",
+    "aliases": [
+      "Meniul clădirii",
+      "Conținut și cufere"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Cufere de intrare și de ieșire",
+    "short": "Cufere pentru fiecare clădire, pentru automatizarea ValheimPlus: de unde se umple și unde ajunge producția.",
+    "body": "În [[gc.kisten.stationmenu|meniul clădirii]] alegi [[gc.kisten.inputchests|cufere de intrare]] pentru fiecare materie primă și pentru combustibilul topitoarelor și al altor clădiri, plus cufere de ieșire pentru produse; stupii, cuiburile de păsări și extractoarele de sevă au doar cufere de ieșire. Fără o atribuire, ValheimPlus folosește ca înainte fiecare cufăr din rază.\n\nDacă dorești, cuferele atribuite strălucesc cât timp meniul este deschis: cele de intrare verzi, cele de ieșire roșii, cele pentru ambele albastre. Funcția necesită ValheimPlus și este o [[gc.serverrules|regulă de server]]; cu ea, [[gc.kisten.table|Masa de Încântare EpicLoot din cufere]] poate plăti și ea."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Cufere de intrare",
+    "short": "Cufere din care o clădire sau Masa de Încântare își ia materialul, în loc de toate cuferele din jur.",
+    "body": "Dacă o materie primă sau combustibilul unei clădiri are cufere de intrare, automatizarea ValheimPlus îl ia doar din ele; ce nu are atribuire vine în continuare din fiecare cufăr din rază. Masa de Încântare EpicLoot are un singur set de cufere de intrare pentru tot [[gc.kisten.table|materialul]].\n\nÎn [[gc.kisten.stationmenu|meniul clădirii]] dă clic pe „Alege” și apoi pe cufăr; un clic dreapta anulează. Cufărul trebuie să fie public, în interiorul acelorași bariere ca și clădirea și la cel mult {gc_kisten_stationchests_distance}; un [[gc.kisten.linked|cufăr conectat]] aduce tot grupul lui. Cuferele [[gc.schloesser.chestlock|blocate]] cu Alt+L nu contează niciodată.",
+    "aliases": [
+      "Cufere de intrare",
+      "cufăr de intrare"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Masa de Încântare din cufere",
+    "short": "Masa de Încântare EpicLoot plătește costurile mai întâi din inventarul tău, apoi din cufere.",
+    "body": "Dacă inventarului tău îi lipsește material, lei sau rune la Masa de Încântare EpicLoot, masa plătește restul din cufere. Fără o atribuire folosește, ca fabricarea ValheimPlus (Craft from Chest), fiecare cufăr din raza ei și după setările ei; dacă Craft from Chest este oprit, rămâne la inventarul tău. Dacă alegi [[gc.kisten.inputchests|cufere de intrare]] cu Shift+E la masă, plătește doar din ele, chiar și cu Craft from Chest oprit.\n\nCuferele [[gc.schloesser.chestlock|blocate]] cu Alt+L și obiectele cu [[gc.schloesser.red|lacăt roșu]] nu plătesc niciodată. Obiectele din cufere nu apar în listele pentru sacrificiu sau vrăjire; doar plătesc costuri.",
+    "aliases": [
+      "Material pentru Masa de Încântare"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Masa de Încântare EpicLoot din cufere",
+    "short": "Regulă de server: Masa de Încântare EpicLoot poate plăti costurile și din cufere.",
+    "body": "Acum {gc_kisten_stationchests_table}. Cum funcționează este descris la [[gc.kisten.table]]. Necesită EpicLoot și ValheimPlus, [[gc.kisten.stationchests|cufere de intrare și de ieșire]] pornite și modul și pe server; setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Unul rămâne în cufăr",
+    "short": "Regulă de server: când ValheimPlus ia din cufere, unul din fiecare fel rămâne înăuntru.",
+    "body": "Acum {gc_kisten_keepone}. La fabricarea din cufere, realimentarea focurilor, topitoarelor, stațiilor de gătit, fermentatoarelor și generatoarelor de scut, la Masa de Încântare EpicLoot și prin [[gc.kisten.stationchests|cufere de intrare și de ieșire]], unul din fiecare fel rămâne în fiecare cufăr. Astfel cufărul știe în continuare ce îi aparține, iar butonul „Pune teancuri” și sortarea pun felul înapoi acolo. Ultimul nu contează la fabricare. Dacă în cufăr se află un obiect [[gc.schloesser.itemlock|blocat]] cu roșu din acel fel, restul poate pleca. Ce scoți tu însuți și „Ia tot” nu sunt afectate. Când se aplică regula se setează sub ea: la fabricare și construcție, la mașini, la Masa de Încântare. Necesită ValheimPlus; setările sunt [[gc.serverrules|reguli de server]]."
+  }
+}

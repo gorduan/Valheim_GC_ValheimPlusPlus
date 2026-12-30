@@ -1,0 +1,51 @@
+{
+  "$locale": "pt",
+  "gc.schloesser": {
+    "title": "Cadeados",
+    "short": "Cadeados branco e vermelho para objetos e um bloqueio que afasta baús da automatização do ValheimPlus.",
+    "body": "A mod acrescenta duas funções: [[gc.schloesser.itemlock|cadeados de objetos]] com o [[gc.schloesser.white|cadeado branco]] e o [[gc.schloesser.red|vermelho]], e o [[gc.schloesser.chestlock|bloqueio de baús contra a automatização]]. Com o EpicLoot, os cadeados protegem também na [[gc.schloesser.epicloot|mesa de encantamento]].\n\nPertence ao pacote **ValheimPlusPlus** ([[gc.kern.stufe|nível]] 2 “Vanilla”). Os cadeados de objetos funcionam só com a mod do teu lado, o bloqueio de baús precisa dela também no servidor; se o servidor tiver a mod, todos os jogadores precisam dela. Define-a no [[gc.option|menu GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Bloquear objetos",
+    "short": "Alt+clique esquerdo põe um cadeado branco num objeto, Alt+clique direito um vermelho.",
+    "body": "Mantém a tecla do cadeado (atualmente {gc_schloesser_itemlock_key}) e clica num objeto: o clique esquerdo coloca ou retira o [[gc.schloesser.white|cadeado branco]], o direito o [[gc.schloesser.red|vermelho]]. Isto funciona no teu próprio inventário e em baús, carroças e barcos abertos; um ícone de cadeado no canto do espaço e uma linha na dica mostram-no.\n\nOs objetos bloqueados mantêm o seu espaço: empilhar e “Apanhar tudo” deixam-nos em paz, e depois da morte voltam [[gc.schloesser.itemlock_grave|ao seu espaço]]. O cadeado mantém-se ao guardar, largar, apanhar e melhorar. Com o EpicLoot protege também na [[gc.schloesser.epicloot|mesa de encantamento]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Cadeado branco",
+    "short": "O objeto mantém o seu espaço: não é guardado nem ordenado e volta ao seu espaço depois da morte.",
+    "body": "Um objeto com cadeado branco não é empilhado em baús (colocar pilhas, manter E, empilhar automático do ValheimPlus) e fica onde está em “Apanhar tudo” de baús e veículos. Ordenar e destruir deixam-no em paz, e ao esvaziares a tua lápide ele volta [[gc.schloesser.itemlock_grave|ao seu antigo espaço]].\n\nFabricar e construir podem consumi-lo; se isso nunca deve acontecer, usa o [[gc.schloesser.red|cadeado vermelho]]. Por predefinição, os novos objetos do mesmo tipo vão para a pilha branca. Na mesa de encantamento do EpicLoot está [[gc.schloesser.epicloot|protegido]], mas pode pagar custos aí.",
+    "aliases": [
+      "Cadeado branco"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Cadeado vermelho",
+    "short": "Como o cadeado branco e, além disso, fabricar, melhorar e construir nunca usam o objeto, nem a partir de baús.",
+    "body": "Um objeto com cadeado vermelho não conta ao fabricar, melhorar e construir, nem sequer através de “Craft from Chest” do ValheimPlus, e a indicação de quantidade omite-o. As máquinas do ValheimPlus, como fornalhas, fornos ou fogueiras, não o tiram de baús. Tudo o resto é como no [[gc.schloesser.white|cadeado branco]].\n\nPor predefinição, os novos objetos do mesmo tipo recebem uma pilha própria; se mesmo assim forem parar à pilha vermelha, ficam igualmente bloqueados. Na mesa de encantamento do EpicLoot, os objetos com cadeado vermelho [[gc.schloesser.epicloot|nunca pagam]].",
+    "aliases": [
+      "Cadeado vermelho"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Cadeados na mesa de encantamento",
+    "short": "Com o EpicLoot, os objetos com cadeado não são oferecidos para sacrifício, desencantamento, identificação nem como fonte de runas.",
+    "body": "Todas as janelas da mesa de encantamento do EpicLoot que consomem um objeto ou lhe tiram algo ignoram os objetos com [[gc.schloesser.white|cadeado branco]] ou [[gc.schloesser.red|vermelho]]: sacrifício, desencantamento, identificação, extração de runas, e runas e runas de conjunto como fonte. Encantar e aperfeiçoar um objeto bloqueado continuam permitidos, porque o objeto é alterado, não consumido.\n\nPagar funciona como ao fabricar: os objetos com cadeado branco podem suportar custos, os de cadeado vermelho nunca. Sem o EpicLoot nada muda."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "De volta ao espaço depois da morte",
+    "short": "Ao esvaziares a tua própria lápide, todos os objetos voltam ao seu espaço antigo.",
+    "body": "Isto inclui a hotbar (1–8). Se já estiver outra coisa no espaço, esta passa para um espaço livre, se possível fora da hotbar. Se nenhum estiver livre, os objetos bloqueados trocam de lugar e o objeto deslocado fica na lápide; os objetos não bloqueados não deslocam então nada. Os objetos equipados e os objetos de missão nunca vão assim para a lápide. Uma mensagem indica quantos objetos voltaram e quantos foram reorganizados; o que já não cabe no inventário fica na lápide como no vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Bloquear baús para a automatização",
+    "short": "Alt+L bloqueia um baú para as máquinas do ValheimPlus, o fabrico a partir de baús e o empilhamento automático.",
+    "body": "Olha para um baú construído e prime Alt+L (ajustável): fica bloqueado para a automatização, e uma segunda pressão liberta-o. O ValheimPlus deixa então de tirar dele combustível ou minério, de lá colocar produtos, e de o usar para Craft from Chest e empilhamento automático; as mods GC também o deixam em paz. O texto ao apontar do baú mostra “Bloqueado para a automatização”.\n\nO bloqueio é uma [[gc.serverrules|regra do servidor]] e precisa da mod também no servidor; o menu só o lista com o ValheimPlus.",
+    "aliases": [
+      "Bloqueio de automatização",
+      "Bloqueado para a automatização"
+    ]
+  }
+}

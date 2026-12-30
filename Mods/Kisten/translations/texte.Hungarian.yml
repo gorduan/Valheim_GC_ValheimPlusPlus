@@ -1,0 +1,9 @@
+# texte.Hungarian.yml - Hungarian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Egy darab a ládában marad"
+vpp_t_keepone_desc: "Amikor a ValheimPlus kivesz valamit a ládákból (barkácsolás, tüzek, olvasztókemencék, főzőállomások, erjesztők, varázsasztal, bemeneti és kimeneti ládák), minden fajtából egy darab a ládában marad, a rendezéshez és a halmok elhelyezéséhez."
+vpp_t_keepone_craft_name: "… barkácsoláskor és építéskor"
+vpp_t_keepone_craft_desc: "Akkor is, ha ládákból barkácsolsz vagy építesz (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… gépeknél"
+vpp_t_keepone_machines_desc: "Akkor is, ha a tüzek, olvasztókemencék, főzőállomások, erjesztők és pajzsgenerátorok ládákból töltődnek újra, a bemeneti és kimeneti ládákon át is."
+vpp_t_keepone_table_name: "… a varázsasztalnál"
+vpp_t_keepone_table_desc: "Akkor is, ha az EpicLoot varázsasztal ládákból fizet."

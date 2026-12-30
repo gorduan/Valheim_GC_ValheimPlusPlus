@@ -1,0 +1,21 @@
+{
+  "$locale": "pl",
+  "gc.basisessen": {
+    "title": "Mniej głodu w bazie (mod)",
+    "short": "Jedzenie wyczerpuje się wolniej przy warsztacie i w zasięgu kamienia strażniczego.",
+    "body": "Mod zapewnia [[gc.basisessen.basefood|mniej głodu w bazie]]: w zasięgu warsztatu lub aktywnego kamienia strażniczego twoje jedzenie starcza na dłużej. Należy do pakietu **ValheimPlusPlus** ([[gc.kern.stufe|poziom]] 4 „GC lekki”); potrzebują go serwer i wszyscy gracze, a wszystkie jego wartości to [[gc.serverrules|reguły serwera]].\n\nPonieważ ułatwia grę, dodaje do [[gc.kern.bossscale|postępu bossów]] rekompensatę 1 % za każdego pokonanego bossa, dopóki jest włączony; liczy się najwyższa wartość spośród wszystkich działających modów.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Mniej głodu w bazie",
+    "short": "Jedzenie starcza na dłużej w zasięgu warsztatu lub aktywnego kamienia strażniczego.",
+    "body": "W promieniu budowy [[valheim.station.workbench|warsztatu]] tempo głodnienia spada o {gc_basisessen_basefood_workbench}, więc twoje [[valheim.food.food|jedzenie]] starcza na dłużej; w zasięgu aktywnego kamienia strażniczego spada o {gc_basisessen_basefood_ward}. 100 % oznacza brak głodnienia w ogóle, a jeśli stoisz w obu obszarach, obowiązuje większa wartość.\n\nDomyślnie jako stacja liczy się tylko warsztat i tylko kamienie strażnicze, do których masz [[gc.basisessen.basefood_access|dostęp]]. Inne mody zmieniające czas trwania jedzenia, na przykład ValheimPlus, nadal działają; oszczędność dochodzi do tego."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Tylko kamienie strażnicze z dostępem",
+    "short": "Głód zmniejszają tylko twoje własne lub dozwolone kamienie strażnicze.",
+    "body": "Wł.: liczy się tylko aktywny kamień strażniczy, do którego masz dostęp, czyli twój własny lub taki, w którym jesteś dozwolony. Wył.: liczy się każdy aktywny kamień strażniczy, także cudzy. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  }
+}

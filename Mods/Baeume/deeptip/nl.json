@@ -1,0 +1,32 @@
+{
+  "$locale": "nl",
+  "gc.baeume": {
+    "title": "Bomen groeien terug",
+    "short": "Stronken groeien na de groeitijd van een boompje weer uit tot een boom.",
+    "body": "De mod laat gekapte bomen [[gc.baeume.treeregrow|terugkomen]]: na de wachttijd wordt de stronk weer dezelfde boom. Hij hoort bij het pakket **ValheimPlusPlus** ([[gc.kern.stufe|level]] 4 “GC licht”), en de server en alle spelers hebben hem nodig.\n\nDe schakelaar en de wachttijden zijn [[gc.serverrules|serverregels]]; alleen de [[gc.baeume.treeregrowhover|resterende tijd bij stronken]] bepaal je zelf.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Bomen groeien terug",
+    "short": "Stronken worden na de groeitijd van hun boompje weer dezelfde boom.",
+    "body": "Wanneer een boom wordt gekapt, onthoudt zijn stronk welke boom daar stond en laat die na de wachttijd met een groeianimatie weer verschijnen. De wachttijd is die van het bijbehorende boompje in het spel; bomen zonder boompje, bijvoorbeeld in het [[valheim.biome.swamp|Moeras]] of de [[valheim.biome.ashlands|Aslanden]], hebben {gc_baeume_treeregrow_fallback} nodig, en een [[gc.baeume.treeregrow_override|vaste wachttijd]] vervangt beide. De tijd loopt in speltijd en wordt in de stronk opgeslagen, ook over herstarts heen.\n\nVerwijder je de stronk of bouw je er direct op, dan groeit er niets terug. Stronken uit het genereren van de wereld blijven stronken."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Vaste wachttijd",
+    "short": "0 neemt de groeitijd van het boompje; boven 0 geldt deze speltijd voor alle bomen.",
+    "body": "Nu {gc_baeume_treeregrow_override}. Bij 0 wacht elke stronk zo lang als het boompje van zijn boom; verandert een andere mod die tijd, dan geldt de waarde daarvan. Boven 0 geldt de tijd voor alle bomen, ook die zonder boompje; een Valheim-dag duurt 30 minuten. Vaste tijden variëren met de [[gc.baeume.treeregrow_spread|willekeurige spreiding]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Willekeurige spreiding",
+    "short": "Spreidt vaste wachttijden, zodat “Bomen groeien terug” niet voor alle bomen tegelijk gebeurt.",
+    "body": "Nu {gc_baeume_treeregrow_spread}; 0,25 betekent plus of min 25 %. Ze geldt voor de [[gc.baeume.treeregrow_override|vaste wachttijd]] en de wachttijd zonder boompje, omdat de tijden van boompjes al hun eigen bereik hebben."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Resterende tijd bij stronken",
+    "short": "De hovertekst van een stronk laat zien wanneer de boom terugkomt.",
+    "body": "Als je naar een stronk kijkt, staat daar net als bij planten zijn toestand: de resterende tijd, “groeit zo terug” of “geblokkeerd door een bouwdeel”. Stronken die niet [[gc.baeume.treeregrow|terugkomen]], tonen hier niets van. Deze weergave stel je zelf in."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "fr",
+  "gc.stackfix": {
+    "title": "Correctif d'empilage automatique pour ValheimPlus",
+    "short": "L'empilage auto de ValheimPlus range aussi armures, bijoux et objets EpicLoot ; la barre de raccourcis reste protégée.",
+    "body": "Le mod ajoute deux fonctions : [[gc.stackfix.stackfix|le rangement des armures, des bijoux et des matériaux EpicLoot]], qui ne fonctionne qu'avec ValheimPlus, et la [[gc.stackfix.hotbar|protection de la barre de raccourcis]]. Il fait partie du paquet **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 3 « Vanilla+ ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nRéglez-le dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Ranger armures, bijoux et matériaux EpicLoot",
+    "short": "L'empilage auto de ValheimPlus range à nouveau armures, boucliers, bijoux et matériaux EpicLoot dans les coffres adaptés.",
+    "body": "Si ValheimPlus est réglé pour ignorer l'équipement lors de l'empilage automatique, il saute tout objet équipable, si bien que les objets EpicLoot n'arrivent jamais dans le coffre, même s'il contient le même objet. Avec cette fonction, les armures, les boucliers et les bijoux, magiques compris, retournent dans les coffres qui contiennent le même objet. Il en va de même pour les matériaux EpicLoot comme la poussière, les essences, les réactifs, les runes et les pierres d'éclat, que ValheimPlus prend pour des munitions à cause d'une étiquette.\n\nLes armes, les outils, les torches et les vraies munitions suivent toujours le réglage de ValheimPlus. Les objets équipés, la [[gc.stackfix.hotbar|barre de raccourcis]] si vous le souhaitez, et les [[gc.schloesser.itemlock|objets verrouillés]] restent dans votre inventaire."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Protéger la barre de raccourcis",
+    "short": "Les objets de la rangée supérieure de l'inventaire ne sont jamais empilés dans les coffres.",
+    "body": "Cela s'applique à tout empilage de votre inventaire vers les coffres, avec ou sans ValheimPlus : le bouton « Objets similaires », le maintien de E sur un coffre et l'empilage automatique de ValheimPlus. Ainsi, les outils, les armes et la nourriture placés sur les touches 1 à 8 restent avec vous. Vous protégez des objets isolés n'importe où avec les [[gc.schloesser.itemlock|verrous]]."
+  }
+}

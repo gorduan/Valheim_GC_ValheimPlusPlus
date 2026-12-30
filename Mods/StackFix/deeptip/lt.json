@@ -1,0 +1,18 @@
+{
+  "$locale": "lt",
+  "gc.stackfix": {
+    "title": "Automatinio krovimo pataisa ValheimPlus",
+    "short": "ValheimPlus automatinis krovimas vėl deda ir šarvus, papuošalus bei EpicLoot daiktus; greitoji juosta lieka apsaugota.",
+    "body": "Modifikacija prideda dvi funkcijas: [[gc.stackfix.stackfix|šarvų, papuošalų ir EpicLoot medžiagų dėjimą]], kuris veikia tik su ValheimPlus, ir [[gc.stackfix.hotbar|greitosios juostos apsaugą]]. Ji priklauso paketui **ValheimPlusPlus** ([[gc.kern.stufe|lygis]] 3 „Vanilla+“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nNustatykite [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Šarvų, papuošalų ir EpicLoot medžiagų dėjimas",
+    "short": "ValheimPlus automatinis krovimas vėl deda šarvus, skydus, papuošalus ir EpicLoot medžiagas į atitinkamas skrynias.",
+    "body": "Jei ValheimPlus nustatytas automatinio krovimo metu praleisti įrangą, jis praleidžia kiekvieną ekipiruojamą daiktą, todėl EpicLoot daiktai niekada nepatenka į skrynią, net jei joje yra tas pats daiktas. Su šia funkcija šarvai, skydai ir papuošalai, taip pat magiški, vėl patenka į skrynias, kuriose yra tas pats daiktas. Taip pat ir EpicLoot medžiagos, pavyzdžiui, dulkės, esencijos, reagentai, runų ir šukių akmenys, kuriuos ValheimPlus dėl žymos palaiko šaudmenimis.\n\nGinklai, įrankiai, deglai ir tikri šaudmenys ir toliau seka ValheimPlus nustatymą. Ekipiruoti daiktai, pageidaujant [[gc.stackfix.hotbar|greitoji juosta]] ir [[gc.schloesser.itemlock|užfiksuoti daiktai]] lieka inventoriuje."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Apsaugoti greitąją juostą",
+    "short": "Daiktai viršutinėje inventoriaus eilėje krovimo metu niekada nepatenka į skrynias.",
+    "body": "Tai taikoma bet kokiam krovimui iš jūsų inventoriaus į skrynias, su ValheimPlus ar be jo: mygtukui „Sudėti krūvas“, laikant E prie skrynios ir ValheimPlus automatiniam krovimui. Taigi įrankiai, ginklai ir maistas ant klavišų nuo 1 iki 8 lieka pas jus. Atskirus daiktus visur apsaugote [[gc.schloesser.itemlock|spynomis]]."
+  }
+}

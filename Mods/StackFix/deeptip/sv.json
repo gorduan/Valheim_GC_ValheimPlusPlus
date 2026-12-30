@@ -1,0 +1,18 @@
+{
+  "$locale": "sv",
+  "gc.stackfix": {
+    "title": "Autostaplingsfix för ValheimPlus",
+    "short": "ValheimPlus autostapling lägger även in rustning, smycken och EpicLoot-föremål; snabbfältet förblir skyddat.",
+    "body": "Modden lägger till två funktioner: [[gc.stackfix.stackfix|inlagring av rustning, smycken och EpicLoot-material]], som bara fungerar med ValheimPlus, och [[gc.stackfix.hotbar|snabbfältsskydd]]. Den tillhör paketet **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nStäll in den i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Lägg in rustning, smycken och EpicLoot-material",
+    "short": "ValheimPlus autostapling lägger rustning, sköldar, smycken och EpicLoot-material i matchande kistor igen.",
+    "body": "Om ValheimPlus är inställt på att ignorera utrustning vid autostapling hoppar det över varje utrustningsbart föremål, så EpicLoot-föremål når aldrig kistan, även om den innehåller samma föremål. Med den här funktionen går rustning, sköldar och smycken, även magiska, åter in i kistor som innehåller samma föremål. Detsamma gäller EpicLoot-material som damm, essenser, reagenser, runstenar och skärvstenar, som ValheimPlus förväxlar med ammunition på grund av en tagg.\n\nVapen, verktyg, facklor och riktig ammunition följer fortfarande ValheimPlus-inställningen. Utrustade föremål, [[gc.stackfix.hotbar|snabbfältet]] om du vill, och [[gc.schloesser.itemlock|låsta föremål]] stannar i ditt inventarium."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Skydda snabbfältet",
+    "short": "Föremål i den översta inventarieraden staplas aldrig in i kistor.",
+    "body": "Detta gäller all stapling från ditt inventarium till kistor, med eller utan ValheimPlus: knappen ”Placera staplar”, att hålla E vid en kista och ValheimPlus autostapling. Verktyg, vapen och mat på tangenterna 1 till 8 stannar alltså hos dig. Enstaka föremål skyddar du var som helst med [[gc.schloesser.itemlock|låsen]]."
+  }
+}

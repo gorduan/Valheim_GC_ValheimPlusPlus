@@ -1,0 +1,9 @@
+# texte.Swedish.yml - Swedish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Ett stycke blir kvar i kistan"
+vpp_t_keepone_desc: "När ValheimPlus tar något ur kistor (tillverkning, eldar, smältugnar, matlagningsstationer, jäsningskar, förtrollningsbord, in- och utgångskistor) blir ett av varje slag kvar i kistan, för sortering och placera staplar."
+vpp_t_keepone_craft_name: "… vid tillverkning och byggande"
+vpp_t_keepone_craft_desc: "Även när du tillverkar eller bygger från kistor (ValheimPlus craft from chest)."
+vpp_t_keepone_machines_name: "… för maskiner"
+vpp_t_keepone_machines_desc: "Även när eldar, smältugnar, matlagningsstationer, jäsningskar och sköldgeneratorer fylls på från kistor, även via in- och utgångskistor."
+vpp_t_keepone_table_name: "… vid förtrollningsbordet"
+vpp_t_keepone_table_desc: "Även när EpicLoots förtrollningsbord betalar från kistor."

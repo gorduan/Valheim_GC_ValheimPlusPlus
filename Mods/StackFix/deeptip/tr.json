@@ -1,0 +1,18 @@
+{
+  "$locale": "tr",
+  "gc.stackfix": {
+    "title": "ValheimPlus için otomatik yığınlama düzeltmesi",
+    "short": "ValheimPlus otomatik yığınlama zırhı, takıları ve EpicLoot eşyalarını da depolar; arayüz çubuğu korunur.",
+    "body": "Mod iki özellik ekler: yalnızca ValheimPlus ile çalışan [[gc.stackfix.stackfix|zırh, takı ve EpicLoot malzemelerini depolama]] ve [[gc.stackfix.hotbar|arayüz çubuğu koruması]]. **ValheimPlusPlus** paketine ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\n[[gc.option|GC Option menüsünde]] ayarla; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Zırh, takı ve EpicLoot malzemelerini depola",
+    "short": "ValheimPlus otomatik yığınlama zırhı, kalkanları, takıları ve EpicLoot malzemelerini yine eşleşen sandıklara koyar.",
+    "body": "ValheimPlus otomatik yığınlama sırasında ekipmanı yok sayacak şekilde ayarlıysa kuşanılabilir her eşyayı atlar, böylece EpicLoot eşyaları, sandık aynı eşyayı taşısa bile sandığa ulaşmaz. Bu özellikle zırhlar, kalkanlar ve takılar, büyülü olanlar da, yine aynı eşyayı taşıyan sandıklara gider. Aynısı toz, özler, reaktifler, rün taşları ve parça taşları gibi EpicLoot malzemeleri için de geçerlidir; ValheimPlus bunları bir etiket yüzünden cephane sanır.\n\nSilahlar, aletler, meşaleler ve gerçek cephane hâlâ ValheimPlus ayarını izler. Kuşanılmış eşyalar, istersen [[gc.stackfix.hotbar|arayüz çubuğu]] ve [[gc.schloesser.itemlock|kilitli eşyalar]] envanterinde kalır."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Arayüz çubuğunu koru",
+    "short": "Envanterin üst satırındaki eşyalar asla sandıklara yığınlanmaz.",
+    "body": "Bu, envanterinden sandıklara yapılan tüm yığınlama için geçerlidir, ValheimPlus ile veya onsuz: “Yığınları yerleştir” düğmesi, bir sandıkta E'ye basılı tutma ve ValheimPlus otomatik yığınlama. Böylece 1 ile 8 arası tuşlardaki aletler, silahlar ve yiyecekler sende kalır. Tekil eşyaları her yerde [[gc.schloesser.itemlock|kilitlerle]] korursun."
+  }
+}

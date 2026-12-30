@@ -1,0 +1,9 @@
+# texte.Thai.yml - Thai. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "เหลือไว้หนึ่งชิ้นในกล่อง"
+vpp_t_keepone_desc: "เมื่อ ValheimPlus หยิบของจากกล่อง (การคราฟต์ กองไฟ โรงหลอม เตาทำอาหาร ถังหมัก โต๊ะเสริมเวทมนตร์ กล่องขาเข้าและขาออก) สิ่งของแต่ละชนิดจะเหลือไว้ในกล่องหนึ่งชิ้น เพื่อการเรียงและการวางกอง"
+vpp_t_keepone_craft_name: "… เมื่อคราฟต์และก่อสร้าง"
+vpp_t_keepone_craft_desc: "รวมถึงเมื่อคุณคราฟต์หรือก่อสร้างจากกล่องด้วย (Craft from Chest ของ ValheimPlus)"
+vpp_t_keepone_machines_name: "… สำหรับเครื่องจักร"
+vpp_t_keepone_machines_desc: "รวมถึงเมื่อกองไฟ โรงหลอม เตาทำอาหาร ถังหมัก และเครื่องกำเนิดโล่เติมจากกล่อง รวมถึงผ่านกล่องขาเข้าและขาออกด้วย"
+vpp_t_keepone_table_name: "… ที่โต๊ะเสริมเวทมนตร์"
+vpp_t_keepone_table_desc: "รวมถึงเมื่อโต๊ะเสริมเวทมนตร์ของ EpicLoot จ่ายจากกล่อง"

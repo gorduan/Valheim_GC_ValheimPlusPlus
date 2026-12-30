@@ -1,0 +1,51 @@
+{
+  "$locale": "fr",
+  "gc.schloesser": {
+    "title": "Verrous",
+    "short": "Verrous blancs et rouges pour les objets, et un verrou qui garde les coffres à l'écart de l'automatisation de ValheimPlus.",
+    "body": "Le mod ajoute deux fonctions : les [[gc.schloesser.itemlock|verrous d'objets]] avec le [[gc.schloesser.white|verrou blanc]] et le [[gc.schloesser.red|verrou rouge]], ainsi que le [[gc.schloesser.chestlock|verrou de coffre contre l'automatisation]]. Avec EpicLoot, les verrous protègent aussi à la [[gc.schloesser.epicloot|table d'enchantement]].\n\nIl fait partie du paquet **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 2 « Vanilla »). Les verrous d'objets fonctionnent avec le mod de votre seul côté, le verrou de coffre nécessite aussi le mod sur le serveur ; si le serveur a le mod, tous les joueurs en ont besoin. Réglez-le dans le [[gc.option|menu GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Verrouiller des objets",
+    "short": "Alt+clic gauche pose un verrou blanc sur un objet, Alt+clic droit un verrou rouge.",
+    "body": "Maintenez la touche de verrouillage (actuellement {gc_schloesser_itemlock_key}) et cliquez sur un objet : le clic gauche pose ou retire le [[gc.schloesser.white|verrou blanc]], le clic droit le [[gc.schloesser.red|rouge]]. Cela fonctionne dans votre propre inventaire et dans les coffres, charrettes et bateaux ouverts ; une icône de verrou dans le coin de l'emplacement et une ligne dans l'infobulle l'indiquent.\n\nLes objets verrouillés gardent leur emplacement : l'empilage et « Prendre tout » les laissent en place, et après la mort ils reviennent [[gc.schloesser.itemlock_grave|à leur emplacement]]. Le verrou est conservé lors de la sauvegarde, du dépôt, du ramassage et de l'amélioration. Avec EpicLoot, il protège aussi à la [[gc.schloesser.epicloot|table d'enchantement]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Verrou blanc",
+    "short": "L'objet garde son emplacement : il n'est ni rangé ni trié et revient à son emplacement après la mort.",
+    "body": "Un objet verrouillé en blanc n'est pas empilé dans les coffres (Objets similaires, E maintenu, empilage automatique de ValheimPlus) et reste en place lors de « Prendre tout » depuis les coffres et les véhicules. Le tri et la destruction le laissent tranquille, et lorsque vous videz votre tombe, il retourne [[gc.schloesser.itemlock_grave|à son ancien emplacement]].\n\nLa fabrication et la construction peuvent le consommer ; si cela ne doit jamais arriver, utilisez le [[gc.schloesser.red|verrou rouge]]. Par défaut, les nouveaux objets de même type vont dans la pile blanche. À la table d'enchantement d'EpicLoot, il est [[gc.schloesser.epicloot|protégé]] mais peut y payer des coûts.",
+    "aliases": [
+      "verrou blanc"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Verrou rouge",
+    "short": "Comme le verrou blanc, et la fabrication, l'amélioration et la construction n'utilisent jamais l'objet, même depuis les coffres.",
+    "body": "Un objet verrouillé en rouge ne compte pas pour la fabrication, l'amélioration et la construction, pas même via « Craft from Chest » de ValheimPlus, et l'affichage des quantités l'ignore. Les machines de ValheimPlus comme les fonderies, les fours ou les feux ne le prennent pas dans les coffres. Pour le reste, tout est comme avec le [[gc.schloesser.white|verrou blanc]].\n\nPar défaut, les nouveaux objets de même type obtiennent leur propre pile ; s'ils vont quand même dans la pile rouge, ils sont eux aussi verrouillés. À la table d'enchantement d'EpicLoot, les objets verrouillés en rouge ne [[gc.schloesser.epicloot|paient jamais]].",
+    "aliases": [
+      "verrou rouge"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Verrous à la table d'enchantement",
+    "short": "Avec EpicLoot, les objets verrouillés ne sont pas proposés pour sacrifice, désenchantement, identification ou source de runes.",
+    "body": "Chaque fenêtre de la table d'enchantement d'EpicLoot qui consomme un objet ou lui prend quelque chose ignore les objets dotés d'un [[gc.schloesser.white|verrou blanc]] ou [[gc.schloesser.red|rouge]] : sacrifice, désenchantement, identification, extraction de rune, ainsi que les runes et les runes d'ensemble comme source. Enchanter et augmenter un objet verrouillé restent autorisés, car l'objet est modifié, pas consommé.\n\nPour le paiement, la règle est la même que pour la fabrication : les objets verrouillés en blanc peuvent porter des coûts, ceux verrouillés en rouge jamais. Sans EpicLoot, rien ne change."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "De retour à l'ancien emplacement après la mort",
+    "short": "Lorsque vous videz votre propre tombe, tous les objets retournent à leur ancien emplacement.",
+    "body": "Cela inclut les raccourcis (1–8). Si autre chose occupe l'emplacement, cela passe sur un emplacement libre, hors des raccourcis si possible. Si aucun n'est libre, les objets verrouillés échangent leur place et l'objet déplacé reste dans la tombe ; les objets non verrouillés ne déplacent alors rien. Les objets équipés et les objets de quête n'entrent jamais ainsi dans la tombe. Un message indique combien d'objets sont revenus et combien ont été déplacés ; ce qui ne tient plus dans votre inventaire reste dans la tombe, comme dans Vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Verrouiller les coffres contre l'automatisation",
+    "short": "Alt+L verrouille un coffre pour les machines ValheimPlus, la fabrication depuis les coffres et l'empilage auto.",
+    "body": "Regardez un coffre construit et appuyez sur Alt+L (réglable) : il est verrouillé contre l'automatisation, et une seconde pression le libère. ValheimPlus n'y prend alors ni combustible ni minerai, n'y dépose aucun produit et ne l'utilise pas pour Craft from Chest ni l'empilage automatique ; les mods GC le laissent eux aussi tranquille. Le texte de survol du coffre affiche « Verrouillé contre l'automatisation ».\n\nLe verrou est une [[gc.serverrules|règle du serveur]] et nécessite le mod aussi sur le serveur ; le menu ne le liste qu'avec ValheimPlus.",
+    "aliases": [
+      "verrou d'automatisation",
+      "Verrouillé contre l'automatisation"
+    ]
+  }
+}

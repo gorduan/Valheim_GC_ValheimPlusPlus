@@ -1,0 +1,9 @@
+# texte.Icelandic.yml - Icelandic. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Eitt stykki bíður hér í kistunni"
+vpp_t_keepone_desc: "Þegar ValheimPlus tekur úr kistum (smíði, eldar, bræðsluofnar, eldunarstöðvar, gerjunartunnur, töfraborð, inntaks- og úttakskistur) bíður eitt stykki af hverri tegund hér í kistunni, fyrir röðun og „bæta við hrúgur“."
+vpp_t_keepone_craft_name: "… við smíði og byggingu"
+vpp_t_keepone_craft_desc: "Einnig þegar þú smíðar eða byggir úr kistum (ValheimPlus craft from chest)."
+vpp_t_keepone_machines_name: "… fyrir vélar"
+vpp_t_keepone_machines_desc: "Einnig þegar eldar, bræðsluofnar, eldunarstöðvar, gerjunartunnur og skjaldarafalar fylla á úr kistum, einnig í gegnum inntaks- og úttakskistur."
+vpp_t_keepone_table_name: "… við töfraborðið"
+vpp_t_keepone_table_desc: "Einnig þegar EpicLoot-töfraborðið greiðir úr kistum."

@@ -1,0 +1,21 @@
+{
+  "$locale": "pt",
+  "gc.basisessen": {
+    "title": "Menos fome na base (mod)",
+    "short": "A comida gasta-se mais devagar numa bancada de trabalho e dentro de uma sentinela.",
+    "body": "A mod traz [[gc.basisessen.basefood|menos fome na base]]: ao alcance de uma bancada de trabalho ou de uma sentinela ativa, a tua comida dura mais tempo. Pertence ao pacote **ValheimPlusPlus** ([[gc.kern.stufe|nível]] 4 “GC leve”); o servidor e todos os jogadores precisam dela, e todos os seus valores são [[gc.serverrules|regras do servidor]].\n\nComo facilita o jogo, acrescenta ao [[gc.kern.bossscale|progresso dos chefes]] uma compensação de 1 % por chefe derrotado enquanto estiver ligada; conta o valor mais alto de todas as mods ativas.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Menos fome na base",
+    "short": "A comida dura mais ao alcance de uma bancada de trabalho ou de uma sentinela ativa.",
+    "body": "Dentro do raio de construção de uma [[valheim.station.workbench|bancada de trabalho]], a tua perda de fome diminui {gc_basisessen_basefood_workbench}, pelo que a tua [[valheim.food.food|comida]] dura mais tempo; dentro de uma sentinela ativa, diminui {gc_basisessen_basefood_ward}. 100 % significa nenhuma perda de fome, e se estiveres em ambas as áreas, conta o valor maior.\n\nPor predefinição, apenas a bancada de trabalho conta como estação, e apenas as sentinelas a que tens [[gc.basisessen.basefood_access|acesso]]. Outras mods que alteram a duração da comida, como o ValheimPlus, continuam a funcionar; a poupança acresce."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Apenas sentinelas com acesso",
+    "short": "Apenas as sentinelas próprias ou permitidas reduzem a fome.",
+    "body": "Ligado: só conta uma sentinela ativa a que tens acesso, ou seja, a tua ou uma em que tens permissão. Desligado: todas as sentinelas ativas contam, mesmo as de outros. A definição é uma [[gc.serverrules|regra do servidor]]."
+  }
+}

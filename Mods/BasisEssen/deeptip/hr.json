@@ -1,0 +1,21 @@
+{
+  "$locale": "hr",
+  "gc.basisessen": {
+    "title": "Manje gladi u bazi (mod)",
+    "short": "Hrana se sporije troši uz radni stol i unutar stražarskog kamena.",
+    "body": "Mod donosi [[gc.basisessen.basefood|manje gladi u bazi]]: u dometu radnog stola ili aktivnog stražarskog kamena tvoja hrana traje dulje. Pripada paketu **ValheimPlusPlus** ([[gc.kern.stufe|nivo]] 4 „GC lagano“); poslužitelj i svi igrači trebaju ga imati, a sve vrijednosti su [[gc.serverrules|pravila poslužitelja]].\n\nBudući da igru čini lakšom, dok je uključen dodaje kompenzaciju od 1 % po pobijeđenom bossu [[gc.kern.bossscale|napretku bossova]]; vrijedi najviša vrijednost svih pokrenutih modova.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Manje gladi u bazi",
+    "short": "Hrana traje dulje u dometu radnog stola ili aktivnog stražarskog kamena.",
+    "body": "U radijusu gradnje [[valheim.station.workbench|radnog stola]] tvoj gubitak sitosti pada za {gc_basisessen_basefood_workbench}, pa tvoja [[valheim.food.food|hrana]] traje dulje; unutar aktivnog stražarskog kamena pada za {gc_basisessen_basefood_ward}. 100 % znači nikakav gubitak sitosti, a ako stojiš u oba područja, vrijedi veća vrijednost.\n\nZadano se samo radni stol računa kao stanica, i to samo stražarski kamenovi na koje imaš [[gc.basisessen.basefood_access|pristup]]. Ostali modovi koji mijenjaju trajanje hrane, npr. ValheimPlus, i dalje rade; ušteda se dodaje povrh toga."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Samo stražarski kamenovi s pristupom",
+    "short": "Glad smanjuju samo tvoji ili dopušteni stražarski kamenovi.",
+    "body": "Uključeno: računa se samo aktivni stražarski kamen na koji imaš pristup, dakle tvoj vlastiti ili onaj na kojem si dopušten. Isključeno: računa se svaki aktivni stražarski kamen, i tuđi. Postavka je [[gc.serverrules|pravilo poslužitelja]]."
+  }
+}

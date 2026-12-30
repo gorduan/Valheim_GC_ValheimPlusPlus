@@ -1,0 +1,72 @@
+{
+  "$locale": "is",
+  "gc.kisten": {
+    "title": "Tengdar kistur og byggingarvalmynd",
+    "short": "Tengdar kistur sýna innihald sitt saman; byggingarvalmyndin sýnir bræðsluofna og fleira og velur kistur fyrir ValheimPlus.",
+    "body": "Modið bætir við þremur eiginleikum:\n- [[gc.kisten.linked]]: nokkrar kistur sem ein stór geymsla\n- [[gc.kisten.stationmenu]]: sjá, taka til baka og fylla innihald bræðsluofna og fleira\n- [[gc.kisten.stationchests]] fyrir ValheimPlus, auk [[gc.kisten.table|galdurborðs úr kistum]]\n\nÞað tilheyrir pakkanum **ValheimPlusPlus** ([[gc.kern.stufe|stig]] 3 „Vanilla+“). Allir þrír eiginleikarnir eru [[gc.serverrules|netþjónareglur]] og þurfa modið líka á netþjóninum, sem er alltaf raunin í þínum eigin heimi; ef netþjónninn hefur modið þurfa allir spilarar það.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Tengdar kistur",
+    "short": "Alt+K tengir kistur við aðalkistu; opnaðu eina þeirra og þú sérð innihald allra.",
+    "body": "Horfðu á kistu og ýttu á Alt+K (stillanlegt): hún verður [[gc.kisten.mainchest|aðalkistan]]. Ýttu svo á sama lykil á hverri kistu sem á að bætast við; að ýta á hann aftur á tengda kistu fjarlægir þá kistu. Þegar þú opnar kistu úr hópnum sýnir glugginn pláss allra kistnanna hvert fyrir neðan annað, og þú getur tekið, geymt, raðað og [[gc.schloesser.itemlock|læst]] hvar sem er.\n\nHver kista heldur sínum eigin hlutum, jafnvel þótt modið vanti einhvern tíma; kista sem einhver annar hefur opna vantar í sýnina. Tengdar kistur eru [[gc.serverrules|netþjónaregla]].",
+    "aliases": [
+      "Tengdar kistur",
+      "tengd kista",
+      "Tengja kistur"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Aðalkista",
+    "short": "Kistan sem aðrar kistur eru tengdar við; pláss hennar koma fyrst í sameiginlegu sýninni.",
+    "body": "Hver hópur [[gc.kisten.linked|tengdra kistna]] hefur nákvæmlega eina aðalkistu, og aðalkistu er ekki hægt að tengja við aðra. Aðeins byggðar kistur með sama aðgangi (opinber eða einkakista) sem þú hefur aðgang að, innan sömu varnarsteina og í mesta lagi {gc_kisten_linked_distance} frá aðalkistunni, er hægt að tengja.\n\nHaltu Alt inni og horfðu á kistu til að lýsa upp hóp hennar: aðalkistan appelsínugul, hinar grænar. Sveimitextinn nefnir fjölda tengdra kistna.",
+    "aliases": [
+      "Aðalkista"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Byggingarvalmynd",
+    "short": "Shift+E við bræðsluofna og fleira: sjá innihaldið, taka til baka málmgrýti og eldsneyti, bæta öllu við.",
+    "body": "Notaðu framleiðslubyggingu eins og bræðsluofn, málmbræðsluofn, viðarbrennsluofn, vindmillu, rokk eða seiðsúrvinnslu með Shift+E: valmyndin sýnir röðina og eldsneytið, þú tekur út hráefni, eldsneyti eða afurðir sem bíða þar, og „Bæta öllu við“ fyllir hana úr eignaskránni þinni. Við býflugnabú, fuglahreiður og kvoðusafnara sýnir hún stigið og uppskerur; E eitt og sér virkar eins og venjulega alls staðar.\n\nMeð ValheimPlus velurðu líka [[gc.kisten.stationchests|inntaks- og úttakskistur]] hér, og við EpicLoot galdurborðið kisturnar fyrir [[gc.kisten.table|efni]] þess. Valmyndin er [[gc.serverrules|netþjónaregla]].",
+    "aliases": [
+      "Byggingarvalmynd",
+      "Innihald og kistur"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Inntaks- og úttakskistur",
+    "short": "Kistur fyrir hverja byggingu fyrir sjálfvirkni ValheimPlus: hvaðan hún er fyllt og hvert afraksturinn fer.",
+    "body": "Í [[gc.kisten.stationmenu|byggingarvalmyndinni]] velurðu [[gc.kisten.inputchests|inntakskistur]] fyrir hvert hráefni og fyrir eldsneyti bræðsluofna og fleira, auk úttakskistna fyrir afurðirnar; býflugnabú, fuglahreiður og kvoðusafnarar hafa aðeins úttakskistur. Án úthlutunar notar ValheimPlus hverja kistu innan drægni eins og áður.\n\nEf þú vilt ljóma úthlutaðar kistur meðan valmyndin er opin: inntök græn, úttök rauð, bæði blá. Eiginleikinn þarf ValheimPlus og er [[gc.serverrules|netþjónaregla]]; með honum getur EpicLoot [[gc.kisten.table|galdurborðið úr kistum]] líka greitt."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Inntakskistur",
+    "short": "Kistur sem bygging eða galdurborðið tekur efni sitt úr, í stað allra kistna í kring.",
+    "body": "Ef hráefni eða eldsneyti byggingar hefur inntakskistur tekur sjálfvirkni ValheimPlus það aðeins úr þeim; það sem hefur enga úthlutun kemur áfram úr hverri kistu innan drægni. EpicLoot galdurborðið hefur eitt sett af inntakskistum fyrir allt [[gc.kisten.table|efni]].\n\nÍ [[gc.kisten.stationmenu|byggingarvalmyndinni]] smellirðu á „Velja“ og svo á kistuna; hægri smellur hættir við. Kistan verður að vera opinber, innan sömu varnarsteina og byggingin og í mesta lagi {gc_kisten_stationchests_distance} í burtu; [[gc.kisten.linked|tengd kista]] kemur með allan hóp sinn. Kistur [[gc.schloesser.chestlock|læstar]] með Alt+L teljast aldrei með.",
+    "aliases": [
+      "Inntakskistur",
+      "inntakskista"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Galdurborð úr kistum",
+    "short": "EpicLoot galdurborðið greiðir kostnað fyrst úr eignaskránni þinni, svo úr kistum.",
+    "body": "Ef eignaskrá þína vantar efni, peninga eða rúnir við EpicLoot galdurborðið greiðir borðið afganginn úr kistum. Án úthlutunar notar það, eins og ValheimPlus smíði (Craft from Chest), hverja kistu innan drægni sinnar og eftir stillingum þess; ef Craft from Chest er slökkt helst það við eignaskrána þína. Ef þú velur [[gc.kisten.inputchests|inntakskistur]] með Shift+E við borðið greiðir það aðeins úr þeim, jafnvel með slökkt á Craft from Chest.\n\nKistur [[gc.schloesser.chestlock|læstar]] með Alt+L og [[gc.schloesser.red|rauðlæstir]] hlutir greiða aldrei. Hlutir í kistum birtast ekki í listunum fyrir fórn eða töfrun; þeir greiða aðeins kostnað.",
+    "aliases": [
+      "Efni fyrir galdurborðið"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoot galdurborð úr kistum",
+    "short": "Netþjónaregla: EpicLoot galdurborðið má líka greiða kostnað úr kistum.",
+    "body": "Núna {gc_kisten_stationchests_table}. Hvernig það virkar er lýst undir [[gc.kisten.table]]. Það þarf EpicLoot og ValheimPlus, [[gc.kisten.stationchests|inntaks- og úttakskistur]] kveiktar og modið líka á netþjóninum; stillingin er [[gc.serverrules|netþjónaregla]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Eitt verður eftir í kistunni",
+    "short": "Netþjónaregla: þegar ValheimPlus tekur úr kistum verður eitt af hverri tegund eftir inni.",
+    "body": "Núna {gc_kisten_keepone}. Við smíði úr kistum, áfyllingu elda, bræðsluofna, eldunarstöðva, gerjunartunna og skjaldrafala, við EpicLoot galdurborðið og gegnum [[gc.kisten.stationchests|inntaks- og úttakskistur]] verður eitt af hverri tegund eftir í hverri kistu. Þannig veit kistan enn hvað á heima í henni, og hrúga allt og röðun setja tegundina aftur þangað. Það síðasta telst ekki með við smíði. Ef [[gc.schloesser.itemlock|rauðlæstur]] hlutur af tegundinni liggur í kistunni má afgangurinn fara. Það sem þú tekur sjálf(ur) út og „taka allt“ verður ekki fyrir áhrifum. Hvenær reglan gildir er stillt fyrir neðan hana: við smíði og byggingu, fyrir vélar, við galdurborðið. Hún þarf ValheimPlus; stillingarnar eru [[gc.serverrules|netþjónareglur]]."
+  }
+}

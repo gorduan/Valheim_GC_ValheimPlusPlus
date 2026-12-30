@@ -1,0 +1,9 @@
+# texte.Finnish.yml - Finnish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Yksi kappale jää arkkuun"
+vpp_t_keepone_desc: "Kun ValheimPlus ottaa arkuista (valmistus, tulet, sulatusuunit, ruoanlaittopisteet, käymisastiat, lumouspöytä, syöttö- ja ulostuloarkut), jokaista lajia jää yksi kappale arkkuun lajittelua ja toimintoa Pinoa kaikki varten."
+vpp_t_keepone_craft_name: "… valmistettaessa ja rakennettaessa"
+vpp_t_keepone_craft_desc: "Myös kun valmistat tai rakennat arkuista (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… koneilla"
+vpp_t_keepone_machines_desc: "Myös kun tulet, sulatusuunit, ruoanlaittopisteet, käymisastiat ja suojageneraattorit täyttyvät arkuista, myös syöttö- ja ulostuloarkkujen kautta."
+vpp_t_keepone_table_name: "… lumouspöydällä"
+vpp_t_keepone_table_desc: "Myös kun EpicLootin lumouspöytä maksaa arkuista."

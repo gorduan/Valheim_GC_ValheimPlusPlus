@@ -1,0 +1,9 @@
+# texte.Latvian.yml - Latvian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Viens gabals paliek kastē"
+vpp_t_keepone_desc: "Kad ValheimPlus ņem no kastēm (amatniecība, ugunskuri, kausētavas, pavārmākslas stacijas, fermentētāji, apburšanas galds, ievades un izvades kastes), no katra veida vienu gabalu atstāj kastē, kārtošanai un kaudžu novietošanai."
+vpp_t_keepone_craft_name: "… amatniecībā un būvniecībā"
+vpp_t_keepone_craft_desc: "Arī tad, kad tu izgatavo vai būvē no kastēm (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… iekārtām"
+vpp_t_keepone_machines_desc: "Arī tad, kad ugunskuri, kausētavas, pavārmākslas stacijas, fermentētāji un vairoga ģeneratori papildinās krājumus no kastēm, arī caur ievades un izvades kastēm."
+vpp_t_keepone_table_name: "… pie apburšanas galda"
+vpp_t_keepone_table_desc: "Arī tad, kad EpicLoot apburšanas galds maksā no kastēm."

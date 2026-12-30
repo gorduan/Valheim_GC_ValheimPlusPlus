@@ -1,0 +1,32 @@
+{
+  "$locale": "sv",
+  "gc.baeume": {
+    "title": "Träd återväxer",
+    "short": "Trädstubbar växer tillbaka till ett träd efter en plantas växttid.",
+    "body": "Modden låter fällda träd [[gc.baeume.treeregrow|växa tillbaka]]: efter väntetiden blir stubben till samma träd igen. Den tillhör paketet **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 4 ”GC lätt”), och servern och alla spelare behöver den.\n\nOmkopplaren och väntetiderna är [[gc.serverrules|serverregler]]; bara [[gc.baeume.treeregrowhover|den återstående tiden på stubbar]] är upp till dig.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Träd växer tillbaka",
+    "short": "Stubbar blir till samma träd igen efter växttiden för dess planta.",
+    "body": "När ett träd fälls minns dess stubbe vilket träd som stod där och får det att dyka upp igen med en växtanimation efter väntetiden. Väntetiden är den för motsvarande planta i spelet; träd utan planta, till exempel i [[valheim.biome.swamp|Träsk]] eller [[valheim.biome.ashlands|Askland]], behöver {gc_baeume_treeregrow_fallback}, och en [[gc.baeume.treeregrow_override|fast väntetid]] ersätter båda. Tiden går i speltid och sparas i stubben, även över omstarter.\n\nTar du bort stubben eller bygger något precis på den växer ingenting tillbaka. Stubbar från världsgenereringen förblir stubbar."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fast väntetid",
+    "short": "0 använder plantans växttid; över 0 gäller denna speltid för alla träd.",
+    "body": "Just nu {gc_baeume_treeregrow_override}. Vid 0 väntar varje stubbe lika länge som plantan för sitt träd; om en annan mod ändrar den tiden gäller dess värde. Över 0 gäller tiden för alla träd, även de utan planta; en Valheim-dag varar 30 minuter. Fasta tider varierar med den [[gc.baeume.treeregrow_spread|slumpmässiga spridningen]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Slumpmässig spridning",
+    "short": "Varierar fasta väntetider så att inte alla träd växer tillbaka samtidigt.",
+    "body": "Just nu {gc_baeume_treeregrow_spread}; 0.25 betyder plus eller minus 25 %. Den gäller den [[gc.baeume.treeregrow_override|fasta väntetiden]] och tiden utan planta, eftersom plantornas tider redan har sitt eget spann."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Återstående tid på stubbar",
+    "short": "Texten när du pekar på en stubbe visar när trädet växer tillbaka.",
+    "body": "När du tittar på en stubbe visas dess status som på växter: återstående tid, ”växer tillbaka när som helst” eller ”blockerad av en byggdel”. Stubbar som inte [[gc.baeume.treeregrow|växer tillbaka]] visar inget av detta. Den här visningen är din egen inställning."
+  }
+}

@@ -1,0 +1,9 @@
+# texte.Dutch.yml - Dutch. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Eén blijft in de kist"
+vpp_t_keepone_desc: "Als ValheimPlus iets uit kisten haalt (maken, vuren, smelterijen, kookplaatsen, fermenteervaten, betoveringstafel, invoer- en uitvoerkisten), blijft van elke soort één stuk in de kist, voor sorteren en alles stapelen."
+vpp_t_keepone_craft_name: "… bij maken en bouwen"
+vpp_t_keepone_craft_desc: "Ook als je uit kisten maakt of bouwt (ValheimPlus craft from chest)."
+vpp_t_keepone_machines_name: "… bij machines"
+vpp_t_keepone_machines_desc: "Ook als vuren, smelterijen, kookplaatsen, fermenteervaten en schildgeneratoren uit kisten bijvullen, ook via invoer- en uitvoerkisten."
+vpp_t_keepone_table_name: "… bij de betoveringstafel"
+vpp_t_keepone_table_desc: "Ook als de EpicLoot-betoveringstafel uit kisten betaalt."

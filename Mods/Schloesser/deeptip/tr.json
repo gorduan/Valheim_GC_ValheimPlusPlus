@@ -1,0 +1,51 @@
+{
+  "$locale": "tr",
+  "gc.schloesser": {
+    "title": "Kilitler",
+    "short": "Eşyalar için beyaz ve kırmızı kilitler ve sandıkları ValheimPlus otomasyonundan uzak tutan bir kilit.",
+    "body": "Mod iki özellik ekler: [[gc.schloesser.itemlock|eşya kilitleri]] ([[gc.schloesser.white|beyaz]] ve [[gc.schloesser.red|kırmızı kilit]]) ve [[gc.schloesser.chestlock|otomasyona karşı sandık kilidi]]. EpicLoot ile kilitler [[gc.schloesser.epicloot|büyüleme masasında]] da korur.\n\n**ValheimPlusPlus** paketine ([[gc.kern.stufe|seviye]] 2 “Vanilla”) aittir. Eşya kilitleri yalnızca senin tarafında modla çalışır, sandık kilidi için sunucuda da gerekir; sunucuda mod varsa tüm oyuncuların buna ihtiyacı vardır. [[gc.option|GC Option menüsünde]] ayarla.",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Eşyaları kilitle",
+    "short": "Alt+sol tık bir eşyaya beyaz kilit, Alt+sağ tık kırmızı kilit koyar.",
+    "body": "Kilit tuşuna (şu an {gc_schloesser_itemlock_key}) basılı tut ve bir eşyaya tıkla: sol tık [[gc.schloesser.white|beyaz kilidi]], sağ tık [[gc.schloesser.red|kırmızı kilidi]] koyar veya kaldırır. Bu, kendi envanterinde ve açık sandıklarda, el arabalarında ve gemilerde çalışır; yuvanın köşesindeki bir kilit simgesi ve ipucundaki bir satır bunu gösterir.\n\nKilitli eşyalar yuvalarını korur: yığınlama ve “Hepsini al” onlara dokunmaz ve ölümden sonra [[gc.schloesser.itemlock_grave|yuvalarına]] geri dönerler. Kilit kaydetmeyi, bırakmayı, almayı ve geliştirmeyi atlatır. EpicLoot ile [[gc.schloesser.epicloot|büyüleme masasında]] da korur."
+  },
+  "gc.schloesser.white": {
+    "title": "Beyaz kilit",
+    "short": "Eşya yuvasını korur: depolanmaz, sıralanmaz ve ölümden sonra yuvasına döner.",
+    "body": "Beyaz kilitli bir eşya sandıklara yığınlanmaz (yığınları yerleştir, E'ye basılı tutma, ValheimPlus otomatik yığınlama) ve sandıklardan ve araçlardan “Hepsini al” yapıldığında yerinde kalır. Sıralama ve yok etme ona dokunmaz ve mezarını boşalttığında [[gc.schloesser.itemlock_grave|eski yuvasına]] geri gider.\n\nÜretim ve inşa onu kullanabilir; bunun asla olmaması gerekiyorsa [[gc.schloesser.red|kırmızı kilidi]] kullan. Varsayılan olarak aynı türden yeni eşyalar beyaz yığına girer. EpicLoot büyüleme masasında [[gc.schloesser.epicloot|korunur]] ama orada maliyetleri ödeyebilir.",
+    "aliases": [
+      "Beyaz kilit"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Kırmızı kilit",
+    "short": "Beyaz kilit gibi; ayrıca üretim, geliştirme ve inşa eşyayı sandıklardan bile asla kullanmaz.",
+    "body": "Kırmızı kilitli bir eşya üretim, geliştirme ve inşa için sayılmaz; ValheimPlus “Craft from Chest” üzerinden bile değil ve miktar göstergesi onu dışarıda bırakır. Eritme fırınları, fırınlar veya ateşler gibi ValheimPlus makineleri onu sandıklardan almaz. Geri kalan her şey [[gc.schloesser.white|beyaz kilitteki]] gibidir.\n\nVarsayılan olarak aynı türden yeni eşyalar kendi yığınını alır; kırmızı yığına girerlerse onlar da kilitlenir. EpicLoot büyüleme masasında kırmızı kilitli eşyalar [[gc.schloesser.epicloot|asla ödeme yapmaz]].",
+    "aliases": [
+      "Kırmızı kilit"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Büyüleme masasında kilitler",
+    "short": "EpicLoot ile kilitli eşyalar kurban, büyü bozma, tanımlama ve rün kaynağı olarak sunulmaz.",
+    "body": "EpicLoot büyüleme masasının bir eşyayı tüketen ya da ondan bir şey alan her penceresi, [[gc.schloesser.white|beyaz]] veya [[gc.schloesser.red|kırmızı kilitli]] eşyaları atlar: kurban etme, büyü bozma, tanımlama, rün çıkarma ve kaynak olarak rünler ile set rünleri. Kilitli bir eşyayı büyülemek ve güçlendirmek izinli kalır, çünkü eşya tüketilmez, değiştirilir.\n\nÖdeme üretimdeki gibi işler: beyaz kilitli eşyalar maliyetleri ödeyebilir, kırmızı kilitliler asla. EpicLoot olmadan hiçbir şey değişmez."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Ölümden sonra yuvasına geri",
+    "short": "Kendi mezarını boşalttığında tüm eşyalar eski yuvalarına döner.",
+    "body": "Buna Arayüz Çubuğu (1–8) da dahildir. Yuvada başka bir şey duruyorsa o, mümkünse Arayüz Çubuğu dışındaki boş bir yuvaya taşınır. Boş yuva yoksa kilitli eşyalar yer değiştirir ve yerinden edilen eşya mezarda kalır; kilitli olmayan eşyalar ise o durumda hiçbir şeyi yerinden etmez. Kuşanılmış eşyalar ve görev eşyaları bu yolla asla mezara gitmez. Bir mesaj kaç eşyanın geri geldiğini ve kaçının taşındığını söyler; envanterine artık sığmayanlar vanilla'daki gibi mezarda kalır."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Sandıkları otomasyona karşı kilitle",
+    "short": "Alt+L bir sandığı ValheimPlus makinelerine, sandıklardan üretime ve otomatik yığınlamaya karşı kilitler.",
+    "body": "İnşa edilmiş bir sandığa bak ve Alt+L'ye bas (ayarlanabilir): otomasyona karşı kilitlenir, ikinci basış kilidi açar. ValheimPlus bundan ne yakıt ya da cevher alır ne de içine ürün koyar ve onu Craft from Chest ile otomatik yığınlama için kullanmaz; GC modları da ona dokunmaz. Sandığın imleç metni “Otomasyona karşı kilitli” gösterir.\n\nKilit bir [[gc.serverrules|sunucu kuralıdır]] ve sunucuda da modu gerektirir; menü onu yalnızca ValheimPlus ile listeler.",
+    "aliases": [
+      "Otomasyon kilidi",
+      "Otomasyona karşı kilitli"
+    ]
+  }
+}

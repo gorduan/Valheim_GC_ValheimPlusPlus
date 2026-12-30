@@ -1,0 +1,18 @@
+{
+  "$locale": "no",
+  "gc.stackfix": {
+    "title": "Automatisk stabelfiks for ValheimPlus",
+    "short": "ValheimPlus auto-stabling lagrer også rustning, smykker og EpicLoot-gjenstander; hurtigtastlinjen forblir beskyttet.",
+    "body": "Modden legger til to funksjoner: [[gc.stackfix.stackfix|lagring av rustning, smykker og EpicLoot-materialer]], som bare virker med ValheimPlus, og [[gc.stackfix.hotbar|beskyttelse av hurtigtastlinjen]]. Den hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 3 «Vanilla+») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nStill den inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Lagre rustning, smykker og EpicLoot-materialer",
+    "short": "ValheimPlus auto-stabling legger rustning, skjold, smykker og EpicLoot-materialer i passende kister igjen.",
+    "body": "Er ValheimPlus satt til å ignorere utstyr ved auto-stabling, hopper det over hver gjenstand som kan utstyres, så EpicLoot-gjenstander kommer aldri til kisten, selv om den har den samme gjenstanden. Med denne funksjonen havner rustning, skjold og smykker, også magiske, igjen i kister som har den samme gjenstanden. Det samme gjelder EpicLoot-materialer som støv, essenser, reagenser, runesteiner og splintersteiner, som ValheimPlus forveksler med ammunisjon på grunn av et stikkord.\n\nVåpen, verktøy, fakler og ekte ammunisjon følger fortsatt ValheimPlus-innstillingen. Utstyrte gjenstander, [[gc.stackfix.hotbar|hurtigtastlinjen]] hvis du vil, og [[gc.schloesser.itemlock|låste gjenstander]] blir i inventaret ditt."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Beskytt hurtigtastlinjen",
+    "short": "Gjenstander i øverste inventarrad stables aldri inn i kister.",
+    "body": "Dette gjelder all stabling fra inventaret ditt inn i kister, med eller uten ValheimPlus: knappen «Plasser stabler», å holde inne E ved en kiste og ValheimPlus auto-stabling. Så verktøy, våpen og mat på tastene 1 til 8 blir hos deg. Enkeltgjenstander beskytter du hvor som helst med [[gc.schloesser.itemlock|låsene]]."
+  }
+}

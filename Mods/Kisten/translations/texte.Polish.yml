@@ -1,0 +1,9 @@
+# texte.Polish.yml - Polish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Jedna sztuka zostaje w skrzyni"
+vpp_t_keepone_desc: "Gdy ValheimPlus coś bierze ze skrzyń (wytwarzanie, ogniska, odlewnie, stanowiska do gotowania, fermentatory, stół do zaklinania, skrzynie wejściowe i wyjściowe), z każdego rodzaju jedna sztuka zostaje w skrzyni, na potrzeby sortowania i „Umieść stosy”."
+vpp_t_keepone_craft_name: "… przy wytwarzaniu i budowaniu"
+vpp_t_keepone_craft_desc: "Także gdy wytwarzasz lub budujesz ze skrzyń (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… przy maszynach"
+vpp_t_keepone_machines_desc: "Także gdy ogniska, odlewnie, stanowiska do gotowania, fermentatory i generatory tarczy uzupełniają zapasy ze skrzyń, również przez skrzynie wejściowe i wyjściowe."
+vpp_t_keepone_table_name: "… przy stole do zaklinania"
+vpp_t_keepone_table_desc: "Także gdy stół do zaklinania EpicLoot płaci ze skrzyń."

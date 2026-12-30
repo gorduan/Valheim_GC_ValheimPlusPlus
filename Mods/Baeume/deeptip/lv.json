@@ -1,0 +1,32 @@
+{
+  "$locale": "lv",
+  "gc.baeume": {
+    "title": "Koki izaug no jauna (modifikācija)",
+    "short": "Koku celmi pēc stāda augšanas laika atkal izaug par koku.",
+    "body": "Modifikācija ļauj nogāztajiem kokiem [[gc.baeume.treeregrow|izaugt no jauna]]: pēc gaidīšanas laika celms atkal kļūst par to pašu koku. Tā pieder pie pakotnes **ValheimPlusPlus** ([[gc.kern.stufe|pakāpe]] 4 “GC light”), un tā vajadzīga serverim un visiem spēlētājiem.\n\nSlēdzis un gaidīšanas laiki ir [[gc.serverrules|servera noteikumi]]; tikai [[gc.baeume.treeregrowhover|atlikušo laiku pie celmiem]] tu iestati pats.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Koki izaug no jauna",
+    "short": "Celmi pēc sava stāda augšanas laika atkal kļūst par to pašu koku.",
+    "body": "Kad koks tiek nogāzts, tā celms atceras, kāds koks tur stāvēja, un pēc gaidīšanas laika liek tam atkal parādīties ar augšanas animāciju. Gaidīšanas laiks atbilst attiecīgajam stādam spēlē; kokiem bez stāda, piemēram, [[valheim.biome.swamp|Purvā]] vai [[valheim.biome.ashlands|Pīšļulaukos]], vajag {gc_baeume_treeregrow_fallback}, un [[gc.baeume.treeregrow_override|fiksēts gaidīšanas laiks]] aizstāj abus. Laiks skrien spēles laikā un tiek glabāts celmā, arī pēc restartiem.\n\nJa tu noņem celmu vai uzbūvē kaut ko tieši uz tā, nekas neizaug. Celmi no pasaules ģenerēšanas paliek celmi."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fiksēts gaidīšanas laiks",
+    "short": "0 izmanto stāda augšanas laiku; virs 0 šis spēles laiks attiecas uz visiem kokiem.",
+    "body": "Pašlaik {gc_baeume_treeregrow_override}. Ja ir 0, katrs celms gaida tikpat ilgi kā sava koka stāds; ja cita modifikācija maina šo laiku, spēkā ir tās vērtība. Virs 0 laiks attiecas uz visiem kokiem, arī tiem bez stāda; viena Valheim diena ilgst 30 minūtes. Fiksētie laiki svārstās ap [[gc.baeume.treeregrow_spread|nejaušo novirzi]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Nejauša novirze",
+    "short": "Izklaida fiksētos gaidīšanas laikus, lai ne visi koki izaugtu vienlaikus.",
+    "body": "Pašlaik {gc_baeume_treeregrow_spread}; 0,25 nozīmē plus vai mīnus 25 %. Tā attiecas uz [[gc.baeume.treeregrow_override|fiksēto gaidīšanas laiku]] un gaidīšanas laiku bez stāda, jo stādu laikiem jau ir sava izkliede."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Atlikušais laiks pie celmiem",
+    "short": "Celma uzvedes teksts parāda, kad koks izaugs no jauna.",
+    "body": "Kad tu skaties uz celmu, tā stāvoklis tiek rādīts kā augiem: atlikušais laiks, “izaugs jebkurā brīdī” vai “traucē būvdaļa”. Celmi, kas neaug [[gc.baeume.treeregrow|no jauna]], no tā neko nerāda. Šis attēlojums ir tavs paša uzstādījums."
+  }
+}

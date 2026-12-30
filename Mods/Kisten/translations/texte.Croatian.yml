@@ -1,0 +1,9 @@
+# texte.Croatian.yml - Croatian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Jedan komad ostaje u škrinji"
+vpp_t_keepone_desc: "Kad ValheimPlus uzima iz škrinja (izrada, vatre, otaljivači, stanice za kuhanje, fermentori, stol za začaravanje, ulazne i izlazne škrinje), po jedan komad svake vrste ostaje u škrinji, za sortiranje i slaganje svega."
+vpp_t_keepone_craft_name: "… pri izradi i građenju"
+vpp_t_keepone_craft_desc: "Također kad izrađuješ ili gradiš iz škrinja (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… kod strojeva"
+vpp_t_keepone_machines_desc: "Također kad se vatre, otaljivači, stanice za kuhanje, fermentori i generatori štita dopunjuju iz škrinja, i preko ulaznih i izlaznih škrinja."
+vpp_t_keepone_table_name: "… na stolu za začaravanje"
+vpp_t_keepone_table_desc: "Također kad EpicLoot stol za začaravanje plaća iz škrinja."

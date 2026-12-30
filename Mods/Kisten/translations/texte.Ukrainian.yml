@@ -1,0 +1,9 @@
+# texte.Ukrainian.yml - Ukrainian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Один предмет лишається у скрині"
+vpp_t_keepone_desc: "Коли ValheimPlus бере щось зі скринь (виготовлення, вогнища, плавильні, кухонні станції, ферментатори, стіл зачаровування, скрині входу й виходу), з кожного виду в скрині лишається один предмет — для сортування та «Зробити стос»."
+vpp_t_keepone_craft_name: "… під час виготовлення й будівництва"
+vpp_t_keepone_craft_desc: "Також коли ви виготовляєте або будуєте зі скринь (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… для машин"
+vpp_t_keepone_machines_desc: "Також коли вогнища, плавильні, кухонні станції, ферментатори й генератори щита поповнюються зі скринь, зокрема через скрині входу й виходу."
+vpp_t_keepone_table_name: "… біля столу зачаровування"
+vpp_t_keepone_table_desc: "Також коли стіл зачаровування EpicLoot платить зі скринь."

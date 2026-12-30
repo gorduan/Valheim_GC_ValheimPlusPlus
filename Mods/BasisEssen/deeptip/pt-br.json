@@ -1,0 +1,21 @@
+{
+  "$locale": "pt-br",
+  "gc.basisessen": {
+    "title": "Menos fome na base (mod)",
+    "short": "A comida acaba mais devagar em uma bancada e dentro de uma proteção.",
+    "body": "O mod traz [[gc.basisessen.basefood|menos fome na base]]: ao alcance de uma bancada ou de uma proteção ativa, sua comida dura mais. Ele faz parte do pacote **ValheimPlusPlus** ([[gc.kern.stufe|nível]] 4 “GC leve”); o servidor e todos os jogadores precisam dele, e todos os valores dele são [[gc.serverrules|regras do servidor]].\n\nComo facilita o jogo, ele soma uma compensação de 1% por chefe derrotado à [[gc.kern.bossscale|progressão dos chefes]] enquanto estiver ligado; vale o maior valor entre todos os mods ativos.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Menos fome na base",
+    "short": "A comida dura mais ao alcance de uma bancada ou de uma proteção ativa.",
+    "body": "Dentro do raio de construção de uma [[valheim.station.workbench|bancada]], sua perda de fome diminui em {gc_basisessen_basefood_workbench}, então sua [[valheim.food.food|comida]] dura mais; dentro de uma proteção ativa, ela diminui em {gc_basisessen_basefood_ward}. 100% significa nenhuma perda de fome, e se você estiver nas duas áreas, vale o maior valor.\n\nPor padrão, só a bancada conta como estação, e só proteções às quais você tem [[gc.basisessen.basefood_access|acesso]]. Outros mods que alteram a duração da comida, como o ValheimPlus, continuam funcionando; a economia vem somada."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Só proteções com acesso",
+    "short": "Só proteções suas ou com permissão reduzem a fome.",
+    "body": "Ligado: só conta uma proteção ativa à qual você tem acesso, ou seja, a sua própria ou uma na qual você tem permissão. Desligado: toda proteção ativa conta, inclusive a de outra pessoa. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  }
+}

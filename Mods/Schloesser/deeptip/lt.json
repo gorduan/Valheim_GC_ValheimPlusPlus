@@ -1,0 +1,51 @@
+{
+  "$locale": "lt",
+  "gc.schloesser": {
+    "title": "Spynos",
+    "short": "Balta ir raudona daiktų spynos bei spyna, sauganti skrynias nuo ValheimPlus automatikos.",
+    "body": "Modifikacija prideda dvi funkcijas: [[gc.schloesser.itemlock|daiktų spynas]] su [[gc.schloesser.white|balta]] ir [[gc.schloesser.red|raudona spyna]] bei [[gc.schloesser.chestlock|skrynios spyną nuo automatikos]]. Su EpicLoot spynos saugo ir [[gc.schloesser.epicloot|Užburti stale]].\n\nJi priklauso paketui **ValheimPlusPlus** ([[gc.kern.stufe|lygis]] 2 „Vanilla“). Daiktų spynos su modifikacija veikia vien pas jus, skrynios spynai jos reikia ir serveryje; jei serveris turi modifikaciją, jos reikia visiems žaidėjams. Nustatykite [[gc.option|GC Option meniu]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Užfiksuoti daiktus",
+    "short": "Alt+kairysis spustelėjimas uždeda baltą spyną ant daikto, Alt+dešinysis – raudoną.",
+    "body": "Laikykite spynos klavišą (šiuo metu {gc_schloesser_itemlock_key}) ir spustelėkite daiktą: kairysis spustelėjimas uždeda arba nuima [[gc.schloesser.white|baltą spyną]], dešinysis – [[gc.schloesser.red|raudoną]]. Tai veikia jūsų inventoriuje ir atidarytose skryniose, vežimuose bei laivuose; spynos piktograma vietos kampe ir eilutė aprašyme tai parodo.\n\nUžfiksuoti daiktai išlaiko savo vietą: krovimas ir „Paimti viską“ jų neliečia, o po mirties jie grįžta [[gc.schloesser.itemlock_grave|į savo vietą]]. Spyna išlieka išsaugojus, išmetus, pakėlus ir patobulinus. Su EpicLoot ji saugo ir [[gc.schloesser.epicloot|Užburti stale]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Balta spyna",
+    "short": "Daiktas išlaiko savo vietą: nededamas į skrynias, nerūšiuojamas ir po mirties grįžta į vietą.",
+    "body": "Baltai užfiksuotas daiktas krovimo metu nepatenka į skrynias (krūvų dėjimas, laikant E, ValheimPlus automatinis krovimas) ir „Paimti viską“ iš skrynių bei transporto priemonių lieka vietoje. Rūšiavimas ir sunaikinimas jo nelieka, o ištuštinant jūsų antkapį jis grįžta [[gc.schloesser.itemlock_grave|į senąją vietą]].\n\nGaminimas ir statyba gali jį sunaudoti; jei taip neturi nutikti niekada, naudokite [[gc.schloesser.red|raudoną spyną]]. Pagal numatymą nauji tokios pat rūšies daiktai patenka į baltą krūvą. EpicLoot Užburti stale jis yra [[gc.schloesser.epicloot|apsaugotas]], bet gali padengti kainą.",
+    "aliases": [
+      "balta spyna"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Raudona spyna",
+    "short": "Kaip balta spyna, be to, gaminimas, tobulinimas ir statyba daikto niekada nenaudoja, net iš skrynių.",
+    "body": "Raudonai užfiksuotas daiktas neskaičiuojamas gaminant, tobulinant ir statant, net per ValheimPlus „Craft from Chest“, o kiekio rodinys jo praleidžia. ValheimPlus mašinos, pavyzdžiui, lydyklos, krosnys ar ugnys, jo iš skrynių neima. Visa kita kaip su [[gc.schloesser.white|balta spyna]].\n\nPagal numatymą nauji tokios pat rūšies daiktai gauna savo krūvą; jei vis tiek patenka į raudoną krūvą, jie taip pat užrakinami. EpicLoot Užburti stale raudoni daiktai [[gc.schloesser.epicloot|niekada nemoka]].",
+    "aliases": [
+      "raudona spyna"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Spynos Užburti stale",
+    "short": "Su EpicLoot daiktai su spyna nesiūlomi aukoti, išburti, atpažinti ar kaip runos šaltinis.",
+    "body": "Kiekvienas EpicLoot Užburti stalo langas, kuris sunaudoja daiktą ar ką nors iš jo paima, praleidžia daiktus su [[gc.schloesser.white|balta]] ar [[gc.schloesser.red|raudona spyna]]: aukojimą, išbūrimą, atpažinimą, runos išėmimą bei runas ir rinkinio runas kaip šaltinį. Užkeikti ir tobulinti užfiksuotą daiktą leidžiama, nes daiktas keičiamas, o ne sunaudojamas.\n\nMokant galioja tas pats kaip gaminant: baltai užfiksuoti daiktai gali padengti kainą, raudonai – niekada. Be EpicLoot niekas nesikeičia."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Po mirties į senąją vietą",
+    "short": "Ištuštinant savo antkapį, visi daiktai grįžta į savo senąją vietą.",
+    "body": "Tai taikoma ir „Hotbar“ (1–8). Jei toje vietoje jau guli kažkas kita, tai pasislenka į laisvą vietą, jei įmanoma, ne „Hotbar“ juostoje. Jei laisvos nėra, užfiksuoti daiktai apsikeičia vietomis, o išstumtas daiktas lieka antkapyje; neužfiksuoti daiktai tada nieko neišstumia. Ekipiruoti daiktai ir užduočių daiktai taip niekada nepatenka į antkapį. Pranešime nurodoma, kiek daiktų grįžo ir kiek buvo perkelta; kas nebetelpa į inventorių, lieka antkapyje kaip Vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Užrakinti skrynias nuo automatikos",
+    "short": "Alt+L užrakina skrynią nuo ValheimPlus mašinų, gaminimo iš skrynių ir automatinio krovimo.",
+    "body": "Pažiūrėkite į pastatytą skrynią ir paspauskite Alt+L (keičiama): ji užrakinama nuo automatikos, o antras paspaudimas ją atlaisvina. Tada ValheimPlus iš jos neima nei kuro, nei rūdos, nededa produktų ir nenaudoja jos „Craft from Chest“ bei automatiniam krovimui; GC modifikacijos jos taip pat nelieka. Skrynios užvedimo tekste rodoma „Užrakinta nuo automatikos“.\n\nSpyna yra [[gc.serverrules|serverio taisyklė]] ir modifikacijos reikia ir serveryje; meniu ji rodoma tik su ValheimPlus.",
+    "aliases": [
+      "automatikos spyna",
+      "Užrakinta nuo automatikos"
+    ]
+  }
+}

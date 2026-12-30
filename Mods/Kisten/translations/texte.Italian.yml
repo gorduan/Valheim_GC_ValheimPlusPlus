@@ -1,0 +1,9 @@
+# texte.Italian.yml - Italian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Un pezzo resta nello scrigno"
+vpp_t_keepone_desc: "Quando ValheimPlus preleva dagli scrigni (lavorazione, fuochi, fonderie, stazioni di cottura, fermentatori, tavolo degli incantamenti, scrigni di ingresso e uscita), di ogni tipo ne resta uno nello scrigno, per l'ordinamento e per Deposita oggetti."
+vpp_t_keepone_craft_name: "… durante lavorazione e costruzione"
+vpp_t_keepone_craft_desc: "Anche quando fabbrichi o costruisci usando gli scrigni (ValheimPlus craft from chest)."
+vpp_t_keepone_machines_name: "… per le macchine"
+vpp_t_keepone_machines_desc: "Anche quando fuochi, fonderie, stazioni di cottura, fermentatori e generatori di scudi si riforniscono dagli scrigni, anche tramite scrigni di ingresso e uscita."
+vpp_t_keepone_table_name: "… al tavolo degli incantamenti"
+vpp_t_keepone_table_desc: "Anche quando il tavolo degli incantamenti di EpicLoot paga dagli scrigni."

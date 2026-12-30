@@ -1,0 +1,51 @@
+{
+  "$locale": "hu",
+  "gc.schloesser": {
+    "title": "Zárak",
+    "short": "Fehér és piros zárak tárgyakhoz, és egy zár, amely távol tartja a ládákat a ValheimPlus automatizálásától.",
+    "body": "A mod két funkciót ad hozzá: a [[gc.schloesser.white|fehér]] és a [[gc.schloesser.red|piros zárral]] működő [[gc.schloesser.itemlock|tárgyzárakat]], valamint az [[gc.schloesser.chestlock|automatizálás elleni ládazárat]]. Az EpicLoottal a zárak a [[gc.schloesser.epicloot|varázsasztalnál]] is védenek.\n\nA **ValheimPlusPlus** csomaghoz tartozik ([[gc.kern.stufe|szint]] 2 „Vanilla”). A tárgyzárak a mod nálad lévő példányával önmagában is működnek, a ládazárhoz a szerveren is szükség van rá; ha a szerveren van a mod, minden játékosnak szüksége van rá. A [[gc.option|GC Option menüben]] állíthatod be.",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Tárgyak zárolása",
+    "short": "Az Alt+bal kattintás fehér, az Alt+jobb kattintás piros zárat tesz egy tárgyra.",
+    "body": "Tartsd nyomva a zárbillentyűt (jelenleg {gc_schloesser_itemlock_key}), és kattints egy tárgyra: a bal kattintás felteszi vagy leveszi a [[gc.schloesser.white|fehér zárat]], a jobb kattintás a [[gc.schloesser.red|pirosat]]. Ez a saját leltáradban és a nyitott ládákban, kocsikban és hajókban működik; a hely sarkában egy zár ikon és a tárgy leírásában egy sor mutatja.\n\nA zárolt tárgyak megtartják a helyüket: a halmozás és a „Mindent elvesz” békén hagyja őket, és halál után [[gc.schloesser.itemlock_grave|a helyükre]] kerülnek vissza. A zár megmarad mentés, eldobás, felvétel és fejlesztés után is. Az EpicLoottal a [[gc.schloesser.epicloot|varázsasztalnál]] is véd."
+  },
+  "gc.schloesser.white": {
+    "title": "Fehér zár",
+    "short": "A tárgy megtartja a helyét: nem tárolódik és nem rendeződik, halál után visszakerül a helyére.",
+    "body": "A fehér zárral ellátott tárgy nem kerül halomba a ládákban (halmok elhelyezése, az E nyomva tartása, a ValheimPlus automatikus halmozása), és a ládákból és járművekből a „Mindent elvesz” nem mozdítja. A rendezés és a megsemmisítés békén hagyja, és amikor kiürited a sírkövedet, [[gc.schloesser.itemlock_grave|a régi helyére]] kerül vissza.\n\nA barkácsolás és az építés használhatja; ha ez soha nem történhet meg, használd a [[gc.schloesser.red|piros zárat]]. Alapértelmezés szerint az azonos fajta új tárgyai a fehér halomba kerülnek. Az EpicLoot varázsasztalánál [[gc.schloesser.epicloot|védett]], de ott fizethet költségeket.",
+    "aliases": [
+      "Fehér zár"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Piros zár",
+    "short": "Mint a fehér zár, és a barkácsolás, fejlesztés és építés soha nem használja a tárgyat, ládából sem.",
+    "body": "A pirosan zárolt tárgy nem számít a barkácsoláshoz, fejlesztéshez és építéshez, még a ValheimPlus „Craft from Chest” funkcióján át sem, és a mennyiségkijelzés kihagyja. A ValheimPlus gépek, például olvasztók, sütők vagy tüzek nem veszik ki a ládákból. Minden más úgy van, mint a [[gc.schloesser.white|fehér zárnál]].\n\nAlapértelmezés szerint az azonos fajta új tárgyai saját halmot kapnak; ha mégis a piros halomba kerülnek, azok is zárolva lesznek. Az EpicLoot varázsasztalánál a pirosan zárolt tárgyak [[gc.schloesser.epicloot|soha nem fizetnek]].",
+    "aliases": [
+      "Piros zár"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Zárak a varázsasztalnál",
+    "short": "Az EpicLoottal a zárolt tárgyakat nem kínálja fel feláldozásra, varázstalanításra, azonosításra vagy rúnaforrásnak.",
+    "body": "Az EpicLoot varázsasztalának minden ablaka, amely elhasznál egy tárgyat, vagy elvesz belőle valamit, kihagyja a [[gc.schloesser.white|fehér]] vagy [[gc.schloesser.red|piros zárral]] ellátott tárgyakat: feláldozás, varázstalanítás, azonosítás, rúnakinyerés, valamint a rúnák és szettrúnák mint forrás. Egy zárolt tárgy elvarázsolása és fokozása megengedett marad, mert a tárgy megváltozik, nem használódik el.\n\nA fizetés úgy működik, mint a barkácsolásnál: a fehér zárral ellátott tárgyak költségeket fizethetnek, a pirosak soha. EpicLoot nélkül semmi sem változik."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Vissza a helyükre halál után",
+    "short": "Ha kiürited a saját sírkövedet, minden tárgy visszakerül a régi helyére.",
+    "body": "Ez a gyorssávra (1–8) is érvényes. Ha a helyen valami más fekszik, az egy szabad helyre kerül, lehetőleg a gyorssávon kívülre. Ha nincs szabad hely, a zárolt tárgyak helyet cserélnek, és a kiszorított tárgy a sírkőben marad; a nem zárolt tárgyak ilyenkor semmit sem szorítanak ki. A felszerelt tárgyak és a küldetéstárgyak soha nem kerülnek így a sírkőbe. Egy üzenet jelzi, hány tárgy került vissza, és hányat helyeztek át; ami már nem fér a leltáradba, a sírkőben marad, mint a vanillában."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Ládák zárolása az automatizálás elől",
+    "short": "Az Alt+L zárolja a ládát a ValheimPlus gépek, a ládákból barkácsolás és az automatikus halmozás elől.",
+    "body": "Nézz egy megépített ládára, és nyomd meg az Alt+L-t (módosítható): zárolva lesz az automatizálás elől, a második nyomás feloldja. A ValheimPlus ezután sem üzemanyagot, sem ércet nem vesz ki belőle, sem terméket nem tesz bele, és nem használja a Craft from Chest és az automatikus halmozás számára; a GC modok is békén hagyják. A láda mutatószövege azt mutatja: „Zárolva az automatizálás elől”.\n\nA zár [[gc.serverrules|szerverszabály]], és a szerveren is szükséges hozzá a mod; a menü csak ValheimPlusszal sorolja fel.",
+    "aliases": [
+      "Automatizálási zár",
+      "Zárolva az automatizálás elől"
+    ]
+  }
+}

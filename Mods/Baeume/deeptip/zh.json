@@ -1,0 +1,32 @@
+{
+  "$locale": "zh",
+  "gc.baeume": {
+    "title": "树木再生",
+    "short": "树墩在树苗的生长时间过后，会重新长成一棵树。",
+    "body": "该模组可以让被砍倒的树木[[gc.baeume.treeregrow|重新长出]]：经过等待时间后，树墩会再次变回同一棵树。它属于**ValheimPlusPlus**包（[[gc.kern.stufe|等级]]4“GC轻度”），服务器和所有玩家都需要它。\n\n开关和等待时间都是[[gc.serverrules|服务器规则]]；只有[[gc.baeume.treeregrowhover|树墩上的剩余时间]]由你自己设置。",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "树木重新生长",
+    "short": "树墩在其树苗的生长时间过后，会变回同一棵树。",
+    "body": "树木被砍倒后，它的树墩会记住那里原本是哪棵树，并在等待时间过后以生长动画让它重新出现。等待时间与游戏中对应树苗的时间一致；没有树苗的树木，例如[[valheim.biome.swamp|泥泞沼泽]]或[[valheim.biome.ashlands|灰烬之地]]中的树木，需要{gc_baeume_treeregrow_fallback}，而[[gc.baeume.treeregrow_override|固定等待时间]]会取代这两者。时间按游戏时间计算，并保存在树墩中，重启后也不会丢失。\n\n如果你移除树墩，或直接在它上面建造东西，就不会再长出树。世界生成时就存在的树墩会一直保持为树墩。"
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "固定等待时间",
+    "short": "0表示采用树苗的生长时间；大于0时，该游戏时间适用于所有树木。",
+    "body": "当前为{gc_baeume_treeregrow_override}。为0时，每个树墩的等待时间与其所属树木的树苗相同；如果其他模组修改了这个时间，则采用其数值。大于0时，该时间适用于所有树木，包括没有树苗的树木；Valheim中的一天持续30分钟。固定时间会按[[gc.baeume.treeregrow_spread|随机偏差]]上下浮动。"
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "随机偏差",
+    "short": "让固定等待时间有所浮动，这样并非所有树木都会同时重新生长。",
+    "body": "当前为{gc_baeume_treeregrow_spread}；0.25表示上下浮动25%。它适用于[[gc.baeume.treeregrow_override|固定等待时间]]和没有树苗时的等待时间，因为树苗的时间本身已有各自的范围。"
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "树墩上的剩余时间",
+    "short": "查看树墩时，悬停文字会显示这棵树何时重新长出。",
+    "body": "当你看向树墩时，它的状态会像植物一样显示：剩余时间、“马上重新长出”或“被建造部件挡住”。不会[[gc.baeume.treeregrow|重新长出]]的树墩不会显示这些内容。这一显示由你自己设置。"
+  }
+}

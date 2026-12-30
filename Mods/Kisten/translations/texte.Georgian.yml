@@ -1,0 +1,9 @@
+# texte.Georgian.yml - Georgian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "ერთი რჩება სუნდუკში"
+vpp_t_keepone_desc: "როცა ValheimPlus სუნდუკებიდან რაღაცას იღებს (დამზადება, ცეცხლები, სადნობები, სამზარეულო, დუღილის ჭურჭელი, მოჯადოების მაგიდა, შესასვლელი და გამოსასვლელი სუნდუკები), თითო სახეობის ერთი ცალი სუნდუკში რჩება, დახარისხებისა და დასტების დადებისთვის."
+vpp_t_keepone_craft_name: "… დამზადებისა და აშენებისას"
+vpp_t_keepone_craft_desc: "ასევე მაშინ, როცა სუნდუკებიდან ამზადებთ ან აშენებთ (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… მანქანებისთვის"
+vpp_t_keepone_machines_desc: "ასევე მაშინ, როცა ცეცხლები, სადნობები, სამზარეულო, დუღილის ჭურჭელი და ფარის გენერატორი სუნდუკებიდან ივსება, შესასვლელი და გამოსასვლელი სუნდუკების გავლითაც."
+vpp_t_keepone_table_name: "… მოჯადოების მაგიდასთან"
+vpp_t_keepone_table_desc: "ასევე მაშინ, როცა EpicLoot-ის მოჯადოების მაგიდა სუნდუკებიდან იხდის."

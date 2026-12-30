@@ -1,0 +1,51 @@
+{
+  "$locale": "sv",
+  "gc.schloesser": {
+    "title": "Lås",
+    "short": "Vita och röda lås för föremål och ett lås som håller kistor borta från ValheimPlus-automatisering.",
+    "body": "Modden lägger till två funktioner: [[gc.schloesser.itemlock|föremålslås]] med det [[gc.schloesser.white|vita]] och det [[gc.schloesser.red|röda låset]], och [[gc.schloesser.chestlock|kistlåset mot automatisering]]. Med EpicLoot skyddar låsen också vid [[gc.schloesser.epicloot|förtrollningsbordet]].\n\nDen tillhör paketet **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 2 ”Vanilla”). Föremålslås fungerar med modden bara hos dig, kistlåset behöver den också på servern; om servern har modden behöver alla spelare den. Ställ in den i [[gc.option|menyn GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Lås föremål",
+    "short": "Alt+vänsterklick sätter ett vitt lås på ett föremål, Alt+högerklick ett rött.",
+    "body": "Håll in låstangenten (just nu {gc_schloesser_itemlock_key}) och klicka på ett föremål: vänsterklick sätter eller tar bort det [[gc.schloesser.white|vita låset]], högerklick det [[gc.schloesser.red|röda]]. Det fungerar i ditt eget inventarium och i öppna kistor, vagnar och skepp; en låsikon i hörnet av platsen och en rad i tooltipen visar det.\n\nLåsta föremål behåller sin plats: stapling och ”Ta allt” lämnar dem ifred, och efter döden återvänder de [[gc.schloesser.itemlock_grave|till sin plats]]. Låset överlever sparande, släppande, upptagning och uppgradering. Med EpicLoot skyddar det också vid [[gc.schloesser.epicloot|förtrollningsbordet]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Vitt lås",
+    "short": "Föremålet behåller sin plats: det lagras eller sorteras inte och återvänder till sin plats efter döden.",
+    "body": "Ett vitlåst föremål staplas inte in i kistor (placera staplar, att hålla E, ValheimPlus autostapling) och stannar kvar vid ”Ta allt” från kistor och fordon. Sortering och förstöring lämnar det ifred, och när du tömmer din gravsten går det tillbaka [[gc.schloesser.itemlock_grave|till sin gamla plats]].\n\nTillverkning och byggande får använda det; om det aldrig får hända, använd det [[gc.schloesser.red|röda låset]]. Som standard hamnar nya föremål av samma slag i den vita högen. Vid EpicLoots förtrollningsbord är det [[gc.schloesser.epicloot|skyddat]] men får betala kostnader där.",
+    "aliases": [
+      "Vitt lås"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Rött lås",
+    "short": "Som det vita låset, och tillverkning, uppgradering och byggande använder aldrig föremålet, inte ens från kistor.",
+    "body": "Ett rödlåst föremål räknas inte för tillverkning, uppgradering och byggande, inte ens via ValheimPlus ”Craft from Chest”, och mängdvisningen utelämnar det. ValheimPlus-maskiner som smältugnar, ugnar eller eldar tar det inte från kistor. Allt annat är som med det [[gc.schloesser.white|vita låset]].\n\nSom standard får nya föremål av samma slag en egen stapel; om de ändå hamnar i den röda staplen blir de också låsta. Vid EpicLoots förtrollningsbord [[gc.schloesser.epicloot|betalar]] rödlåsta föremål aldrig.",
+    "aliases": [
+      "Rött lås"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Lås vid förtrollningsbordet",
+    "short": "Med EpicLoot erbjuds inte låsta föremål för offer, avförtrollning, identifiering eller som runkälla.",
+    "body": "Varje fönster i EpicLoots förtrollningsbord som förbrukar ett föremål eller tar något från det hoppar över föremål med ett [[gc.schloesser.white|vitt]] eller [[gc.schloesser.red|rött lås]]: offer, avförtrollning, identifiering, runutvinning, och runor och uppsättningsrunor som källa. Förtrollning och förstärkning av ett låst föremål förblir tillåtna, eftersom föremålet ändras, inte förbrukas.\n\nBetalning fungerar som vid tillverkning: vitlåsta föremål får betala kostnader, rödlåsta aldrig. Utan EpicLoot ändras ingenting."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Tillbaka till sin plats efter döden",
+    "short": "När du tömmer din egen gravsten återvänder alla föremål till sin gamla plats.",
+    "body": "Det gäller även snabbfältet (1–8). Om något annat ligger på platsen flyttas det till en ledig plats, om möjligt utanför snabbfältet. Om ingen är ledig byter låsta föremål plats och det undanträngda föremålet stannar i gravstenen; föremål som inte är låsta tränger då inte undan något. Rustade föremål och uppdragsföremål hamnar aldrig i gravstenen på det här sättet. Ett meddelande anger hur många föremål som kom tillbaka och hur många som flyttades; det som inte längre ryms i ditt inventarium stannar i gravstenen som i vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Lås kistor för automatisering",
+    "short": "Alt+L låser en kista för ValheimPlus-maskiner, tillverkning från kistor och autostapling.",
+    "body": "Titta på en byggd kista och tryck Alt+L (går att ändra): den är då låst för automatisering, och ett andra tryck släpper den. ValheimPlus tar då varken bränsle eller malm från den eller lägger produkter i den, och använder den inte för Craft from Chest och autostapling; GC-moddarna lämnar den också ifred. Kistans text när du pekar på den visar ”Låst för automatisering”.\n\nLåset är en [[gc.serverrules|serverregel]] och kräver modden på servern också; menyn listar det bara med ValheimPlus.",
+    "aliases": [
+      "Automatiseringslås",
+      "Låst för automatisering"
+    ]
+  }
+}

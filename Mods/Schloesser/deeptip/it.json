@@ -1,0 +1,51 @@
+{
+  "$locale": "it",
+  "gc.schloesser": {
+    "title": "Serrature",
+    "short": "Lucchetti bianchi e rossi per gli oggetti e un blocco che tiene gli scrigni lontani dall'automazione di ValheimPlus.",
+    "body": "La mod aggiunge due funzioni: i [[gc.schloesser.itemlock|blocchi degli oggetti]] con il [[gc.schloesser.white|lucchetto bianco]] e il [[gc.schloesser.red|lucchetto rosso]] e il [[gc.schloesser.chestlock|blocco degli scrigni contro l'automazione]]. Con EpicLoot i lucchetti proteggono anche al [[gc.schloesser.epicloot|tavolo degli incantamenti]].\n\nFa parte del pacchetto **ValheimPlusPlus** ([[gc.kern.stufe|livello]] 2 “Vanilla”). I blocchi degli oggetti funzionano con la mod dal solo tuo lato, il blocco degli scrigni la richiede anche sul server; se il server ha la mod, servono a tutti i giocatori. Impostala nel [[gc.option|menu GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Bloccare gli oggetti",
+    "short": "Alt+clic sinistro mette un lucchetto bianco su un oggetto, Alt+clic destro uno rosso.",
+    "body": "Tieni premuto il tasto del lucchetto (attualmente {gc_schloesser_itemlock_key}) e fai clic su un oggetto: il clic sinistro mette o toglie il [[gc.schloesser.white|lucchetto bianco]], il clic destro quello [[gc.schloesser.red|rosso]]. Funziona nel tuo inventario e negli scrigni, carretti e navi aperti; un'icona di lucchetto nell'angolo dello slot e una riga nel tooltip lo indicano.\n\nGli oggetti bloccati mantengono il loro slot: impilare e “Prendi tutto” li lasciano stare e dopo la morte tornano [[gc.schloesser.itemlock_grave|al loro slot]]. Il lucchetto resta quando salvi, lasci a terra, raccogli e potenzi. Con EpicLoot protegge anche al [[gc.schloesser.epicloot|tavolo degli incantamenti]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Lucchetto bianco",
+    "short": "L'oggetto mantiene il suo slot: non viene depositato né ordinato e dopo la morte torna al suo slot.",
+    "body": "Un oggetto con il lucchetto bianco non viene impilato negli scrigni (Deposita oggetti, tenere premuto E, auto-stack di ValheimPlus) e resta fermo con “Prendi tutto” da scrigni e veicoli. L'ordinamento e il cestino lo lasciano stare e quando svuoti la tua lapide torna [[gc.schloesser.itemlock_grave|al suo vecchio slot]].\n\nLa lavorazione e la costruzione possono consumarlo; se non deve mai succedere, usa il [[gc.schloesser.red|lucchetto rosso]]. Di default i nuovi oggetti dello stesso tipo finiscono nella pila bianca. Al tavolo degli incantamenti di EpicLoot è [[gc.schloesser.epicloot|protetto]] ma può pagare i costi lì.",
+    "aliases": [
+      "Lucchetto bianco"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Lucchetto rosso",
+    "short": "Come il lucchetto bianco; inoltre lavorazione, potenziamento e costruzione non usano mai l'oggetto, nemmeno dagli scrigni.",
+    "body": "Un oggetto con il lucchetto rosso non conta per lavorazione, potenziamento e costruzione, nemmeno tramite “Craft from Chest” di ValheimPlus, e la visualizzazione della quantità lo esclude. Le macchine di ValheimPlus come fonderie, forni o fuochi non lo prelevano dagli scrigni. Per il resto vale tutto come per il [[gc.schloesser.white|lucchetto bianco]].\n\nDi default i nuovi oggetti dello stesso tipo ottengono una pila propria; se finiscono comunque nella pila rossa, sono bloccati anch'essi. Al tavolo degli incantamenti di EpicLoot gli oggetti con il lucchetto rosso [[gc.schloesser.epicloot|non pagano mai]].",
+    "aliases": [
+      "Lucchetto rosso"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Lucchetti al tavolo degli incantamenti",
+    "short": "Con EpicLoot, gli oggetti bloccati non vengono offerti per sacrificio, disincanto, identificazione o come fonte di rune.",
+    "body": "Ogni finestra del tavolo degli incantamenti di EpicLoot che consuma un oggetto o gli toglie qualcosa salta gli oggetti con [[gc.schloesser.white|lucchetto bianco]] o [[gc.schloesser.red|rosso]]: sacrificio, disincanto, identificazione, estrazione di rune e rune e rune di set come fonte. Incantare e potenziare un oggetto bloccato restano consentiti, perché l'oggetto viene modificato, non consumato.\n\nPagare funziona come per la lavorazione: gli oggetti con il lucchetto bianco possono pagare i costi, quelli con il rosso mai. Senza EpicLoot non cambia nulla."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Al proprio slot dopo la morte",
+    "short": "Quando svuoti la tua lapide, tutti gli oggetti tornano al loro vecchio slot.",
+    "body": "Questo vale anche per la barra rapida (1–8). Se nello slot c'è già qualcos'altro, questo passa a uno slot libero, se possibile fuori dalla barra rapida. Se nessuno è libero, gli oggetti bloccati si scambiano di posto e l'oggetto spostato resta nella lapide; gli oggetti non bloccati in tal caso non spostano nulla. Gli oggetti equipaggiati e gli oggetti missione non finiscono mai nella lapide in questo modo. Un messaggio indica quanti oggetti sono tornati e quanti sono stati spostati; ciò che non entra più nel tuo inventario resta nella lapide come in Vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Bloccare gli scrigni per l'automazione",
+    "short": "Alt+L blocca uno scrigno per le macchine ValheimPlus, la lavorazione dagli scrigni e l'auto-stack.",
+    "body": "Guarda uno scrigno costruito e premi Alt+L (modificabile): è bloccato per l'automazione e una seconda pressione lo sblocca. ValheimPlus allora non ne preleva né combustibile né minerale, non vi mette prodotti e non lo usa per Craft from Chest e auto-stack; anche le mod GC lo lasciano stare. Il testo al passaggio del cursore dello scrigno mostra “Bloccato per l'automazione”.\n\nIl blocco è una [[gc.serverrules|regola del server]] e richiede la mod anche sul server; nel menu compare solo con ValheimPlus.",
+    "aliases": [
+      "Blocco automazione",
+      "Bloccato per l'automazione"
+    ]
+  }
+}

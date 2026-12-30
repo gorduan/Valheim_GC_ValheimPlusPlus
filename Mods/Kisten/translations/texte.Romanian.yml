@@ -1,0 +1,9 @@
+# texte.Romanian.yml - Romanian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Un exemplar rămâne în cufăr"
+vpp_t_keepone_desc: "Când ValheimPlus ia ceva din cufere (fabricare, focuri, topitoare, stații de gătit, fermentatoare, masa de vrăji, cufere de intrare și de ieșire), din fiecare fel rămâne un exemplar în cufăr, pentru sortare și Pune teancuri."
+vpp_t_keepone_craft_name: "… la fabricare și construcție"
+vpp_t_keepone_craft_desc: "Și când fabrici sau construiești din cufere (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… la mașini"
+vpp_t_keepone_machines_desc: "Și când focurile, topitoarele, stațiile de gătit, fermentatoarele și generatoarele de scut se realimentează din cufere, inclusiv prin cufere de intrare și de ieșire."
+vpp_t_keepone_table_name: "… la masa de vrăji"
+vpp_t_keepone_table_desc: "Și când masa de vrăji EpicLoot plătește din cufere."

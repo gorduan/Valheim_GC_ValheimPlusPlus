@@ -1,0 +1,21 @@
+{
+  "$locale": "it",
+  "gc.basisessen": {
+    "title": "Meno fame alla base (mod)",
+    "short": "Il cibo si consuma più lentamente presso un banco di lavoro e all'interno di una pietra guardiana.",
+    "body": "La mod garantisce [[gc.basisessen.basefood|meno fame alla base]]: nel raggio di un banco di lavoro o di una pietra guardiana attiva il tuo cibo dura più a lungo. Fa parte del pacchetto **ValheimPlusPlus** ([[gc.kern.stufe|livello]] 4 “GC leggero”); servono al server e a tutti i giocatori e tutti i suoi valori sono [[gc.serverrules|regole del server]].\n\nSiccome rende il gioco più facile, aggiunge alla [[gc.kern.bossscale|progressione dei boss]] una compensazione dell'1% per ogni boss sconfitto finché è attiva; conta il valore più alto di tutte le mod in esecuzione.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Meno fame alla base",
+    "short": "Il cibo dura più a lungo nel raggio di un banco di lavoro o di una pietra guardiana attiva.",
+    "body": "Nel raggio di costruzione di un [[valheim.station.workbench|banco di lavoro]] la tua perdita di fame cala del {gc_basisessen_basefood_workbench}, quindi il tuo [[valheim.food.food|cibo]] dura più a lungo; all'interno di una pietra guardiana attiva cala del {gc_basisessen_basefood_ward}. 100% significa nessuna perdita di fame e, se ti trovi in entrambe le aree, vale il valore maggiore.\n\nDi default conta come stazione solo il banco di lavoro, e solo le pietre guardiane a cui hai [[gc.basisessen.basefood_access|accesso]]. Altre mod che modificano la durata del cibo, come ValheimPlus, continuano a funzionare; il risparmio si aggiunge."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Solo pietre guardiane con accesso",
+    "short": "Solo le pietre guardiane tue o autorizzate riducono la fame.",
+    "body": "Attivo: conta solo una pietra guardiana attiva a cui hai accesso, cioè la tua o una in cui sei autorizzato. Disattivo: conta ogni pietra guardiana attiva, anche quella di un altro. L'impostazione è una [[gc.serverrules|regola del server]]."
+  }
+}

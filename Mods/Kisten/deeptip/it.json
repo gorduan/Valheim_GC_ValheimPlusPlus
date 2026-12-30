@@ -1,0 +1,72 @@
+{
+  "$locale": "it",
+  "gc.kisten": {
+    "title": "Scrigni collegati e menu delle stazioni",
+    "short": "Gli scrigni collegati mostrano insieme il contenuto; il menu degli edifici mostra fonderie e altro e sceglie scrigni per ValheimPlus.",
+    "body": "La mod aggiunge tre funzioni:\n- [[gc.kisten.linked]]: più scrigni come un unico grande magazzino\n- [[gc.kisten.stationmenu]]: vedere, riprendere e riempire il contenuto di fonderie e altro\n- [[gc.kisten.stationchests]] per ValheimPlus, più il [[gc.kisten.table|tavolo degli incantamenti dagli scrigni]]\n\nFa parte del pacchetto **ValheimPlusPlus** ([[gc.kern.stufe|livello]] 3 “Vanilla+”). Tutte e tre le funzioni sono [[gc.serverrules|regole del server]] e richiedono la mod anche sul server, cosa che nel tuo mondo è sempre vera; se il server ha la mod, servono a tutti i giocatori.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Scrigni collegati",
+    "short": "Alt+K collega gli scrigni a uno scrigno principale; apri uno di essi e vedi il contenuto di tutti.",
+    "body": "Guarda uno scrigno e premi Alt+K (modificabile): diventa lo [[gc.kisten.mainchest|scrigno principale]]. Poi premi lo stesso tasto su ogni scrigno che deve farne parte; premerlo di nuovo su uno scrigno collegato lo scollega. Quando apri uno scrigno del gruppo, la finestra mostra gli slot di tutti gli scrigni uno sotto l'altro e puoi prendere, depositare, ordinare e [[gc.schloesser.itemlock|bloccare]] ovunque.\n\nOgni scrigno conserva i propri oggetti, anche se un giorno la mod dovesse mancare; uno scrigno che qualcun altro ha aperto in quel momento manca nella vista. Gli scrigni collegati sono una [[gc.serverrules|regola del server]].",
+    "aliases": [
+      "Scrigni collegati",
+      "scrigno collegato",
+      "Collega scrigni"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Scrigno principale",
+    "short": "Lo scrigno a cui si collegano gli altri; i suoi slot vengono per primi nella vista condivisa.",
+    "body": "Ogni gruppo di [[gc.kisten.linked|scrigni collegati]] ha esattamente uno scrigno principale e uno scrigno principale non può essere a sua volta collegato a un altro. Si possono collegare solo scrigni costruiti con la stessa privacy (pubblici o privati) a cui hai accesso, all'interno delle stesse zone protette dalle pietre guardiane e a non più di {gc_kisten_linked_distance} dallo scrigno principale.\n\nTieni premuto Alt e guarda uno scrigno per illuminare il suo gruppo: lo scrigno principale in arancione, gli altri in verde. Il testo al passaggio del cursore indica il numero di scrigni collegati.",
+    "aliases": [
+      "Scrigno principale"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Menu degli edifici",
+    "short": "Shift+E su fonderie e simili: vedi il contenuto, riprendi minerale e combustibile, aggiungi tutto.",
+    "body": "Usa un edificio di produzione come una fonderia, un altoforno, un forno a carbone, un mulino, una ruota o una raffineria di eitr con Shift+E: il menu mostra la coda e il combustibile, tu togli le materie prime, il combustibile o i prodotti pronti e con “Aggiungi tutto” lo riempi dal tuo inventario. Su alveari, nidi di uccelli ed estrattori di linfa mostra il livello e raccoglie; E da solo funziona ovunque come al solito.\n\nCon ValheimPlus qui scegli anche gli [[gc.kisten.stationchests|scrigni di ingresso e uscita]] e, al tavolo degli incantamenti di EpicLoot, gli scrigni per il suo [[gc.kisten.table|materiale]]. Il menu è una [[gc.serverrules|regola del server]].",
+    "aliases": [
+      "Menu degli edifici",
+      "Contenuto e scrigni"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Scrigni di ingresso e uscita",
+    "short": "Scrigni per ogni edificio per l'automazione di ValheimPlus: da dove viene riempito e dove va il prodotto.",
+    "body": "Nel [[gc.kisten.stationmenu|menu degli edifici]] scegli, per fonderie e simili, gli [[gc.kisten.inputchests|scrigni di ingresso]] per ogni materia prima e per il combustibile, più gli scrigni di uscita per i prodotti; alveari, nidi di uccelli ed estrattori di linfa hanno solo scrigni di uscita. Senza assegnazione ValheimPlus usa, come prima, tutti gli scrigni a portata.\n\nSe vuoi, gli scrigni assegnati si illuminano finché il menu è aperto: ingresso verde, uscita rosso, entrambi blu. La funzione richiede ValheimPlus ed è una [[gc.serverrules|regola del server]]; con essa può pagare anche il [[gc.kisten.table|tavolo degli incantamenti dagli scrigni]] di EpicLoot."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Scrigni di ingresso",
+    "short": "Scrigni da cui un edificio o il tavolo degli incantamenti prende il materiale, invece di tutti gli scrigni intorno.",
+    "body": "Se una materia prima o il combustibile di un edificio ha degli scrigni di ingresso, l'automazione di ValheimPlus li preleva solo da questi; ciò che non ha un'assegnazione continua a provenire da tutti gli scrigni a portata. Il tavolo degli incantamenti di EpicLoot ha un solo insieme di scrigni di ingresso per tutto il [[gc.kisten.table|materiale]].\n\nNel [[gc.kisten.stationmenu|menu degli edifici]] fai clic su “Scegli” e poi sullo scrigno; un clic destro annulla. Lo scrigno deve essere pubblico, trovarsi all'interno delle stesse zone protette dalle pietre guardiane dell'edificio e distare al massimo {gc_kisten_stationchests_distance}; uno [[gc.kisten.linked|scrigno collegato]] porta con sé l'intero gruppo. Gli scrigni [[gc.schloesser.chestlock|bloccati]] con Alt+L non contano mai.",
+    "aliases": [
+      "Scrigni di ingresso",
+      "scrigno di ingresso"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Tavolo degli incantamenti dagli scrigni",
+    "short": "Il tavolo degli incantamenti di EpicLoot paga i costi prima dal tuo inventario, poi dagli scrigni.",
+    "body": "Se al tavolo degli incantamenti di EpicLoot nel tuo inventario mancano materiale, monete o rune, il tavolo paga il resto dagli scrigni. Senza assegnazione usa, come la lavorazione di ValheimPlus (Craft from Chest), tutti gli scrigni nel suo raggio e secondo le sue impostazioni; se Craft from Chest è disattivo, resta il tuo inventario. Se con Shift+E al tavolo scegli degli [[gc.kisten.inputchests|scrigni di ingresso]], paga solo da questi, anche con Craft from Chest disattivo.\n\nGli scrigni [[gc.schloesser.chestlock|bloccati]] con Alt+L e gli oggetti [[gc.schloesser.red|bloccati in rosso]] non pagano mai. Gli oggetti negli scrigni non compaiono negli elenchi per sacrificare o incantare; coprono soltanto i costi.",
+    "aliases": [
+      "Materiale per il tavolo degli incantamenti"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Tavolo degli incantamenti di EpicLoot dagli scrigni",
+    "short": "Regola del server: il tavolo degli incantamenti di EpicLoot può pagare i costi anche dagli scrigni.",
+    "body": "Attualmente {gc_kisten_stationchests_table}. Come funziona è descritto in [[gc.kisten.table]]. Richiede EpicLoot e ValheimPlus, gli [[gc.kisten.stationchests|scrigni di ingresso e uscita]] attivati e la mod anche sul server; l'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Un pezzo resta nello scrigno",
+    "short": "Regola del server: quando ValheimPlus preleva dagli scrigni, di ogni tipo ne resta uno dentro.",
+    "body": "Attualmente {gc_kisten_keepone}. Quando si lavora dagli scrigni, si riforniscono fuochi, fonderie, stazioni di cottura, fermentatori e generatori di scudi, al tavolo degli incantamenti di EpicLoot e tramite gli [[gc.kisten.stationchests|scrigni di ingresso e uscita]], di ogni tipo ne resta uno in ogni scrigno. In questo modo lo scrigno sa ancora cosa vi appartiene e Deposita oggetti e l'ordinamento rimettono quel tipo lì. L'ultimo pezzo non conta per la lavorazione. Se nello scrigno c'è un oggetto di quel tipo [[gc.schloesser.itemlock|bloccato]] in rosso, il resto può andare via. Ciò che prendi tu stesso e “Prendi tutto” non sono interessati. Quando la regola si applica lo imposti qui sotto: durante lavorazione e costruzione, per le macchine, al tavolo degli incantamenti. Richiede ValheimPlus; le impostazioni sono [[gc.serverrules|regole del server]]."
+  }
+}

@@ -1,0 +1,9 @@
+# texte.Chinese_Trad.yml - Chinese_Trad. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "寶箱中留下一個"
+vpp_t_keepone_desc: "ValheimPlus 從寶箱取東西時（製作、火堆、冶煉爐、烹煮站、發酵桶、附魔台、輸入與輸出寶箱），每種物品會在寶箱中留下一個，供排序和放置物品堆使用。"
+vpp_t_keepone_craft_name: "… 製作與建造時"
+vpp_t_keepone_craft_desc: "當你從寶箱製作或建造時也適用（ValheimPlus 的 Craft from Chest）。"
+vpp_t_keepone_machines_name: "… 機器"
+vpp_t_keepone_machines_desc: "火堆、冶煉爐、烹煮站、發酵桶和護盾產生器從寶箱補充時也適用，經由輸入與輸出寶箱也一樣。"
+vpp_t_keepone_table_name: "… 附魔台"
+vpp_t_keepone_table_desc: "EpicLoot 附魔台從寶箱扣除時也適用。"

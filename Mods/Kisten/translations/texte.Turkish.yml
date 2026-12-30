@@ -1,0 +1,9 @@
+# texte.Turkish.yml - Turkish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Bir tanesi sandıkta duruyor"
+vpp_t_keepone_desc: "ValheimPlus sandıklardan bir şey aldığında (üretim, ateşler, eritme fırınları, pişirme istasyonları, fermantasyon fıçıları, büyüleme masası, giriş ve çıkış sandıkları), her türden bir tane sandıkta duruyor; sıralama ve Yığınları yerleştir için."
+vpp_t_keepone_craft_name: "… üretim ve inşada"
+vpp_t_keepone_craft_desc: "Sandıklardan ürettiğinde ya da inşa ettiğinde de (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… makineler için"
+vpp_t_keepone_machines_desc: "Ateşler, eritme fırınları, pişirme istasyonları, fermantasyon fıçıları ve kalkan jeneratörleri sandıklardan yeniden dolarken de, giriş ve çıkış sandıkları üzerinden de."
+vpp_t_keepone_table_name: "… büyüleme masasında"
+vpp_t_keepone_table_desc: "EpicLoot büyüleme masası sandıklardan öderken de."

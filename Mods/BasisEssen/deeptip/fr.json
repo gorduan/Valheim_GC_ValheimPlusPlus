@@ -1,0 +1,21 @@
+{
+  "$locale": "fr",
+  "gc.basisessen": {
+    "title": "Moins de faim à la base (mod)",
+    "short": "La nourriture s'épuise plus lentement près d'une table de fabrication et dans une zone de balise.",
+    "body": "Le mod apporte [[gc.basisessen.basefood|moins de faim à la base]] : à portée d'une table de fabrication ou d'une balise active, votre nourriture dure plus longtemps. Il fait partie du paquet **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 4 « GC léger ») ; le serveur et tous les joueurs en ont besoin, et toutes ses valeurs sont des [[gc.serverrules|règles du serveur]].\n\nParce qu'il rend le jeu plus facile, il ajoute une compensation de 1 % par boss vaincu à la [[gc.kern.bossscale|progression des boss]] tant qu'il est activé ; c'est la valeur la plus haute de tous les mods en cours qui compte.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Moins de faim à la base",
+    "short": "La nourriture dure plus longtemps à portée d'une table de fabrication ou d'une balise active.",
+    "body": "Dans le rayon de construction d'une [[valheim.station.workbench|table de fabrication]], votre perte de faim diminue de {gc_basisessen_basefood_workbench}, si bien que votre [[valheim.food.food|nourriture]] dure plus longtemps ; dans la zone d'une balise active, elle diminue de {gc_basisessen_basefood_ward}. 100 % signifie aucune perte de faim, et si vous vous trouvez dans les deux zones, la valeur la plus élevée s'applique.\n\nPar défaut, seule la table de fabrication compte comme station, et seulement les balises auxquelles vous avez [[gc.basisessen.basefood_access|accès]]. Les autres mods qui modifient la durée de la nourriture, comme ValheimPlus, continuent de fonctionner ; l'économie s'y ajoute."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Seulement les balises avec accès",
+    "short": "Seules vos propres balises ou celles où vous êtes autorisé réduisent la faim.",
+    "body": "Activé : seule compte une balise active à laquelle vous avez accès, c'est-à-dire la vôtre ou une où vous êtes autorisé. Désactivé : toutes les balises actives comptent, même celles d'autrui. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  }
+}

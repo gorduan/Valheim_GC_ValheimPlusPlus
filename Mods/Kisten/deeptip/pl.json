@@ -1,0 +1,72 @@
+{
+  "$locale": "pl",
+  "gc.kisten": {
+    "title": "Połączone skrzynie i menu budowli",
+    "short": "Połączone skrzynie pokazują swoją zawartość razem; menu budowli pokazuje odlewnie i inne oraz wybiera skrzynie dla ValheimPlus.",
+    "body": "Mod dodaje trzy funkcje:\n- [[gc.kisten.linked]]: kilka skrzyń jako jeden duży magazyn\n- [[gc.kisten.stationmenu]]: podgląd, zabieranie i uzupełnianie zawartości odlewni i innych\n- [[gc.kisten.stationchests]] dla ValheimPlus, a do tego [[gc.kisten.table|stół zaklinania zasilany ze skrzyń]]\n\nNależy do pakietu **ValheimPlusPlus** ([[gc.kern.stufe|poziom]] 3 „Vanilla+”). Wszystkie trzy funkcje to [[gc.serverrules|reguły serwera]] i wymagają moda także na serwerze, co we własnym świecie zawsze ma miejsce; jeśli serwer ma moda, potrzebują go wszyscy gracze.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Połączone skrzynie",
+    "short": "Alt+K łączy skrzynie ze skrzynią główną; otwórz jedną z nich, a zobaczysz zawartość wszystkich.",
+    "body": "Spójrz na skrzynię i naciśnij Alt+K (do zmiany): stanie się [[gc.kisten.mainchest|skrzynią główną]]. Potem naciśnij ten sam klawisz na każdej skrzyni, która ma dołączyć; kolejne naciśnięcie na połączonej skrzyni odłącza ją. Gdy otworzysz skrzynię z grupy, okno pokazuje miejsca wszystkich skrzyń jedno pod drugim i możesz wszędzie brać, odkładać, sortować oraz [[gc.schloesser.itemlock|blokować]].\n\nKażda skrzynia zachowuje własne przedmioty, nawet jeśli moda kiedyś zabraknie; skrzynia, którą ktoś inny ma właśnie otwartą, nie pojawia się w widoku. Połączone skrzynie to [[gc.serverrules|reguła serwera]].",
+    "aliases": [
+      "Połączone skrzynie",
+      "połączona skrzynia",
+      "Łączenie skrzyń"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Skrzynia główna",
+    "short": "Skrzynia, do której dołącza się inne skrzynie; jej miejsca stoją na początku we wspólnym widoku.",
+    "body": "Każda grupa [[gc.kisten.linked|połączonych skrzyń]] ma dokładnie jedną skrzynię główną, a skrzyni głównej nie można samej podłączyć do innej. Łączyć można tylko zbudowane skrzynie o tej samej prywatności (publiczne lub prywatne), do których masz dostęp, w zasięgu tych samych kamieni strażniczych i najwyżej {gc_kisten_linked_distance} od skrzyni głównej.\n\nPrzytrzymaj Alt i spójrz na skrzynię, aby podświetlić jej grupę: skrzynia główna na pomarańczowo, pozostałe na zielono. Tekst po najechaniu podaje liczbę połączonych skrzyń.",
+    "aliases": [
+      "Skrzynia główna"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Menu budowli",
+    "short": "Shift+E przy odlewniach i innych: zobacz zawartość, zabierz rudę i paliwo, dodaj wszystko.",
+    "body": "Użyj budowli produkcyjnej, takiej jak odlewnia, piec hutniczy, mielerz, wiatrak, kołowrotek lub rafineria Eitru, klawiszami Shift+E: menu pokazuje kolejkę i paliwo, wyjmujesz stamtąd surowce, paliwo lub czekające produkty, a „Dodaj wszystko” uzupełnia je z ekwipunku. Przy ulach, gniazdach ptaków i ekstraktorach soku roślinnego pokazuje poziom napełnienia i zbiera plony; samo E działa wszędzie jak zwykle.\n\nZ ValheimPlus wybierasz tu także [[gc.kisten.stationchests|skrzynie wejściowe i wyjściowe]], a przy stole do zaklęć EpicLoot skrzynie na jego [[gc.kisten.table|materiał]]. Menu to [[gc.serverrules|reguła serwera]].",
+    "aliases": [
+      "Menu budowli",
+      "Zawartość i skrzynie"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Skrzynie wejściowe i wyjściowe",
+    "short": "Osobne skrzynie dla każdej budowli na potrzeby automatyki ValheimPlus: skąd jest zasilana i dokąd trafia plon.",
+    "body": "W [[gc.kisten.stationmenu|menu budowli]] wybierasz dla odlewni i innych [[gc.kisten.inputchests|skrzynie wejściowe]] osobno dla każdego surowca i dla paliwa, a do tego skrzynie wyjściowe dla produktów; ule, gniazda ptaków i ekstraktory soku roślinnego mają tylko skrzynie wyjściowe. Bez przypisania ValheimPlus korzysta jak dotąd ze wszystkich skrzyń w zasięgu.\n\nPrzypisane skrzynie, jeśli chcesz, świecą, gdy menu jest otwarte: wejściowe na zielono, wyjściowe na czerwono, obie funkcje na niebiesko. Funkcja wymaga ValheimPlus i jest [[gc.serverrules|regułą serwera]]; dzięki niej może płacić także [[gc.kisten.table|stół zaklinania EpicLoot zasilany ze skrzyń]]."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Skrzynie wejściowe",
+    "short": "Skrzynie, z których budowla lub stół zaklinania bierze materiał, zamiast ze wszystkich skrzyń wokół.",
+    "body": "Jeśli surowiec lub paliwo budowli ma skrzynie wejściowe, automatyka ValheimPlus bierze je tylko z nich; to, co nie ma przypisania, nadal pochodzi ze wszystkich skrzyń w zasięgu. Stół zaklinania EpicLoot ma jeden zestaw skrzyń wejściowych na cały [[gc.kisten.table|materiał]].\n\nW [[gc.kisten.stationmenu|menu budowli]] kliknij „Wybierz”, a potem skrzynię; prawy przycisk anuluje. Skrzynia musi być publiczna, w zasięgu tych samych kamieni strażniczych co budowla i oddalona najwyżej o {gc_kisten_stationchests_distance}; [[gc.kisten.linked|połączona skrzynia]] wnosi całą swoją grupę. Skrzynie [[gc.schloesser.chestlock|zablokowane]] przez Alt+L nigdy się nie liczą.",
+    "aliases": [
+      "Skrzynie wejściowe",
+      "skrzynia wejściowa"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Stół zaklinania zasilany ze skrzyń",
+    "short": "Stół zaklinania EpicLoot płaci koszty najpierw z ekwipunku, potem ze skrzyń.",
+    "body": "Jeśli twojemu ekwipunkowi brakuje materiału, monet lub run przy stole zaklinania EpicLoot, stół pokrywa resztę ze skrzyń. Bez przypisania bierze, tak jak ValheimPlus przy wytwarzaniu (Craft from Chest), wszystkie skrzynie w jego zasięgu i według jego ustawień; jeśli Craft from Chest jest wyłączone, zostaje przy ekwipunku. Jeśli przy stole wybierzesz klawiszami Shift+E [[gc.kisten.inputchests|skrzynie wejściowe]], płaci tylko z nich, nawet gdy Craft from Chest jest wyłączone.\n\nSkrzynie [[gc.schloesser.chestlock|zablokowane]] przez Alt+L oraz przedmioty [[gc.schloesser.red|zablokowane na czerwono]] nigdy nie płacą. Przedmioty ze skrzyń nie pojawiają się na listach do poświęcania ani zaklinania, pokrywają tylko koszty.",
+    "aliases": [
+      "Materiał do stołu zaklinania"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Stół zaklinania EpicLoot zasilany ze skrzyń",
+    "short": "Reguła serwera: stół zaklinania EpicLoot może płacić koszty także ze skrzyń.",
+    "body": "Obecnie {gc_kisten_stationchests_table}. Jak to działa, opisano w: [[gc.kisten.table]]. Wymaga EpicLoot i ValheimPlus, włączonych [[gc.kisten.stationchests|skrzyń wejściowych i wyjściowych]] oraz moda także na serwerze; ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Jedna sztuka zostaje w skrzyni",
+    "short": "Reguła serwera: gdy ValheimPlus bierze coś ze skrzyń, z każdego rodzaju zostaje w nich jedna sztuka.",
+    "body": "Obecnie {gc_kisten_keepone}. Przy wytwarzaniu ze skrzyń, uzupełnianiu paliwa w ogniskach, odlewniach, stanowiskach do gotowania, fermentatorach i generatorach tarczy, przy stole do zaklęć EpicLoot oraz przez [[gc.kisten.stationchests|skrzynie wejściowe i wyjściowe]] z każdego rodzaju zostaje po jednej sztuce w każdej skrzyni. Dzięki temu skrzynia nadal wie, co do niej należy, a odkładanie stosów i sortowanie wkładają ten rodzaj z powrotem tam. Ostatnia sztuka nie liczy się przy wytwarzaniu. Jeśli w skrzyni leży [[gc.schloesser.itemlock|zablokowana]] na czerwono sztuka tego rodzaju, reszta może zniknąć. To, co wyjmujesz sam, oraz „Weź wszystko” nie są objęte. Kiedy reguła obowiązuje, ustawiasz poniżej: przy wytwarzaniu i budowaniu, przy maszynach, przy stole do zaklęć. Wymaga ValheimPlus; ustawienia to [[gc.serverrules|reguły serwera]]."
+  }
+}

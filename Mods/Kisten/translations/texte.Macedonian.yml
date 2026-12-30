@@ -1,0 +1,9 @@
+# texte.Macedonian.yml - Macedonian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Еден останува во сандакот"
+vpp_t_keepone_desc: "Кога ValheimPlus зема од сандаци (правење, огнови, топилници, места за готвење, ферментатори, маса за зачарување, сандаци за влез и излез), од секој вид по еден остануваат во сандакот, за подредување и ставање на купови."
+vpp_t_keepone_craft_name: "… при правење и градење"
+vpp_t_keepone_craft_desc: "Исто така кога правиш или градиш од сандаци (ValheimPlus правење од сандаци)."
+vpp_t_keepone_machines_name: "… кај машини"
+vpp_t_keepone_machines_desc: "Исто така кога огнови, топилници, места за готвење, ферментатори и генератори на штит се полнат од сандаци, и преку сандаци за влез и излез."
+vpp_t_keepone_table_name: "… кај масата за зачарување"
+vpp_t_keepone_table_desc: "Исто така кога масата за зачарување на EpicLoot плаќа од сандаци."

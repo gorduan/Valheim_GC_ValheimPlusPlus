@@ -1,0 +1,32 @@
+{
+  "$locale": "ro",
+  "gc.baeume": {
+    "title": "Copacii cresc la loc",
+    "short": "Ciotul unui copac crește la loc într-un copac după timpul de creștere al unui puiet.",
+    "body": "Modul face ca [[gc.baeume.treeregrow|copacii doborâți să crească la loc]]: după timpul de așteptare, ciotul se transformă din nou în același copac. Face parte din pachetul **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 4 „GC light”), iar serverul și toți jucătorii au nevoie de el.\n\nComutatorul și timpii de așteptare sunt [[gc.serverrules|reguli de server]]; doar [[gc.baeume.treeregrowhover|timpul rămas la cioturi]] ține de tine.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Copacii cresc la loc",
+    "short": "Cioturile se transformă din nou în același copac după timpul de creștere al puietului lui.",
+    "body": "Când un copac este doborât, ciotul lui își amintește ce copac a stat acolo și îl face să reapară cu o animație de creștere după timpul de așteptare. Timpul de așteptare este cel al puietului corespunzător din joc; copacii fără puiet, de exemplu în [[valheim.biome.swamp|Mlaștină]] sau în [[valheim.biome.ashlands|Tărâmurile de cenușă]], au nevoie de {gc_baeume_treeregrow_fallback}, iar un [[gc.baeume.treeregrow_override|timp de așteptare fix]] le înlocuiește pe amândouă. Timpul curge în timpul de joc și este stocat în ciot, chiar și între reporniri.\n\nDacă îndepărtezi ciotul sau construiești ceva chiar pe el, nu mai crește nimic la loc. Cioturile din generarea lumii rămân cioturi."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Timp de așteptare fix",
+    "short": "0 folosește timpul de creștere al puietului; peste 0, acest timp de joc se aplică tuturor copacilor.",
+    "body": "Acum {gc_baeume_treeregrow_override}. La 0, fiecare ciot așteaptă cât puietul copacului său; dacă un alt mod schimbă acest timp, se aplică valoarea lui. Peste 0, timpul se aplică tuturor copacilor, inclusiv celor fără puiet; o zi din Valheim durează 30 de minute. Timpii fixi variază cu [[gc.baeume.treeregrow_spread|dispersia aleatorie]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Dispersie aleatorie",
+    "short": "Variază timpii de așteptare fixi, ca să nu crească toți copacii la loc deodată.",
+    "body": "Acum {gc_baeume_treeregrow_spread}; 0,25 înseamnă plus sau minus 25 %. Se aplică la [[gc.baeume.treeregrow_override|timpul de așteptare fix]] și la timpul fără puiet, fiindcă timpii puieților au deja propriul interval."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Timp rămas la cioturi",
+    "short": "Textul afișat la trecerea cursorului peste un ciot arată când crește copacul la loc.",
+    "body": "Când te uiți la un ciot, starea lui apare ca la plante: timpul rămas, „crește la loc dintr-o clipă în alta” sau „blocat de o piesă de construcție”. Cioturile care nu [[gc.baeume.treeregrow|cresc la loc]] nu arată nimic din toate acestea. Această afișare este setarea ta."
+  }
+}

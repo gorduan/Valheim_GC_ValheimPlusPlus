@@ -1,0 +1,72 @@
+{
+  "$locale": "da",
+  "gc.kisten": {
+    "title": "Forbundne kister og bygningsmenu",
+    "short": "Forbundne kister viser deres indhold samlet; bygningsmenuen viser smelteværker m.m. og vælger kister til ValheimPlus.",
+    "body": "Modden tilføjer tre funktioner:\n- [[gc.kisten.linked]]: flere kister som ét stort lager\n- [[gc.kisten.stationmenu]]: se, tage tilbage og fylde indholdet af smelteværker m.m.\n- [[gc.kisten.stationchests]] til ValheimPlus samt [[gc.kisten.table|fortryllelsesbordet fra kister]]\n\nDen hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 3 “Vanilla+”). Alle tre funktioner er [[gc.serverrules|serverregler]] og kræver også modden på serveren, hvilket altid er tilfældet i din egen verden; har serveren modden, har alle spillere brug for den.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Forbundne kister",
+    "short": "Alt+K forbinder kister med en hovedkiste; åbn én af dem, og du ser alles indhold.",
+    "body": "Se på en kiste og tryk på Alt+K (kan ændres): Den bliver [[gc.kisten.mainchest|hovedkisten]]. Tryk så på den samme tast på hver kiste, der skal med; trykker du på den igen på en forbundet kiste, fjernes den kiste. Når du åbner en kiste i gruppen, viser vinduet alle kisters pladser under hinanden, og du kan tage, lægge ind, sortere og [[gc.schloesser.itemlock|låse]] overalt.\n\nHver kiste beholder sine egne genstande, selv om modden en gang skulle mangle; en kiste, som en anden har åben, mangler i visningen. Forbundne kister er en [[gc.serverrules|serverregel]].",
+    "aliases": [
+      "Forbundne kister",
+      "forbundet kiste",
+      "Forbind kister"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Hovedkiste",
+    "short": "Kisten, andre kister knyttes til; dens pladser kommer først i den fælles visning.",
+    "body": "Hver gruppe af [[gc.kisten.linked|forbundne kister]] har præcis én hovedkiste, og en hovedkiste kan ikke selv knyttes til en anden. Kun byggede kister med samme privatliv (offentlig eller privat), som du har adgang til, inden for de samme vagtfigurer og højst {gc_kisten_linked_distance} fra hovedkisten, kan forbindes.\n\nHold Alt nede og se på en kiste for at få dens gruppe til at lyse: hovedkisten orange, de andre grønne. Teksten ved kisten nævner antallet af forbundne kister.",
+    "aliases": [
+      "Hovedkiste"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Bygningsmenu",
+    "short": "Shift+E ved smelteværker m.m.: se indholdet, tag malm og brændsel tilbage, tilføj alt.",
+    "body": "Brug en produktionsbygning som et smelteværk, en højovn, en kulovn, en vindmølle, et spindehjul eller et Eitr raffinaderi med Shift+E: Menuen viser køen og brændslet, du tager råvarer, brændsel eller færdige produkter ud, der venter dér, og “Tilføj alt” fylder den fra din oppakning. Ved bikuber, fuglereder og træsaftudtrækkere viser den niveauet og høster; E alene virker som sædvanlig overalt.\n\nMed ValheimPlus vælger du også [[gc.kisten.stationchests|indgangs- og udgangskister]] her, og ved EpicLoots fortryllelsesbord kisterne til dets [[gc.kisten.table|materiale]]. Menuen er en [[gc.serverrules|serverregel]].",
+    "aliases": [
+      "Bygningsmenu",
+      "Indhold og kister"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Indgangs- og udgangskister",
+    "short": "Kister pr. bygning til ValheimPlus’ automatik: hvorfra den fyldes, og hvor dens udbytte havner.",
+    "body": "I [[gc.kisten.stationmenu|bygningsmenuen]] vælger du [[gc.kisten.inputchests|indgangskister]] pr. råvare og til brændslet i smelteværker m.m. samt udgangskister til produkterne; bikuber, fuglereder og træsaftudtrækkere har kun udgangskister. Uden en tildeling bruger ValheimPlus hver kiste inden for rækkevidde som hidtil.\n\nHvis du vil, lyser tildelte kister, mens menuen er åben: indgange grønne, udgange røde, begge blå. Funktionen kræver ValheimPlus og er en [[gc.serverrules|serverregel]]; med den kan EpicLoots [[gc.kisten.table|fortryllelsesbord fra kister]] også betale."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Indgangskister",
+    "short": "Kister, som en bygning eller fortryllelsesbordet henter sit materiale fra i stedet for alle kister omkring.",
+    "body": "Hvis en råvare eller en bygnings brændsel har indgangskister, henter ValheimPlus’ automatik den kun fra dem; det, der ikke har nogen tildeling, kommer stadig fra hver kiste inden for rækkevidde. EpicLoots fortryllelsesbord har ét sæt indgangskister til alt [[gc.kisten.table|materiale]].\n\nI [[gc.kisten.stationmenu|bygningsmenuen]] klikker du på “Vælg” og derefter på kisten; et højreklik annullerer. Kisten skal være offentlig, inden for de samme vagtfigurer som bygningen og højst {gc_kisten_stationchests_distance} væk; en [[gc.kisten.linked|forbundet kiste]] tager hele sin gruppe med. Kister, der er [[gc.schloesser.chestlock|låst]] med Alt+L, tæller aldrig.",
+    "aliases": [
+      "Indgangskister",
+      "indgangskiste"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Fortryllelsesbord fra kister",
+    "short": "EpicLoots fortryllelsesbord betaler omkostninger først fra din oppakning, derefter fra kister.",
+    "body": "Mangler din oppakning materiale, mønter eller runer ved EpicLoots fortryllelsesbord, betaler bordet resten fra kister. Uden en tildeling bruger det, ligesom ValheimPlus’ fremstilling (Craft from Chest), hver kiste inden for sin rækkevidde og efter dens indstillinger; er Craft from Chest slået fra, bliver det ved din oppakning. Vælger du [[gc.kisten.inputchests|indgangskister]] med Shift+E ved bordet, betaler det kun fra dem, selv med Craft from Chest slået fra.\n\nKister, der er [[gc.schloesser.chestlock|låst]] med Alt+L, og genstande med [[gc.schloesser.red|rød lås]] betaler aldrig. Genstande i kister vises ikke i listerne til ofring eller fortryllelse; de betaler kun omkostninger.",
+    "aliases": [
+      "Materiale til fortryllelsesbordet"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoots fortryllelsesbord fra kister",
+    "short": "Serverregel: EpicLoots fortryllelsesbord må også betale omkostninger fra kister.",
+    "body": "Lige nu {gc_kisten_stationchests_table}. Hvordan det virker, beskrives under [[gc.kisten.table]]. Det kræver EpicLoot og ValheimPlus, at [[gc.kisten.stationchests|indgangs- og udgangskisterne]] er slået til, og modden på serveren; indstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Ét bliver i kisten",
+    "short": "Serverregel: Når ValheimPlus tager fra kister, bliver ét af hver sort indeni.",
+    "body": "Lige nu {gc_kisten_keepone}. Ved fremstilling fra kister, påfyldning af bål, smelteværker, madlavningspladser, fermenteringsbeholdere og skjoldgeneratorer, ved EpicLoots fortryllelsesbord og gennem [[gc.kisten.stationchests|indgangs- og udgangskister]] bliver ét af hver sort i hver kiste. På den måde ved kisten stadig, hvad der hører hjemme i den, og stak alt og sortering lægger den sort tilbage dér. Den sidste tæller ikke med til fremstilling. Ligger en rød [[gc.schloesser.itemlock|låst]] genstand af sorten i kisten, må resten gå. Det, du selv tager ud, og “tag alt” er ikke berørt. Hvornår reglen gælder, indstilles under den: ved fremstilling og bygning, for maskiner, ved fortryllelsesbordet. Det kræver ValheimPlus; indstillingerne er [[gc.serverrules|serverregler]]."
+  }
+}

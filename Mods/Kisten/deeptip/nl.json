@@ -1,0 +1,72 @@
+{
+  "$locale": "nl",
+  "gc.kisten": {
+    "title": "Verbonden kisten en gebouwmenu",
+    "short": "Verbonden kisten tonen hun inhoud samen; het gebouwmenu toont smelterijen en meer en kiest kisten voor ValheimPlus.",
+    "body": "De mod voegt drie functies toe:\n- [[gc.kisten.linked]]: meerdere kisten als één grote opslag\n- [[gc.kisten.stationmenu]]: de inhoud van smelterijen en meer zien, terugnemen en vullen\n- [[gc.kisten.stationchests]] voor ValheimPlus, plus de [[gc.kisten.table|Betrekkings Tafel uit kisten]]\n\nHij hoort bij het pakket **ValheimPlusPlus** ([[gc.kern.stufe|level]] 3 “Vanilla+”). Alle drie de functies zijn [[gc.serverrules|serverregels]] en vereisen de mod ook op de server, wat in je eigen wereld altijd zo is; heeft de server de mod, dan hebben alle spelers hem nodig.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Verbonden kisten",
+    "short": "Alt+K verbindt kisten met een hoofdkist; open je er één, dan zie je de inhoud van alle.",
+    "body": "Kijk naar een kist en druk op Alt+K (instelbaar): hij wordt de [[gc.kisten.mainchest|hoofdkist]]. Druk daarna dezelfde toets op elke kist die erbij moet horen; nog een keer drukken op een verbonden kist maakt hem weer los. Open je een kist van de groep, dan toont het venster de plekken van alle kisten onder elkaar, en je kunt overal pakken, neerleggen, sorteren en [[gc.schloesser.itemlock|vergrendelen]].\n\nElke kist houdt zijn eigen items, ook als de mod ooit ontbreekt; een kist die iemand anders op dat moment open heeft, ontbreekt in de weergave. Verbonden kisten zijn een [[gc.serverrules|serverregel]].",
+    "aliases": [
+      "Verbonden kisten",
+      "Verbonden kist",
+      "Kisten verbinden"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Hoofdkist",
+    "short": "De kist waaraan andere kisten worden gekoppeld; haar plekken staan in de gedeelde weergave als eerste.",
+    "body": "Elke groep [[gc.kisten.linked|verbonden kisten]] heeft precies één hoofdkist, en een hoofdkist kan zelf niet aan een andere worden gehangen. Alleen gebouwde kisten met dezelfde privacy (openbaar of privé) waar je toegang toe hebt, binnen dezelfde verzegelingen en hooguit {gc_kisten_linked_distance} van de hoofdkist, kunnen worden verbonden.\n\nHoud Alt ingedrukt en kijk naar een kist om haar groep te laten oplichten: de hoofdkist oranje, de overige groen. De hovertekst noemt het aantal verbonden kisten.",
+    "aliases": [
+      "Hoofdkist"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Gebouwmenu",
+    "short": "Shift+E bij smelterijen en meer: de inhoud zien, erts en brandstof terugnemen, alles toevoegen.",
+    "body": "Gebruik een productiegebouw zoals een smelterij, hoogoven, houtskoolbrander, windmolen, spinnewiel of eitr-raffinaderij met Shift+E: het menu toont de wachtrij en de brandstof, je haalt er grondstoffen, brandstof of klaarliggende producten uit, en “Alles toevoegen” vult het aan vanuit je inventaris. Bij bijenkorven, vogelnesten en sapextractors toont het het vulniveau en oogst het; E alleen werkt overal zoals gewoonlijk.\n\nMet ValheimPlus kies je hier ook de [[gc.kisten.stationchests|invoer- en uitvoerkisten]], en bij de Betrekkings Tafel van EpicLoot de kisten voor het [[gc.kisten.table|materiaal]] ervan. Het menu is een [[gc.serverrules|serverregel]].",
+    "aliases": [
+      "Gebouwmenu",
+      "Inhoud en kisten"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Invoer- en uitvoerkisten",
+    "short": "Kisten per gebouw voor de automatisering van ValheimPlus: waaruit het wordt gevuld en waar de opbrengst heen gaat.",
+    "body": "In het [[gc.kisten.stationmenu|gebouwmenu]] kies je voor smelterijen en meer per grondstof en voor de brandstof [[gc.kisten.inputchests|invoerkisten]], plus uitvoerkisten voor de producten; bijenkorven, vogelnesten en sapextractors hebben alleen uitvoerkisten. Zonder toewijzing gebruikt ValheimPlus zoals voorheen elke kist binnen bereik.\n\nToegewezen kisten lichten op, als je dat wilt, zolang het menu open is: invoer groen, uitvoer rood, beide blauw. De functie vereist ValheimPlus en is een [[gc.serverrules|serverregel]]; daarmee kan ook de EpicLoot-[[gc.kisten.table|Betrekkings Tafel uit kisten]] betalen."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Invoerkisten",
+    "short": "Kisten waaruit een gebouw of de Betrekkings Tafel zijn materiaal haalt, in plaats van uit alle kisten eromheen.",
+    "body": "Heeft een grondstof of de brandstof van een gebouw invoerkisten, dan haalt de automatisering van ValheimPlus die alleen nog uit die kisten; wat geen toewijzing heeft, komt nog steeds uit elke kist binnen bereik. De EpicLoot Betrekkings Tafel heeft één set invoerkisten voor al het [[gc.kisten.table|materiaal]].\n\nKlik in het [[gc.kisten.stationmenu|gebouwmenu]] op “Kiezen” en dan op de kist; een rechtermuisklik annuleert. De kist moet openbaar zijn, binnen dezelfde verzegelingen liggen als het gebouw en hooguit {gc_kisten_stationchests_distance} ervandaan staan; een [[gc.kisten.linked|verbonden kist]] brengt zijn hele groep mee. Kisten die met Alt+L zijn [[gc.schloesser.chestlock|vergrendeld]], tellen nooit mee.",
+    "aliases": [
+      "Invoerkisten",
+      "Invoerkist"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Betrekkings Tafel uit kisten",
+    "short": "De EpicLoot Betrekkings Tafel betaalt kosten eerst uit je inventaris, daarna uit kisten.",
+    "body": "Schiet je inventaris bij de EpicLoot Betrekkings Tafel tekort aan materiaal, munten of runen, dan betaalt de tafel de rest uit kisten. Zonder toewijzing gebruikt hij, net als ValheimPlus bij het maken (Craft from Chest), alle kisten binnen het bereik daarvan en volgens de instellingen daarvan; staat Craft from Chest uit, dan blijft het bij je inventaris. Kies je met Shift+E bij de tafel [[gc.kisten.inputchests|invoerkisten]], dan betaalt hij alleen daaruit, ook als Craft from Chest uit staat.\n\nMet Alt+L [[gc.schloesser.chestlock|vergrendelde kisten]] en [[gc.schloesser.red|rood vergrendelde]] items betalen nooit. Items in kisten verschijnen niet in de lijsten voor offeren of betoveren; ze dragen alleen kosten.",
+    "aliases": [
+      "Materiaal voor de Betrekkings Tafel"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoot Betrekkings Tafel uit kisten",
+    "short": "Serverregel: de EpicLoot Betrekkings Tafel mag kosten ook uit kisten betalen.",
+    "body": "Nu {gc_kisten_stationchests_table}. Hoe dat werkt, staat onder [[gc.kisten.table]]. Het vereist EpicLoot en ValheimPlus, de ingeschakelde [[gc.kisten.stationchests|invoer- en uitvoerkisten]] en de mod ook op de server; de instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Eén stuk blijft in de kist",
+    "short": "Serverregel: haalt ValheimPlus iets uit kisten, dan blijft van elke soort één stuk erin.",
+    "body": "Nu {gc_kisten_keepone}. Bij het maken uit kisten, het bijvullen van vuur, smelterijen, kookstations, vergisters en schildgeneratoren, bij de EpicLoot Betrekkings Tafel en via [[gc.kisten.stationchests|invoer- en uitvoerkisten]] blijft van elke soort één stuk in elke kist. Zo weet de kist nog wat erin hoort, en Stapels neerleggen en sorteren leggen die soort daar terug. Het laatste stuk telt niet mee bij het maken. Ligt er een rood [[gc.schloesser.itemlock|vergrendeld]] stuk van de soort in de kist, dan mag de rest weg. Wat je zelf eruit haalt en “Alles pakken” zijn niet getroffen. Wanneer de regel van kracht is, stel je eronder in: bij het maken en bouwen, bij machines, bij de Betrekkings Tafel. Het vereist ValheimPlus; de instellingen zijn [[gc.serverrules|serverregels]]."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "zh-tw",
+  "gc.stackfix": {
+    "title": "ValheimPlus 的自動堆疊修正",
+    "short": "ValheimPlus 的自動堆疊也會存放護甲、飾品與 EpicLoot 物品；快捷列仍受保護。",
+    "body": "此模組新增兩項功能：只在搭配 ValheimPlus 時有效的[[gc.stackfix.stackfix|存放護甲、飾品與 EpicLoot 材料]]，以及[[gc.stackfix.hotbar|快捷列保護]]。它屬於 **ValheimPlusPlus** 套件（[[gc.kern.stufe|等級]] 3「原版+」），只在你這端運作；若伺服器只允許較低的等級，則在該伺服器上會停用。\n\n請在 [[gc.option|GC Option 選單]]中設定；整個模組可在[[gc.modswitch|模組]]分頁中關閉。"
+  },
+  "gc.stackfix.stackfix": {
+    "title": "存放護甲、飾品與 EpicLoot 材料",
+    "short": "ValheimPlus 的自動堆疊會再次把護甲、盾牌、飾品與 EpicLoot 材料放進相符的寶箱。",
+    "body": "如果 ValheimPlus 設定為自動堆疊時忽略裝備，它會略過所有可裝備的物品，所以 EpicLoot 物品永遠到不了寶箱，即使裡面有相同的物品。有了這項功能，護甲、盾牌與飾品，包括魔法物品，又會進入裝有相同物品的寶箱。EpicLoot 材料也一樣，例如粉塵、精華、試劑、符文石與碎片石，ValheimPlus 因為某個標籤而把它們誤認為彈藥。\n\n武器、工具、火把與真正的彈藥仍然遵循 ValheimPlus 的設定。配備中的物品、你選擇的話還有[[gc.stackfix.hotbar|快捷列]]，以及[[gc.schloesser.itemlock|已鎖定的物品]]，都會留在你的物品欄中。"
+  },
+  "gc.stackfix.hotbar": {
+    "title": "保護快捷列",
+    "short": "物品欄最上排的物品絕不會被堆疊進寶箱。",
+    "body": "這適用於從你的物品欄堆疊進寶箱的所有情況，不論有沒有 ValheimPlus：「放置物品堆」按鈕、對寶箱按住 E，以及 ValheimPlus 的自動堆疊。這樣一來，按鍵 1 到 8 上的工具、武器與食物都會留在你身上。單一物品則可隨處用[[gc.schloesser.itemlock|鎖]]來保護。"
+  }
+}

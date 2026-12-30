@@ -1,0 +1,70 @@
+{
+  "$locale": "ko",
+  "gc.kisten": {
+    "title": "연결된 상자와 건물 메뉴",
+    "short": "연결된 상자는 내용물을 함께 보여 줍니다. 건물 메뉴는 제련소 등의 상태를 보여 주고 ValheimPlus용 상자를 고릅니다.",
+    "body": "이 모드는 세 가지 기능을 추가합니다.\n- [[gc.kisten.linked]]: 여러 상자를 하나의 큰 보관함처럼 사용\n- [[gc.kisten.stationmenu]]: 제련소 등의 내용물을 확인하고, 되돌려 받고, 채우기\n- ValheimPlus용 [[gc.kisten.stationchests]], 그리고 [[gc.kisten.table|상자 재료를 쓰는 마법 부여 테이블]]\n\n**ValheimPlusPlus** 패키지([[gc.kern.stufe|레벨]] 3 “바닐라+”)에 속합니다. 세 기능 모두 [[gc.serverrules|서버 규칙]]이며 서버에도 모드가 있어야 하는데, 내 월드에서는 항상 그렇습니다. 서버에 모드가 있다면 모든 플레이어에게도 필요합니다.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "연결된 상자",
+    "short": "Alt+K로 상자를 주 상자에 연결하면, 그중 하나만 열어도 모든 상자의 내용물이 보입니다.",
+    "body": "상자를 바라보고 Alt+K(변경 가능)를 누르면 그 상자가 [[gc.kisten.mainchest|주 상자]]가 됩니다. 이후 함께 묶을 모든 상자에서 같은 키를 누르세요. 이미 연결된 상자에서 다시 누르면 그 상자의 연결이 해제됩니다. 그룹의 상자를 열면 창에 모든 상자의 칸이 위아래로 이어서 표시되며, 어디서든 꺼내고, 넣고, 정렬하고, [[gc.schloesser.itemlock|잠글]] 수 있습니다.\n\n모드가 없어지더라도 각 상자는 자신의 아이템을 그대로 유지합니다. 다른 사람이 열어 둔 상자는 목록에서 빠집니다. 연결된 상자는 [[gc.serverrules|서버 규칙]]입니다.",
+    "aliases": [
+      "연결된 상자",
+      "상자 연결"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "주 상자",
+    "short": "다른 상자가 연결되는 중심 상자로, 공유 화면에서 이 상자의 칸이 가장 먼저 나옵니다.",
+    "body": "[[gc.kisten.linked|연결된 상자]] 그룹마다 주 상자는 정확히 하나이며, 주 상자를 다른 상자에 붙일 수는 없습니다. 연결할 수 있는 상자는 직접 건설한 상자 중 공개 또는 비공개 설정이 같고, 내가 접근 권한을 가졌으며, 같은 경비석 범위 안에 있고, 주 상자에서 최대 {gc_kisten_linked_distance} 이내인 것뿐입니다.\n\nAlt를 누른 채 상자를 바라보면 그 그룹이 빛납니다. 주 상자는 주황색, 나머지는 녹색입니다. 호버 텍스트에는 연결된 상자의 수가 표시됩니다.",
+    "aliases": [
+      "주 상자"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "건물 메뉴",
+    "short": "제련소 등에서 Shift+E: 내용물을 확인하고, 광석과 연료를 되돌려 받고, 모두 채웁니다.",
+    "body": "제련소, 용광로, 숯가마, 풍차, 물레, 에이트르 정제소 같은 생산 건물을 Shift+E로 사용하면 메뉴에 대기열과 연료가 표시됩니다. 그곳에 있는 원료, 연료, 완성품을 꺼낼 수 있고, “모두 추가”로 인벤토리에서 채워 넣을 수 있습니다. 벌통, 새 둥지, 수액 추출기에서는 채움 상태를 보여 주고 수확합니다. E만 누르면 어디서나 평소대로 작동합니다.\n\nValheimPlus가 있으면 여기서 [[gc.kisten.stationchests|입력 상자와 출력 상자]]도 고를 수 있고, EpicLoot 마법 부여 테이블에서는 그 [[gc.kisten.table|재료]]용 상자를 고를 수 있습니다. 이 메뉴는 [[gc.serverrules|서버 규칙]]입니다.",
+    "aliases": [
+      "건물 메뉴",
+      "내용물과 상자"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "입력 상자와 출력 상자",
+    "short": "ValheimPlus 자동화를 위해 건물마다 정하는 상자: 어디서 채우고 생산물을 어디로 보낼지 정합니다.",
+    "body": "[[gc.kisten.stationmenu|건물 메뉴]]에서 제련소 등의 원료별로, 그리고 연료용으로 [[gc.kisten.inputchests|입력 상자]]를 고르고 완성품용 출력 상자도 고릅니다. 벌통, 새 둥지, 수액 추출기에는 출력 상자만 있습니다. 지정하지 않으면 ValheimPlus는 이전처럼 범위 안의 모든 상자를 사용합니다.\n\n원하면 메뉴가 열려 있는 동안 지정한 상자가 빛납니다. 입력은 녹색, 출력은 빨간색, 둘 다이면 파란색입니다. 이 기능은 ValheimPlus가 필요하며 [[gc.serverrules|서버 규칙]]입니다. 이 기능이 있으면 EpicLoot의 [[gc.kisten.table|상자 재료를 쓰는 마법 부여 테이블]]도 비용을 낼 수 있습니다."
+  },
+  "gc.kisten.inputchests": {
+    "title": "입력 상자",
+    "short": "건물이나 마법 부여 테이블이 주변의 모든 상자 대신 재료를 가져오는 상자입니다.",
+    "body": "원료나 건물 연료에 입력 상자가 지정되어 있으면 ValheimPlus 자동화는 그 상자에서만 가져옵니다. 지정이 없는 것은 이전처럼 범위 안의 모든 상자에서 가져옵니다. EpicLoot 마법 부여 테이블에는 모든 [[gc.kisten.table|재료]]를 위한 입력 상자 세트가 하나 있습니다.\n\n[[gc.kisten.stationmenu|건물 메뉴]]에서 “선택”을 클릭한 뒤 상자를 클릭하세요. 오른쪽 클릭하면 취소됩니다. 상자는 공개 상태여야 하고, 건물과 같은 경비석 범위 안에 있어야 하며, 최대 {gc_kisten_stationchests_distance} 이내여야 합니다. [[gc.kisten.linked|연결된 상자]]를 고르면 그 그룹 전체가 함께 지정됩니다. Alt+L로 [[gc.schloesser.chestlock|잠근 상자]]는 절대 대상이 되지 않습니다.",
+    "aliases": [
+      "입력 상자"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "상자 재료를 쓰는 마법 부여 테이블",
+    "short": "EpicLoot 마법 부여 테이블은 비용을 먼저 인벤토리에서, 그다음 상자에서 지불합니다.",
+    "body": "EpicLoot 마법 부여 테이블에서 인벤토리의 재료, 동전, 룬이 부족하면 나머지는 상자에서 지불합니다. 지정이 없으면 ValheimPlus의 제작(Craft from Chest)처럼 그 범위 안의 모든 상자를 그 설정에 따라 사용하며, Craft from Chest가 꺼져 있으면 인벤토리만 사용합니다. 마법 부여 테이블에서 Shift+E로 [[gc.kisten.inputchests|입력 상자]]를 고르면 Craft from Chest가 꺼져 있어도 그 상자에서만 지불합니다.\n\nAlt+L로 [[gc.schloesser.chestlock|잠근 상자]]와 [[gc.schloesser.red|빨간색으로 잠긴]] 아이템은 절대 지불에 쓰이지 않습니다. 상자에 있는 아이템은 희생이나 마법 부여 목록에 나타나지 않으며, 비용으로만 쓰입니다.",
+    "aliases": [
+      "마법 부여 테이블용 재료"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "상자 재료를 쓰는 EpicLoot 마법 부여 테이블",
+    "short": "서버 규칙: EpicLoot 마법 부여 테이블이 비용을 상자에서도 지불할 수 있습니다.",
+    "body": "현재 {gc_kisten_stationchests_table} 상태입니다. 작동 방식은 [[gc.kisten.table]]에서 설명합니다. EpicLoot와 ValheimPlus가 필요하고, 켜져 있는 [[gc.kisten.stationchests|입력 상자와 출력 상자]], 그리고 서버에도 이 모드가 있어야 합니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  },
+  "gc.kisten.keepone": {
+    "title": "한 개는 상자에 남습니다",
+    "short": "서버 규칙: ValheimPlus가 상자에서 꺼낼 때 종류마다 한 개는 상자에 남습니다.",
+    "body": "현재 {gc_kisten_keepone} 상태입니다. 상자에서 제작할 때, 불·제련소·조리대·발효기·방어막 생성기에 연료나 재료를 채울 때, EpicLoot 마법 부여 테이블에서, 그리고 [[gc.kisten.stationchests|입력 상자와 출력 상자]]를 통할 때, 모든 상자에 종류마다 한 개가 남습니다. 이렇게 하면 상자가 무엇을 담아야 하는지 계속 알 수 있고, 모두 쌓기와 정렬 시 그 종류가 다시 그곳으로 돌아갑니다. 마지막 한 개는 제작 시 계산에 포함되지 않습니다. 그 종류의 빨간색으로 [[gc.schloesser.itemlock|잠긴]] 아이템이 상자에 있으면 나머지를 가져가도 됩니다. 직접 꺼내는 경우와 “모두 갖기”는 영향을 받지 않습니다. 규칙이 적용되는 시점은 아래에서 설정합니다. 제작 및 건설 시, 기계에, 마법 부여 테이블에서입니다. ValheimPlus가 필요하며, 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  }
+}

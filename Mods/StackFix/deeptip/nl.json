@@ -1,0 +1,18 @@
+{
+  "$locale": "nl",
+  "gc.stackfix": {
+    "title": "Auto-stackfix voor ValheimPlus",
+    "short": "De auto-stack van ValheimPlus bergt ook harnas, sieraden en EpicLoot-items op; de snelbalk blijft beschermd.",
+    "body": "De mod voegt twee functies toe: [[gc.stackfix.stackfix|harnas, sieraden en EpicLoot-materialen opbergen]], wat alleen met ValheimPlus werkt, en [[gc.stackfix.hotbar|bescherming van de snelbalk]]. Hij hoort bij het pakket **ValheimPlusPlus** ([[gc.kern.stufe|level]] 3 “Vanilla+”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nStel hem in via het [[gc.option|GC Option-menu]]; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Harnas, sieraden en EpicLoot-materialen opbergen",
+    "short": "De auto-stack van ValheimPlus bergt harnas, schilden, sieraden en EpicLoot-materialen weer op in passende kisten.",
+    "body": "Als ValheimPlus is ingesteld om uitrusting bij de auto-stack over te slaan, slaat het elk uitrustbaar item over, waardoor EpicLoot-items nooit in de kist belanden, ook niet als daar hetzelfde item in ligt. Met deze functie gaan harnas, schilden en sieraden, ook magische, weer in kisten die hetzelfde item bevatten. Hetzelfde geldt voor EpicLoot-materialen zoals stof, essenties, reagentia, runenstenen en splinterstenen, die ValheimPlus vanwege een label voor munitie aanziet.\n\nWapens, gereedschap, toortsen en echte munitie volgen nog steeds de instelling van ValheimPlus. Uitgeruste items, als je wilt de [[gc.stackfix.hotbar|snelbalk]] en [[gc.schloesser.itemlock|vergrendelde items]] blijven in je inventaris."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Snelbalk beschermen",
+    "short": "Items in de bovenste inventarisrij komen bij het stapelen nooit in kisten terecht.",
+    "body": "Dit geldt voor al het stapelen vanuit je inventaris in kisten, met en zonder ValheimPlus: de knop “Stapels neerleggen”, E ingedrukt houden bij een kist en de auto-stack van ValheimPlus. Zo blijven gereedschap, wapens en voedsel op de toetsen 1 tot en met 8 bij je. Losse items bescherm je overal met de [[gc.schloesser.itemlock|sloten]]."
+  }
+}

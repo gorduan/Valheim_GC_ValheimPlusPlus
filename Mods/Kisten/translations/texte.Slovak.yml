@@ -1,0 +1,9 @@
+# texte.Slovak.yml - Slovak. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Jeden kus zostane v truhle"
+vpp_t_keepone_desc: "Keď ValheimPlus berie z truhiel (výroba, ohne, zlievarne, varné stanice, fermentory, očarovací stôl, vstupné a výstupné truhly), z každého druhu jeden kus zostane v truhle, kvôli zoraďovaniu a ukladaniu stohov."
+vpp_t_keepone_craft_name: "… pri výrobe a stavbe"
+vpp_t_keepone_craft_desc: "Aj keď vyrábaš alebo staviaš z truhiel (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… pri strojoch"
+vpp_t_keepone_machines_desc: "Aj keď sa ohne, zlievarne, varné stanice, fermentory a generátory štítu dopĺňajú z truhiel, aj cez vstupné a výstupné truhly."
+vpp_t_keepone_table_name: "… pri očarovacom stole"
+vpp_t_keepone_table_desc: "Aj keď očarovací stôl EpicLoot platí z truhiel."

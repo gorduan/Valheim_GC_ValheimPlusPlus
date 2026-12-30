@@ -1,0 +1,32 @@
+{
+  "$locale": "sk",
+  "gc.baeume": {
+    "title": "Stromy dorastajú",
+    "short": "Pne po čase rastu sadenice znova vyrastú na strom.",
+    "body": "Mod necháva vyrúbané stromy [[gc.baeume.treeregrow|znova vyrásť]]: po čakacej dobe sa z pňa opäť stane ten istý strom. Patrí do balíka **ValheimPlusPlus** ([[gc.kern.stufe|úroveň]] 4 „GC light“) a potrebuje ho server aj všetci hráči.\n\nVypínač a čakacie doby sú [[gc.serverrules|pravidlá servera]]; len [[gc.baeume.treeregrowhover|zostávajúci čas na pňoch]] si nastavuješ sám.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Stromy dorastajú späť",
+    "short": "Pne po čase rastu svojej sadenice znova vyrastú na ten istý strom.",
+    "body": "Keď sa strom vyrúbe, jeho peň si zapamätá, aký strom tam stál, a po čakacej dobe ho nechá s animáciou rastu znova objaviť. Čakacia doba zodpovedá príslušnej sadenici v hre; stromy bez sadenice, napríklad v [[valheim.biome.swamp|Močiaroch]] alebo v [[valheim.biome.ashlands|Popolavých zemiach]], potrebujú {gc_baeume_treeregrow_fallback} a [[gc.baeume.treeregrow_override|pevná čakacia doba]] nahradí obe. Čas beží v herných hodinách a ukladá sa v pni, aj cez reštarty.\n\nAk peň odstrániš alebo naň priamo niečo postavíš, nič nedorastie. Pne zo generovania sveta zostanú pňami."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Pevná čakacia doba",
+    "short": "0 berie čas rastu sadenice; nad 0 platí tento herný čas pre všetky stromy.",
+    "body": "Momentálne {gc_baeume_treeregrow_override}. Pri 0 čaká každý peň tak dlho ako sadenica jeho stromu; ak tento čas zmení iný mod, platí jeho hodnota. Nad 0 platí čas pre všetky stromy, aj tie bez sadenice; jeden deň vo Valheime trvá 30 minút. Pevné časy sa menia o [[gc.baeume.treeregrow_spread|náhodnú odchýlku]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Náhodná odchýlka",
+    "short": "Mení pevné čakacie doby, aby všetky stromy nedorastali späť naraz.",
+    "body": "Momentálne {gc_baeume_treeregrow_spread}; 0.25 znamená plus mínus 25 %. Platí pre [[gc.baeume.treeregrow_override|pevnú čakaciu dobu]] a čakaciu dobu bez sadenice, pretože časy sadeníc už majú svoje vlastné rozpätie."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Zostávajúci čas na pňoch",
+    "short": "Text pri nasmerovaní na peň ukáže, kedy strom znova vyrastie.",
+    "body": "Keď sa pozrieš na peň, zobrazí sa jeho stav ako pri rastlinách: zostávajúci čas, „onedlho dorastie“ alebo „stavebný diel v ceste“. Pne, ktoré [[gc.baeume.treeregrow|nedorastajú]], nič z toho neukážu. Toto zobrazenie si nastavuješ sám pre seba."
+  }
+}

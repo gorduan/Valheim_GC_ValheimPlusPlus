@@ -1,0 +1,72 @@
+{
+  "$locale": "hu",
+  "gc.kisten": {
+    "title": "Összekapcsolt ládák és épületmenü",
+    "short": "Az összekapcsolt ládák együtt mutatják a tartalmukat; az épületmenü olvasztókat és mást mutat, és ládákat választ a ValheimPlusnak.",
+    "body": "A mod három funkciót ad hozzá:\n- [[gc.kisten.linked]]: több láda egyetlen nagy tárolóként\n- [[gc.kisten.stationmenu]]: az olvasztók és hasonlók tartalmának megtekintése, visszavétele és feltöltése\n- [[gc.kisten.stationchests]] a ValheimPlushoz, valamint a [[gc.kisten.table|ládákból fizető varázsasztal]]\n\nA **ValheimPlusPlus** csomaghoz tartozik ([[gc.kern.stufe|szint]] 3 „Vanilla+”). Mindhárom funkció [[gc.serverrules|szerverszabály]], és a modnak a szerveren is meg kell lennie, ami a saját világodban mindig így van; ha a szerveren van a mod, minden játékosnak szüksége van rá.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Összekapcsolt ládák",
+    "short": "Az Alt+K egy főládához kapcsol ládákat; nyiss meg egyet közülük, és mindnek a tartalmát látod.",
+    "body": "Nézz egy ládára, és nyomd meg az Alt+K-t (módosítható): ez lesz a [[gc.kisten.mainchest|főláda]]. Ezután nyomd meg ugyanezt a billentyűt minden ládán, amelyik csatlakozzon; ha egy összekapcsolt ládán újra megnyomod, a láda kikerül. Ha megnyitod a csoport egy ládáját, az ablak az összes láda helyeit egymás alatt mutatja, és bárhol elvehetsz, tárolhatsz, rendezhetsz és [[gc.schloesser.itemlock|zárolhatsz]].\n\nMinden láda megtartja a saját tárgyait, még ha a mod valaha hiányozna is; a nézetből hiányzik az a láda, amelyet valaki más nyitva tart. Az összekapcsolt ládák [[gc.serverrules|szerverszabály]].",
+    "aliases": [
+      "Összekapcsolt ládák",
+      "összekapcsolt láda",
+      "Ládák összekapcsolása"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Főláda",
+    "short": "A láda, amelyhez a többi láda csatlakozik; a helyei az elsők a közös nézetben.",
+    "body": "Az [[gc.kisten.linked|összekapcsolt ládák]] minden csoportjának pontosan egy főládája van, és egy főláda maga nem csatlakozhat egy másikhoz. Csak megépített, azonos hozzáférésű (nyilvános vagy privát) ládák kapcsolhatók össze, amelyekhez hozzáférsz, ugyanazokon a védőköveken belül és a főládától legfeljebb {gc_kisten_linked_distance} távolságra.\n\nTartsd nyomva az Alt-ot, és nézz egy ládára, hogy felvillanjon a csoportja: a főláda narancssárga, a többi zöld. A mutatószöveg megnevezi az összekapcsolt ládák számát.",
+    "aliases": [
+      "Főláda"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Épületmenü",
+    "short": "Shift+E olvasztóknál és hasonlóknál: tartalom megtekintése, érc és üzemanyag visszavétele, mindennek hozzáadása.",
+    "body": "Használj egy gyártóépületet, például olvasztókemencét, nagyolvasztót, faszén égetőkemencét, szélmalmot, forgó kereket vagy eitr finomítót Shift+E-vel: a menü mutatja a sort és az üzemanyagot, kiveheted a nyersanyagot, az üzemanyagot vagy az ott váró termékeket, a „Mindent hozzáad” pedig feltölti a leltáradból. A méhkasoknál, madárfészkeknél és nedvkivonóknál a szintet mutatja és begyűjt; az E önmagában mindenhol a megszokott módon működik.\n\nA ValheimPlusszal itt választod ki a [[gc.kisten.stationchests|bemeneti és kimeneti ládákat]] is, az EpicLoot varázsasztalánál pedig az [[gc.kisten.table|anyagához]] tartozó ládákat. A menü [[gc.serverrules|szerverszabály]].",
+    "aliases": [
+      "Épületmenü",
+      "Tartalom és ládák"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Bemeneti és kimeneti ládák",
+    "short": "Ládák épületenként a ValheimPlus automatizálásához: honnan töltődik, és hová kerül a termés.",
+    "body": "Az [[gc.kisten.stationmenu|épületmenüben]] [[gc.kisten.inputchests|bemeneti ládákat]] választasz nyersanyagonként és az olvasztók és hasonlók üzemanyagához, valamint kimeneti ládákat a termékeknek; a méhkasoknak, madárfészkeknek és nedvkivonóknak csak kimeneti ládáik vannak. Hozzárendelés nélkül a ValheimPlus a korábbiak szerint minden hatókörön belüli ládát használ.\n\nHa szeretnéd, a hozzárendelt ládák világítanak, amíg a menü nyitva van: a bemenetek zölden, a kimenetek pirosan, mindkettő kéken. A funkcióhoz ValheimPlus kell, és [[gc.serverrules|szerverszabály]]; vele az EpicLoot [[gc.kisten.table|ládákból fizető varázsasztala]] is tud fizetni."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Bemeneti ládák",
+    "short": "Ládák, amelyekből egy épület vagy a varázsasztal az anyagát veszi, a környező összes láda helyett.",
+    "body": "Ha egy épület nyersanyagának vagy üzemanyagának vannak bemeneti ládái, a ValheimPlus automatizálás csak azokból veszi; ami nincs hozzárendelve, az továbbra is minden hatókörön belüli ládából jön. Az EpicLoot varázsasztalának egyetlen bemeneti láda-készlete van az összes [[gc.kisten.table|anyaghoz]].\n\nAz [[gc.kisten.stationmenu|épületmenüben]] kattints a „Kiválaszt” gombra, majd a ládára; a jobb kattintás megszakítja. A ládának nyilvánosnak kell lennie, az épülettel azonos védőköveken belül, és legfeljebb {gc_kisten_stationchests_distance} távolságra; egy [[gc.kisten.linked|összekapcsolt láda]] a teljes csoportját hozza. Az Alt+L-lel [[gc.schloesser.chestlock|zárolt]] ládák soha nem számítanak.",
+    "aliases": [
+      "Bemeneti ládák",
+      "bemeneti láda"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Ládákból fizető varázsasztal",
+    "short": "Az EpicLoot varázsasztala a költségeket először a leltáradból, aztán a ládákból fizeti.",
+    "body": "Ha az EpicLoot varázsasztalánál a leltáradból hiányzik anyag, érme vagy rúna, az asztal a maradékot ládákból fizeti. Hozzárendelés nélkül, a ValheimPlus barkácsolásához (Craft from Chest) hasonlóan, a hatókörén belüli minden ládát használja, a beállításai szerint; ha a Craft from Chest ki van kapcsolva, a leltárad marad. Ha az asztalnál Shift+E-vel [[gc.kisten.inputchests|bemeneti ládákat]] választasz, csak azokból fizet, még kikapcsolt Craft from Chest mellett is.\n\nAz Alt+L-lel [[gc.schloesser.chestlock|zárolt]] ládák és a [[gc.schloesser.red|pirosan zárolt]] tárgyak soha nem fizetnek. A ládákban lévő tárgyak nem jelennek meg a feláldozás vagy varázslás listáiban; csak a költségeket fedezik.",
+    "aliases": [
+      "Anyag a varázsasztalhoz"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoot varázsasztal ládákból",
+    "short": "Szerverszabály: az EpicLoot varázsasztala a költségeket ládákból is fizetheti.",
+    "body": "Jelenleg {gc_kisten_stationchests_table}. A működését a [[gc.kisten.table]] írja le. Szükséges hozzá az EpicLoot és a ValheimPlus, bekapcsolt [[gc.kisten.stationchests|bemeneti és kimeneti ládák]] és a mod a szerveren is; a beállítás [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Egy marad a ládában",
+    "short": "Szerverszabály: ha a ValheimPlus ládákból vesz, fajtánként egy bennmarad.",
+    "body": "Jelenleg {gc_kisten_keepone}. Ládákból barkácsoláskor, tüzek, olvasztók, sütőállomások, erjesztők és pajzsgenerátorok utántöltésekor, az EpicLoot varázsasztalánál és a [[gc.kisten.stationchests|bemeneti és kimeneti ládákon]] át minden ládában fajtánként egy marad. Így a láda továbbra is tudja, mi tartozik bele, és a halmok elhelyezése, valamint a rendezés ezt a fajtát visszateszi oda. Az utolsó nem számít a barkácsoláshoz. Ha a ládában fekszik a fajtából egy pirosan [[gc.schloesser.itemlock|zárolt]] tárgy, a többi mehet. Amit magad veszel ki, és a „Mindent elvesz” nem érintett. Hogy mikor érvényes a szabály, az alatta van beállítva: barkácsoláskor és építéskor, gépeknél, a varázsasztalnál. Szükséges hozzá a ValheimPlus; a beállítások [[gc.serverrules|szerverszabályok]]."
+  }
+}

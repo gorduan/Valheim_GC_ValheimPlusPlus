@@ -1,0 +1,72 @@
+{
+  "$locale": "cs",
+  "gc.kisten": {
+    "title": "Propojené truhly a nabídka budov",
+    "short": "Propojené truhly ukazují obsah společně; nabídka budov ukáže hutě a další a vybere truhly pro ValheimPlus.",
+    "body": "Mod přidává tři funkce:\n- [[gc.kisten.linked]]: více truhel jako jeden velký sklad\n- [[gc.kisten.stationmenu]]: obsah hutí a dalších vidět, brát zpět a doplňovat\n- [[gc.kisten.stationchests]] pro ValheimPlus a k tomu [[gc.kisten.table|stůl k zaklínání z truhel]]\n\nPatří do balíčku **ValheimPlusPlus** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“). Všechny tři funkce jsou [[gc.serverrules|pravidla serveru]] a potřebují mod i na serveru, což je ve tvém vlastním světě vždy splněno; pokud server mod má, potřebují ho všichni hráči.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Propojené truhly",
+    "short": "Alt+K propojí truhly s hlavní truhlou; otevřeš-li jednu z nich, uvidíš obsah všech.",
+    "body": "Podívej se na truhlu a stiskni Alt+K (lze změnit): stane se z ní [[gc.kisten.mainchest|hlavní truhla]]. Pak stiskni stejnou klávesu na každé truhle, která se má připojit; další stisknutí na propojené truhle ji zase odpojí. Když otevřeš truhlu ze skupiny, okno ukáže místa všech truhel pod sebou a můžeš všude brát, ukládat, třídit a [[gc.schloesser.itemlock|zamykat]].\n\nKaždá truhla si ponechává své vlastní předměty, i kdyby mod někdy chyběl; truhla, kterou má právě otevřenou někdo jiný, v zobrazení chybí. Propojené truhly jsou [[gc.serverrules|pravidlo serveru]].",
+    "aliases": [
+      "Propojené truhly",
+      "propojená truhla",
+      "Propojit truhly"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Hlavní truhla",
+    "short": "Truhla, ke které se připojují další truhly; její místa jsou ve společném zobrazení první.",
+    "body": "Každá skupina [[gc.kisten.linked|propojených truhel]] má právě jednu hlavní truhlu a hlavní truhlu nelze sama připojit k jiné. Propojit lze jen postavené truhly se stejným soukromím (veřejné nebo soukromé), ke kterým máš přístup, uvnitř oblasti stejných strážců a nejvýše {gc_kisten_linked_distance} od hlavní truhly.\n\nPodrž Alt a podívej se na truhlu, aby se rozsvítila její skupina: hlavní truhla oranžově, ostatní zeleně. Text při najetí uvádí počet propojených truhel.",
+    "aliases": [
+      "Hlavní truhla"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Nabídka budov",
+    "short": "Shift+E u hutí a dalších: uvidíš obsah, vezmeš zpět rudu a palivo a doplníš vše.",
+    "body": "Použij výrobní budovu, například huť, vysokou pec, pec na dřevěné uhlí, větrný mlýn, kolovrat nebo rafinérii na Éitr, pomocí Shift+E: nabídka ukazuje frontu a palivo, vyndáš z ní suroviny, palivo nebo připravené produkty a tlačítkem „Přidat vše“ ji doplníš z inventáře. U úlů, ptačích hnízd a odběračů mízy ukazuje stav naplnění a sklízí; samotné E funguje všude jako obvykle.\n\nS ValheimPlus tu také vybíráš [[gc.kisten.stationchests|vstupní a výstupní truhly]] a u stolu k zaklínání EpicLoot truhly pro jeho [[gc.kisten.table|materiál]]. Nabídka je [[gc.serverrules|pravidlo serveru]].",
+    "aliases": [
+      "Nabídka budov",
+      "Obsah a truhly"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Vstupní a výstupní truhly",
+    "short": "Truhly pro každou budovu pro automatiku ValheimPlus: odkud se plní a kam jde výnos.",
+    "body": "V [[gc.kisten.stationmenu|nabídce budov]] vybíráš pro huť a další [[gc.kisten.inputchests|vstupní truhly]] podle suroviny a pro palivo, k tomu výstupní truhly pro produkty; úly, ptačí hnízda a odběrače mízy mají jen výstupní truhly. Bez přiřazení ValheimPlus jako dosud používá všechny truhly v dosahu.\n\nPřiřazené truhly se, chceš-li, rozsvítí, dokud je nabídka otevřená: vstupy zeleně, výstupy červeně, obojí modře. Funkce potřebuje ValheimPlus a je [[gc.serverrules|pravidlem serveru]]; s ní může platit i [[gc.kisten.table|stůl k zaklínání z truhel]] z EpicLoot."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Vstupní truhly",
+    "short": "Truhly, ze kterých budova nebo stůl k zaklínání bere materiál, místo ze všech truhel kolem.",
+    "body": "Má-li surovina nebo palivo budovy vstupní truhly, automatika ValheimPlus je bere jen z nich; co přiřazení nemá, se dál bere ze všech truhel v dosahu. Stůl k zaklínání EpicLoot má jednu sadu vstupních truhel pro veškerý [[gc.kisten.table|materiál]].\n\nV [[gc.kisten.stationmenu|nabídce budov]] klikni na „Vybrat“ a pak na truhlu, pravé kliknutí akci zruší. Truhla musí být veřejná, uvnitř oblasti stejných strážců jako budova a nejvýše {gc_kisten_stationchests_distance} daleko; [[gc.kisten.linked|propojená truhla]] přinese celou svou skupinu. Truhly [[gc.schloesser.chestlock|zamčené]] pomocí Alt+L se nikdy nepočítají.",
+    "aliases": [
+      "Vstupní truhly",
+      "vstupní truhla"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Stůl k zaklínání z truhel",
+    "short": "Stůl k zaklínání EpicLoot platí náklady nejdřív z inventáře, pak z truhel.",
+    "body": "Pokud ti u stolu k zaklínání EpicLoot v inventáři chybí materiál, mince nebo runy, stůl zbytek zaplatí z truhel. Bez přiřazení bere jako ValheimPlus při výrobě (Craft from Chest) všechny truhly v jeho dosahu a podle jeho nastavení; je-li Craft from Chest vypnuto, zůstává to u inventáře. Pokud u stolu vybereš pomocí Shift+E [[gc.kisten.inputchests|vstupní truhly]], platí jen z nich, i když je Craft from Chest vypnuto.\n\nTruhly [[gc.schloesser.chestlock|zamčené]] pomocí Alt+L a [[gc.schloesser.red|červeně zamčené]] předměty nikdy neplatí. Předměty z truhel se neobjevují v seznamech pro obětování ani očarování, pouze hradí náklady.",
+    "aliases": [
+      "Materiál pro stůl k zaklínání"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Stůl k zaklínání EpicLoot z truhel",
+    "short": "Pravidlo serveru: stůl k zaklínání EpicLoot smí náklady platit i z truhel.",
+    "body": "Nyní {gc_kisten_stationchests_table}. Jak to funguje, popisuje [[gc.kisten.table]]. Vyžaduje EpicLoot a ValheimPlus, zapnuté [[gc.kisten.stationchests|vstupní a výstupní truhly]] a mod i na serveru; nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Jeden kus zůstane v truhle",
+    "short": "Pravidlo serveru: když ValheimPlus bere z truhel, zůstane v nich od každého druhu jeden kus.",
+    "body": "Nyní {gc_kisten_keepone}. Při výrobě z truhel, při doplňování ohně, hutí, vařicích stanic, kvasných kádí a generátorů štítu, u stolu k zaklínání EpicLoot a přes [[gc.kisten.stationchests|vstupní a výstupní truhly]] zůstane v každé truhle od každého druhu jeden kus. Truhla tak dál ví, co do ní patří, a ukládání stohů a třídění tento druh vrátí zpět. Poslední kus se při výrobě nepočítá. Pokud v truhle leží červeně [[gc.schloesser.itemlock|zamčený]] kus tohoto druhu, zbytek smí pryč. To, co si sám vyndáš, a „Sebrat vše“ se netýká. Kdy pravidlo platí, nastavíš pod ním: při výrobě a stavění, u strojů, u stolu k zaklínání. Vyžaduje ValheimPlus; nastavení jsou [[gc.serverrules|pravidla serveru]]."
+  }
+}

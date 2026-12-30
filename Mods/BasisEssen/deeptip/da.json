@@ -1,0 +1,21 @@
+{
+  "$locale": "da",
+  "gc.basisessen": {
+    "title": "Mindre sult ved basen (mod)",
+    "short": "Maden slipper langsommere op ved et arbejdsbord og inden for en vagtfigur.",
+    "body": "Modden giver [[gc.basisessen.basefood|mindre sult ved basen]]: inden for rækkevidde af et arbejdsbord eller en aktiv vagtfigur holder din mad længere. Den hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 4 “GC let”); serveren og alle spillere har brug for den, og alle dens værdier er [[gc.serverrules|serverregler]].\n\nFordi den gør spillet lettere, lægger den en kompensation på 1 % pr. besejret boss til [[gc.kern.bossscale|boss-fremskridt]], mens den er slået til; den højeste værdi blandt alle kørende mods tæller.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Mindre sult ved basen",
+    "short": "Maden holder længere inden for rækkevidde af et arbejdsbord eller en aktiv vagtfigur.",
+    "body": "Inden for byggeradius af et [[valheim.station.workbench|arbejdsbord]] falder dit madforbrug med {gc_basisessen_basefood_workbench}, så din [[valheim.food.food|mad]] holder længere; inden for en aktiv vagtfigur falder det med {gc_basisessen_basefood_ward}. 100 % betyder intet madforbrug overhovedet, og står du i begge områder, tæller den største værdi.\n\nSom standard tæller kun arbejdsbordet som station, og kun vagtfigurer, du har [[gc.basisessen.basefood_access|adgang]] til. Andre mods, der ændrer madens varighed, f.eks. ValheimPlus, virker stadig; besparelsen kommer oveni."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Kun vagtfigurer med adgang",
+    "short": "Kun dine egne eller tilladte vagtfigurer mindsker sulten.",
+    "body": "Til: kun en aktiv vagtfigur, du har adgang til, tæller, altså din egen eller en, hvor du har tilladelse. Fra: hver aktiv vagtfigur tæller, også en andens. Indstillingen er en [[gc.serverrules|serverregel]]."
+  }
+}

@@ -1,25 +1,23 @@
 # ValheimPlusPlus (Valheim mod)
 
-Extends ValheimPlus: item and chest locks, linked chests, chests that feed smelters, auto-stack for armor and EpicLoot items. Also tree regrowth and less hunger at base. More on GitHub. Gorduan Community (GC). Free to use, modify, re-upload (MIT).
+Add-on for ValheimPlus. Locks items and chests, links chests, lets you choose which chests feed your smelters, auto-stacks armor and EpicLoot materials, regrows trees and slows hunger at your base. All game languages. MIT license.
 
-Version 1.7.0 · Author: Gorduan · License: MIT
+Version 1.8.1 · Author: Gorduan · License: MIT
 
-## Included mods
+## Features
 
-All mods of this package are in GC_ValheimPlusPlus.dll, next to GC_Kern.dll (the shared core).
-
-| Mod | Level | Runs on | Feature |
-|---|---|---|---|
-| GC_Kern | 0 Core | always, on server and clients | **GC core**: GC Option menu for all GC mods (pause and main menu), switch single mods off, server level, mod check on joining, optional boss progression. Explanations for every feature in DeepTip windows. |
-| GC_Schloesser | 2 Vanilla | client, optional server part | **Locks**: White and red locks for items, plus a chest lock against ValheimPlus automation. |
-| GC_Kisten | 3 Vanilla+ | client, optional server part | **Linked chests and station menu**: Linked chests show their contents together. The station menu shows smelters and co. and links input and output chests for ValheimPlus. The EpicLoot enchanting table also pays from chests. |
-| GC_StackFix | 3 Vanilla+ | client only | **Auto stack fix for ValheimPlus**: ValheimPlus auto-stack also stores armor, trinkets and EpicLoot items. The hotbar stays protected. Needs ValheimPlus. |
-| GC_Baeume | 4 GC light | server and all clients | **Trees regrow**: Tree stumps grow back into trees after a sapling's growth time. |
-| GC_BasisEssen | 4 GC light | server and all clients | **Less hunger at base**: Food drains slower at your workbench and inside a ward. |
+| Feature | What it does | Install on |
+|---|---|---|
+| **GC core** (GC_Kern) | GC Option menu (pause and main menu) with the settings of all installed mods. Switches mods on or off, compares your mods with the server when you join. Optional: enemies get stronger with every boss you defeat. | server and all clients |
+| **Locks** (GC_Schloesser) | Lock items so they are not stacked away, sorted or destroyed. Lock chests against ValheimPlus automation. Your own tombstone puts every item back into its old slot. | client, optional server part |
+| **Linked chests and station menu** (GC_Kisten) | Link chests and see their contents together. Choose input and output chests for smelters, kilns and other stations. | client, optional server part |
+| **Auto stack fix for ValheimPlus** (GC_StackFix) | ValheimPlus auto-stack also stores armor, shields, jewelry and EpicLoot materials. | client only |
+| **Trees regrow** (GC_Baeume) | Tree stumps grow back into trees. | server and all clients |
+| **Less hunger at base** (GC_BasisEssen) | Food lasts longer at your workbench and inside a ward. | server and all clients |
 
 ## Compatibility
 
-Works together with these mods and extends some of them. All of them are optional, unless the table above says a mod requires one.
+All optional unless the table says otherwise.
 
 - **[EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/)**
   - GC_Kern: Optional boss progression counts EpicLoot as at least +10 %.
@@ -43,17 +41,55 @@ Works together with these mods and extends some of them. All of them are optiona
 - **All other mods**
   - GC_Kern: The GC Option menu shows and edits the settings of every installed mod, server rules (Jotunn, ServerSync) only for admins. On joining, the mod check lists every mod that differs from the server.
 
-## Rules
+## Setup
 
-- **Requires [DeepTip](https://thunderstore.io/c/valheim/p/Gorduan/DeepTip/)** (since 1.9.0): every GC feature explains itself in DeepTip windows. Rest the mouse on a function name in the GC Option menu or on a highlighted term in a tooltip.
-- **GC_Kern.dll** must always stay. It ships in every GC package so that each package works on its own; BepInEx loads it once and reports the other copies as "duplicate". That is intended.
-- **Switching mods off:** mods that run on "server and all clients" must be the same on the server and on every client, otherwise the server refuses the connection. If you switch such a mod off on the server, your players must switch it off too.
-- **Settings:** GC Option menu (button in the pause and main menu) or `BepInEx/config/gorduan.gc.<id>.cfg`. On first start every mod takes over the values from the old cfg files.
+- Every feature can be switched off and adjusted on its own in the GC Option menu or in `BepInEx/config/gorduan.gc.<id>.cfg`. The server sets the server rules.
+- Features marked "server and all clients" must be installed and switched on in the same way everywhere, otherwise the server refuses the connection.
+- Needs [DeepTip](https://thunderstore.io/c/valheim/p/Gorduan/DeepTip/), which explains every feature in the game.
+- Keep `GC_Kern.dll`. Every GC package contains it; BepInEx loads it once and reports the others as "duplicate".
+- Available in all 35 languages of Valheim.
+
+## Inspiration & thanks
+
+Mods and games that inspired these features or that they build on.
+
+- [ValheimPlus (original)](https://github.com/valheimPlus/ValheimPlus) by the Valheim Plus team: The original mod this package is named after and builds on – thank you!
+- **GC_Kern**
+  - [Mod Menu](https://thunderstore.io/c/valheim/p/Dismonder/ModMenu/) by Dismonder: Our Mods tab takes over all of its features and imports its lists – thank you for the idea!
+  - [Jötunn](https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/) by ValheimModding: Its window after a failed join was the starting point for our mod check – thank you!
+  - [World Advancement Progression](https://thunderstore.io/c/valheim/p/VentureValheim/World_Advancement_Progression/) by VentureValheim: Boss progression counts each player's own boss kills through its private keys – thank you!
+  - [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) by RandyKnapp: Boss progression takes its extra power into account – thanks for the great loot system!
+  - [ValheimPlus](https://thunderstore.io/c/valheim/p/Grantapher/ValheimPlus_Grantapher_Temporary/) by Grantapher (continuing the original by the Valheim Plus team): The GC Option menu shows its settings – thank you!
+  - [PlantEverything](https://thunderstore.io/c/valheim/p/Advize/PlantEverything/) by Advize: We keep its texts after a language change in game – thanks for the great mod!
+  - [ServerSync](https://github.com/blaxxun-boop/ServerSync) by blaxxun-boop: The GC Option menu lets admins edit the server rules it syncs – thank you!
+- **GC_Schloesser**
+  - [Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/) by Goldenrevolver: We looked at its favorites before building our locks – thank you!
+  - [ValheimPlus](https://thunderstore.io/c/valheim/p/Grantapher/ValheimPlus_Grantapher_Temporary/) by Grantapher (continuing the original by the Valheim Plus team): Locks keep its automation away from your items – thanks for the great base!
+  - [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) by RandyKnapp: Locked items stay safe at its enchanting table – thank you!
+- **GC_Kisten**
+  - [NishinkusSmelterLink](https://thunderstore.io/c/valheim/p/UllrHeim/NishinkusSmelterLink/) by UllrHeim: We looked at its smelter chests before building our station menu – thank you!
+  - [RunicProduction](https://thunderstore.io/c/valheim/p/Chazman/RunicProduction/) by Chazman: We looked at its linked production chests before building our station menu – thank you!
+  - [StorageCore](https://thunderstore.io/c/valheim/p/The_Party_of_the_Square_Faced_God/StorageCore/) by The_Party_of_the_Square_Faced_God: We looked at its storage network before building linked chests – thank you!
+  - [MagicStorageValheim](https://thunderstore.io/c/valheim/p/FadedMods/MagicStorageValheim/) by FadedMods: We looked at its storage network before building linked chests – thank you!
+  - [SeidrChest](https://thunderstore.io/c/valheim/p/Neobotics/SeidrChest/) by Neobotics: We looked at its shared chest before building linked chests – thank you!
+  - [ValheimPlus](https://thunderstore.io/c/valheim/p/Grantapher/ValheimPlus_Grantapher_Temporary/) by Grantapher (continuing the original by the Valheim Plus team): Linked chests and station chests build on its chest features – thanks for the great base!
+  - [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) by RandyKnapp: Its enchanting table can also pay from chests – thank you!
+- **GC_StackFix**
+  - [ValheimPlus](https://thunderstore.io/c/valheim/p/Grantapher/ValheimPlus_Grantapher_Temporary/) by Grantapher (continuing the original by the Valheim Plus team): We fix and extend its auto-stack – thanks for the great base!
+  - [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) by RandyKnapp: Auto-stack now also stores its enchanted gear and materials – thank you!
+- **GC_Baeume**
+  - [StumpsRegrow](https://thunderstore.io/c/valheim/p/Advize/StumpsRegrow/) by Advize: We looked at it before building our own tree regrowth – thank you!
+- **GC_BasisEssen**
+  - [ProtectiveWards](https://thunderstore.io/c/valheim/p/shudnal/ProtectiveWards/) by shudnal: We looked at its food drain multiplier first, and both work together – thank you!
+  - [BaseFood](https://thunderstore.io/c/valheim/p/Vegasx/BaseFood/) by Vegasx: We looked at it before building our own – thank you!
+  - [ValheimPlus](https://thunderstore.io/c/valheim/p/Grantapher/ValheimPlus_Grantapher_Temporary/) by Grantapher (continuing the original by the Valheim Plus team): Its food duration setting still applies on top – thank you!
+
+Every GC package is built on [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/) by denikson, [Jötunn](https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/) by ValheimModding, [HarmonyX](https://github.com/BepInEx/HarmonyX) by BepInEx.
 
 ## Requirements
 
-- Valheim 1.0.20 with BepInExPack Valheim 5.4.2350 or newer
-- Jötunn 2.30.2
+- Valheim 1.0.32 with BepInExPack Valheim 5.4.2350 or newer
+- Jötunn 2.30.3
 - Optional: ValheimPlus (some mods do more when installed)
 
 ## Building

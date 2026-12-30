@@ -1,0 +1,18 @@
+{
+  "$locale": "pt",
+  "gc.stackfix": {
+    "title": "Correção de empilhamento automático para o ValheimPlus",
+    "short": "O empilhamento automático do ValheimPlus guarda também armaduras, joias e objetos EpicLoot; a barra rápida fica protegida.",
+    "body": "A mod acrescenta duas funções: [[gc.stackfix.stackfix|guardar armaduras, joias e materiais EpicLoot]], que só funciona com o ValheimPlus, e a [[gc.stackfix.hotbar|proteção da barra rápida]]. Pertence ao pacote **ValheimPlusPlus** ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e funciona apenas do teu lado; se um servidor permitir apenas um nível inferior, fica desativada lá.\n\nDefine-a no [[gc.option|menu GC Option]]; a mod inteira pode ser desativada no separador [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Guardar armaduras, joias e materiais EpicLoot",
+    "short": "O empilhamento automático do ValheimPlus volta a pôr armaduras, escudos, joias e materiais EpicLoot nos baús correspondentes.",
+    "body": "Se o ValheimPlus estiver configurado para ignorar o equipamento no empilhamento automático, salta todos os objetos equipáveis, pelo que os objetos EpicLoot nunca chegam ao baú, mesmo que lá esteja o mesmo objeto. Com esta função, armaduras, escudos e joias, também os mágicos, voltam a ir para baús que contenham o mesmo objeto. O mesmo vale para materiais EpicLoot como pó, essências, reagentes, pedras rúnicas e pedras de fragmentos, que o ValheimPlus confunde com munições por causa de uma etiqueta.\n\nArmas, ferramentas, archotes e munições verdadeiras continuam a seguir a definição do ValheimPlus. Os objetos equipados, se quiseres a [[gc.stackfix.hotbar|barra rápida]] e os [[gc.schloesser.itemlock|objetos bloqueados]] ficam no inventário."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Proteger a barra rápida",
+    "short": "Os objetos na fila de cima do inventário nunca são empilhados em baús.",
+    "body": "Isto aplica-se a todo o empilhamento do teu inventário para baús, com ou sem ValheimPlus: o botão “Colocar pilhas”, manter E num baú e o empilhamento automático do ValheimPlus. Assim, ferramentas, armas e comida nas teclas 1 a 8 ficam contigo. Proteges objetos individuais em qualquer lado com os [[gc.schloesser.itemlock|cadeados]]."
+  }
+}

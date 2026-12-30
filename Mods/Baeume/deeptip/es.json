@@ -1,0 +1,32 @@
+{
+  "$locale": "es",
+  "gc.baeume": {
+    "title": "Rebrote de árboles",
+    "short": "Los tocones vuelven a convertirse en árbol tras el tiempo de crecimiento de un retoño.",
+    "body": "El mod hace que los árboles talados [[gc.baeume.treeregrow|vuelvan a crecer]]: pasado el tiempo de espera, el tocón se convierte de nuevo en el mismo árbol. Pertenece al paquete **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 4 “GC ligero”), y el servidor y todos los jugadores lo necesitan.\n\nEl interruptor y los tiempos de espera son [[gc.serverrules|reglas del servidor]]; solo el [[gc.baeume.treeregrowhover|tiempo restante en los tocones]] depende de ti.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Los árboles vuelven a crecer",
+    "short": "Los tocones vuelven a ser el mismo árbol tras el tiempo de crecimiento de su retoño.",
+    "body": "Cuando se tala un árbol, su tocón recuerda qué árbol había allí y lo hace reaparecer con una animación de crecimiento tras el tiempo de espera. El tiempo de espera es el del retoño correspondiente en el juego; los árboles sin retoño, por ejemplo en el [[valheim.biome.swamp|Pantano]] o en la [[valheim.biome.ashlands|Tierra de Ceniza]], necesitan {gc_baeume_treeregrow_fallback}, y un [[gc.baeume.treeregrow_override|tiempo de espera fijo]] sustituye a ambos. El tiempo transcurre en tiempo de juego y se guarda en el tocón, incluso tras reiniciar.\n\nSi eliminas el tocón o construyes algo justo encima, no vuelve a crecer nada. Los tocones de la generación del mundo siguen siendo tocones."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Tiempo de espera fijo",
+    "short": "0 usa el tiempo de crecimiento del retoño; por encima de 0, este tiempo de juego vale para todos los árboles.",
+    "body": "Ahora mismo {gc_baeume_treeregrow_override}. Con 0, cada tocón espera lo mismo que el retoño de su árbol; si otro mod cambia ese tiempo, vale su valor. Por encima de 0, el tiempo vale para todos los árboles, también los que no tienen retoño; un día de Valheim dura 30 minutos. Los tiempos fijos varían según la [[gc.baeume.treeregrow_spread|variación aleatoria]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Variación aleatoria",
+    "short": "Varía los tiempos de espera fijos para que no todos los árboles vuelvan a crecer a la vez.",
+    "body": "Ahora mismo {gc_baeume_treeregrow_spread}; 0,25 significa más o menos un 25 %. Se aplica al [[gc.baeume.treeregrow_override|tiempo de espera fijo]] y al tiempo sin retoño, porque los tiempos de los retoños ya tienen su propio margen."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Tiempo restante en los tocones",
+    "short": "El texto emergente de un tocón muestra cuándo vuelve a crecer el árbol.",
+    "body": "Cuando miras un tocón, su estado se muestra como en las plantas: el tiempo restante, “vuelve a crecer en cualquier momento” o “bloqueado por una pieza de construcción”. Los tocones que no [[gc.baeume.treeregrow|vuelven a crecer]] no muestran nada de esto. Esta visualización es un ajuste propio."
+  }
+}

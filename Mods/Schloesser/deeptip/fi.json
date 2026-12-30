@@ -1,0 +1,51 @@
+{
+  "$locale": "fi",
+  "gc.schloesser": {
+    "title": "Lukot",
+    "short": "Valkoinen ja punainen lukko esineille sekä lukko, joka pitää arkut poissa ValheimPlusin automaatiolta.",
+    "body": "Modi tuo kaksi ominaisuutta: [[gc.schloesser.itemlock|esinelukot]] [[gc.schloesser.white|valkoisella]] ja [[gc.schloesser.red|punaisella lukolla]] sekä [[gc.schloesser.chestlock|arkkulukon automaatiota vastaan]]. EpicLootin kanssa lukot suojaavat myös [[gc.schloesser.epicloot|lumouspöydällä]].\n\nSe kuuluu **ValheimPlusPlus**-pakettiin ([[gc.kern.stufe|taso]] 2 ”Vanilja”). Esinelukot toimivat pelkästään sinulla olevalla modilla, arkkulukko vaatii sen myös palvelimella; jos palvelimella on modi, kaikki pelaajat tarvitsevat sen. Asetukset teet [[gc.option|GC Option -valikossa]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Lukitse esineitä",
+    "short": "Alt+vasen napsautus asettaa esineelle valkoisen lukon, Alt+oikea napsautus punaisen.",
+    "body": "Pidä lukkonäppäintä (nyt {gc_schloesser_itemlock_key}) pohjassa ja napsauta esinettä: vasen napsautus asettaa tai poistaa [[gc.schloesser.white|valkoisen lukon]], oikea [[gc.schloesser.red|punaisen]]. Tämä toimii omassa repussasi sekä avoimissa arkuissa, kärryissä ja laivoissa; lukkokuvake paikan kulmassa ja rivi työkaluvihjeessä näyttävät sen.\n\nLukitut esineet pysyvät paikallaan: pinoaminen ja ”Ota kaikki” jättävät ne rauhaan, ja kuoleman jälkeen ne palaavat [[gc.schloesser.itemlock_grave|paikalleen]]. Lukko säilyy tallennettaessa, pudotettaessa, poimittaessa ja parannettaessa. EpicLootin kanssa se suojaa myös [[gc.schloesser.epicloot|lumouspöydällä]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Valkoinen lukko",
+    "short": "Esine pysyy paikallaan: sitä ei talleteta eikä lajitella, ja se palaa kuoleman jälkeen paikalleen.",
+    "body": "Valkoisella lukitusta esineestä ei pinota arkkuihin (Pinoa kaikki, E pohjassa, ValheimPlusin automaattipino), ja se jää paikalleen ”Ota kaikki” -toiminnolla arkuista ja kulkuneuvoista. Lajittelu ja tuhoaminen jättävät sen rauhaan, ja kun tyhjennät hautakivesi, se palaa [[gc.schloesser.itemlock_grave|vanhalle paikalleen]].\n\nValmistus ja rakentaminen saavat kuluttaa sen; jos niin ei saa koskaan käydä, käytä [[gc.schloesser.red|punaista lukkoa]]. Uudet samanlaiset esineet päätyvät oletuksena valkoiseen pinoon. EpicLootin lumouspöydällä se on [[gc.schloesser.epicloot|suojattu]], mutta saa maksaa siellä kustannuksia.",
+    "aliases": [
+      "Valkoinen lukko"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Punainen lukko",
+    "short": "Kuten valkoinen lukko, ja valmistus, parannus ja rakentaminen eivät koskaan käytä esinettä, eivät arkuistakaan.",
+    "body": "Punaisella lukittu esine ei lasketa valmistuksessa, parannuksessa eikä rakentamisessa, ei edes ValheimPlusin ”Craft from Chest” -toiminnon kautta, ja määrännäyttö jättää sen pois. ValheimPlusin koneet, kuten sulatusuunit, uunit tai tulet, eivät ota sitä arkuista. Muuten pätee kaikki, mikä [[gc.schloesser.white|valkoisellakin lukolla]].\n\nUudet samanlaiset esineet saavat oletuksena oman pinonsa; jos ne päätyvät punaiseen pinoon, ne lukitaan myös. EpicLootin lumouspöydällä punaisella lukitut esineet [[gc.schloesser.epicloot|eivät koskaan maksa]].",
+    "aliases": [
+      "Punainen lukko"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Lukot lumouspöydällä",
+    "short": "EpicLootin kanssa lukittuja esineitä ei tarjota uhrattavaksi, purettavaksi, tunnistettavaksi eikä riimulähteeksi.",
+    "body": "Jokainen EpicLootin lumouspöydän ikkuna, joka kuluttaa esineen tai ottaa siitä jotain, ohittaa esineet, joilla on [[gc.schloesser.white|valkoinen]] tai [[gc.schloesser.red|punainen lukko]]: uhraus, purku, tunnistus, riimun irrotus sekä riimut ja sarjariimut lähteenä. Lukitun esineen lumoaminen ja parantaminen pysyvät sallittuina, koska esinettä muutetaan, ei kuluteta.\n\nMaksamisessa pätee sama kuin valmistuksessa: valkoisella lukitut esineet saavat kantaa kustannuksia, punaisella lukitut eivät koskaan. Ilman EpicLootia mikään ei muutu."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Kuoleman jälkeen vanhalle paikalle",
+    "short": "Kun tyhjennät oman hautakivesi, kaikki esineet palaavat vanhalle paikalleen.",
+    "body": "Tämä koskee myös pikapalkkia (1–8). Jos paikalla on jo jotain muuta, se siirtyy vapaalle paikalle, mahdollisuuksien mukaan pikapalkin ulkopuolelle. Jos yhtään ei ole vapaana, lukitut esineet vaihtavat paikkaa siellä olevien kanssa ja syrjäytetty esine jää hautakiveen; lukitsemattomat esineet eivät silloin syrjäytä mitään. Päälle puetut esineet ja tehtäväesineet eivät koskaan mene tällä tavalla hautakiveen. Ilmoitus kertoo, kuinka monta esinettä palasi ja kuinka monta siirrettiin; mikä ei enää mahdu reppuusi, jää hautakiveen kuten vanillassa."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Lukitse arkut automaatiolta",
+    "short": "Alt+L lukitsee arkun ValheimPlusin koneilta, arkuista valmistukselta ja automaattipinolta.",
+    "body": "Katso rakennettua arkkua ja paina Alt+L (säädettävissä): se on lukittu automaatiolta, ja toinen painallus vapauttaa sen. ValheimPlus ei silloin ota siitä polttoainetta eikä malmia, ei pane siihen tuotteita eikä käytä sitä Craft from Chest -toimintoon ja automaattipinoon; myös GC-modit jättävät sen rauhaan. Arkun osoitinteksti näyttää ”Lukittu automaatiolta”.\n\nLukko on [[gc.serverrules|palvelimen sääntö]] ja vaatii modin myös palvelimella; valikossa se on vain ValheimPlusin kanssa.",
+    "aliases": [
+      "Automaatiolukko",
+      "Lukittu automaatiolta"
+    ]
+  }
+}

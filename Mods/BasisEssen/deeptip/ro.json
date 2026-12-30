@@ -1,0 +1,21 @@
+{
+  "$locale": "ro",
+  "gc.basisessen": {
+    "title": "Mai puțină foame la bază (mod)",
+    "short": "Mâncarea se consumă mai încet la o masă de lucru și în interiorul unei bariere.",
+    "body": "Modul aduce [[gc.basisessen.basefood|mai puțină foame la bază]]: în raza unei mese de lucru sau a unei bariere active, mâncarea ta ține mai mult. Face parte din pachetul **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 4 „GC light”); serverul și toți jucătorii au nevoie de el, iar toate valorile lui sunt [[gc.serverrules|reguli de server]].\n\nFiindcă face jocul mai ușor, adaugă o compensație de 1 % per boss învins la [[gc.kern.bossscale|progresia boșilor]] cât timp este pornit; contează cea mai mare valoare dintre toate modurile active.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Mai puțină foame la bază",
+    "short": "Mâncarea ține mai mult în raza unei mese de lucru sau a unei bariere active.",
+    "body": "În raza de construcție a unei [[valheim.station.workbench|mese de lucru]], pierderea ta de foame scade cu {gc_basisessen_basefood_workbench}, așa că [[valheim.food.food|mâncarea]] ta ține mai mult; în interiorul unei bariere active scade cu {gc_basisessen_basefood_ward}. 100 % înseamnă nicio pierdere de foame, iar dacă te afli în ambele zone, contează valoarea mai mare.\n\nImplicit contează ca stație doar masa de lucru și doar barierele la care ai [[gc.basisessen.basefood_access|acces]]. Alte moduri care schimbă durata mâncării, cum este ValheimPlus, continuă să funcționeze; economia vine în plus."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Doar barierele cu acces",
+    "short": "Doar barierele tale sau cele la care ai permisiune reduc foamea.",
+    "body": "Pornit: contează doar o barieră activă la care ai acces, adică a ta sau una la care ai permisiune. Oprit: contează orice barieră activă, și a altcuiva. Setarea este o [[gc.serverrules|regulă de server]]."
+  }
+}

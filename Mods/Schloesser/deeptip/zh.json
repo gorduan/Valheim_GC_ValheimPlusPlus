@@ -1,0 +1,51 @@
+{
+  "$locale": "zh",
+  "gc.schloesser": {
+    "title": "锁",
+    "short": "用于物品的白锁和红锁，以及让宝箱免受ValheimPlus自动化影响的锁。",
+    "body": "该模组添加了两项功能：带有[[gc.schloesser.white|白锁]]和[[gc.schloesser.red|红锁]]的[[gc.schloesser.itemlock|物品锁]]，以及[[gc.schloesser.chestlock|防自动化宝箱锁]]。装有EpicLoot时，这些锁在[[gc.schloesser.epicloot|附魔台]]处同样起保护作用。\n\n它属于**ValheimPlusPlus**包（[[gc.kern.stufe|等级]]2“原版”）。物品锁只需你自己装有该模组即可生效，宝箱锁则要求服务器上也装有它；如果服务器装有该模组，所有玩家也都需要它。请在[[gc.option|GC Option菜单]]中进行设置。",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "锁定物品",
+    "short": "Alt+鼠标左键给物品加上白锁，Alt+鼠标右键加上红锁。",
+    "body": "按住锁定键（当前为{gc_schloesser_itemlock_key}）并点击物品：鼠标左键点击会设置或解除[[gc.schloesser.white|白锁]]，鼠标右键点击则是[[gc.schloesser.red|红锁]]。这在你自己的物品栏中，以及已打开的宝箱、板车和船里都可以使用；格子一角的锁图标和提示框中的一行文字会显示这一状态。\n\n被锁定的物品会留在自己的格子里：堆叠和“全部拿取”都不会动它们，死亡后它们会[[gc.schloesser.itemlock_grave|回到原来的格子]]。这个锁在保存、丢弃、捡起和升级后依然保留。装有EpicLoot时，它在[[gc.schloesser.epicloot|附魔台]]处也起保护作用。"
+  },
+  "gc.schloesser.white": {
+    "title": "白锁",
+    "short": "物品保留在自己的格子里：不会被存放或排序，死亡后会回到原位。",
+    "body": "被白锁锁定的物品在堆叠时不会进入宝箱（放置物品堆叠、按住E、ValheimPlus的自动堆叠），在从宝箱和载具中“全部拿取”时也会留在原处。排序和销毁不会动它，在你清空墓碑时，它会回到[[gc.schloesser.itemlock_grave|原来的格子]]。\n\n制作和建造可以消耗它；如果绝不允许这种情况发生，请使用[[gc.schloesser.red|红锁]]。默认情况下，同类的新物品会进入有白锁的那一堆。在EpicLoot附魔台处，它受到[[gc.schloesser.epicloot|保护]]，但可以在那里用来支付费用。",
+    "aliases": [
+      "白锁"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "红锁",
+    "short": "与白锁相同，并且制作、升级和建造永远不会使用该物品，从宝箱中也不会。",
+    "body": "被红锁锁定的物品不会计入制作、升级和建造，即使通过ValheimPlus的“Craft from Chest”也不会，数量显示也会把它排除在外。冶炼炉、烤炉或火堆等ValheimPlus机器也不会从宝箱中取走它。其余一切与[[gc.schloesser.white|白锁]]相同。\n\n默认情况下，同类的新物品会获得单独的一堆；如果它们确实进入了有红锁的那一堆，也会被锁定。在EpicLoot附魔台处，被红锁锁定的物品[[gc.schloesser.epicloot|永远不会用于支付]]。",
+    "aliases": [
+      "红锁"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "附魔台处的锁",
+    "short": "装有EpicLoot时，被锁定的物品不会出现在献祭、分解、鉴定或符文来源的选项中。",
+    "body": "EpicLoot附魔台上每个会消耗物品或从物品中取走东西的窗口，都会跳过带有[[gc.schloesser.white|白锁]]或[[gc.schloesser.red|红锁]]的物品：献祭、分解、鉴定、提取符文，以及将符文和套装符文作为来源时。对被锁定的物品进行附魔和强化仍然允许，因为物品只是被改变，而不是被消耗。\n\n支付的规则与制作相同：被白锁锁定的物品可以用来支付费用，被红锁锁定的则永远不行。没有EpicLoot时，没有任何变化。"
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "死亡后回到原来的格子",
+    "short": "清空你自己的墓碑时，所有物品都会回到原来的格子。",
+    "body": "这也包括快捷栏（1–8）。如果格子里已经放着别的东西，那件东西会移到一个空格子，尽量不放在快捷栏里。如果没有空格子，被锁定的物品会与之交换位置，被挤出来的物品会留在墓碑里；未锁定的物品则不会挤走任何东西。已装备的物品和任务物品绝不会以这种方式进入墓碑。提示消息会说明有多少件物品回来了，又有多少件被挪动了位置；放不进物品栏的东西，会像原版一样留在墓碑里。"
+  },
+  "gc.schloesser.chestlock": {
+    "title": "为自动化锁定宝箱",
+    "short": "Alt+L可让宝箱不受ValheimPlus机器、从宝箱制作和自动堆叠的影响。",
+    "body": "看向一个已建造的宝箱并按Alt+L（可调整）：它就被锁定，不再参与自动化；再按一次则解除。此后ValheimPlus既不会从中取走燃料或矿石，也不会把产物放进去，更不会把它用于Craft from Chest和自动堆叠；GC模组同样不会动它。宝箱的悬停文字会显示“已对自动化锁定”。\n\n这把锁是一条[[gc.serverrules|服务器规则]]，服务器上也需要装有该模组；菜单中只有在装有ValheimPlus时才会列出它。",
+    "aliases": [
+      "自动化锁",
+      "已对自动化锁定"
+    ]
+  }
+}

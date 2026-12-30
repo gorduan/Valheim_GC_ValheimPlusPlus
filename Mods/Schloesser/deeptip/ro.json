@@ -1,0 +1,51 @@
+{
+  "$locale": "ro",
+  "gc.schloesser": {
+    "title": "Lacăte",
+    "short": "Lacăte albe și roșii pentru obiecte și un lacăt care ține cuferele departe de automatizarea ValheimPlus.",
+    "body": "Modul adaugă două funcții: [[gc.schloesser.itemlock|lacătele pentru obiecte]], cu [[gc.schloesser.white|lacătul alb]] și [[gc.schloesser.red|lacătul roșu]], și [[gc.schloesser.chestlock|lacătul de cufăr împotriva automatizării]]. Cu EpicLoot, lacătele protejează și la [[gc.schloesser.epicloot|Masa de Încântare]].\n\nFace parte din pachetul **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 2 „Vanilla”). Lacătele pentru obiecte funcționează cu modul doar la tine, lacătul de cufăr îl cere și pe server; dacă serverul are modul, toți jucătorii au nevoie de el. Îl setezi în [[gc.option|meniul GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Blochează obiecte",
+    "short": "Alt+clic stânga pune un lacăt alb pe un obiect, Alt+clic dreapta unul roșu.",
+    "body": "Ține apăsată tasta lacătului (acum {gc_schloesser_itemlock_key}) și dă clic pe un obiect: clic stânga pune sau scoate [[gc.schloesser.white|lacătul alb]], clic dreapta pe [[gc.schloesser.red|cel roșu]]. Funcționează în propriul tău inventar și în cuferele, căruțele și navele deschise; o pictogramă de lacăt în colțul locului și o linie din tooltip îl arată.\n\nObiectele blocate își păstrează locul: punerea în teancuri și „Ia tot” le lasă în pace, iar după moarte revin [[gc.schloesser.itemlock_grave|la locul lor]]. Lacătul rămâne la salvare, aruncare, adunare și îmbunătățire. Cu EpicLoot protejează și la [[gc.schloesser.epicloot|Masa de Încântare]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Lacăt alb",
+    "short": "Obiectul își păstrează locul: nu este depozitat sau sortat și revine la locul lui după moarte.",
+    "body": "Un obiect cu lacăt alb nu este pus în teancuri în cufere („Pune teancuri”, ținerea apăsată a lui E, teancurile automate ValheimPlus) și rămâne pe loc la „Ia tot” din cufere și vehicule. Sortarea și distrugerea îl lasă în pace, iar când îți golești piatra funerară se întoarce [[gc.schloesser.itemlock_grave|la vechiul loc]].\n\nFabricarea și construcția îl pot folosi; dacă asta nu trebuie să se întâmple niciodată, folosește [[gc.schloesser.red|lacătul roșu]]. Implicit, obiectele noi de același fel ajung în teancul alb. La Masa de Încântare EpicLoot este [[gc.schloesser.epicloot|protejat]], dar acolo poate plăti costuri.",
+    "aliases": [
+      "Lacăt alb"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Lacăt roșu",
+    "short": "Ca lacătul alb, iar fabricarea, îmbunătățirea și construcția nu folosesc niciodată obiectul, nici din cufere.",
+    "body": "Un obiect cu lacăt roșu nu contează la fabricare, îmbunătățire și construcție, nici prin „Craft from Chest” din ValheimPlus, iar afișarea cantității îl omite. Mașinile ValheimPlus, cum sunt topitoarele, cuptoarele sau focurile, nu îl iau din cufere. Restul este ca la [[gc.schloesser.white|lacătul alb]].\n\nImplicit, obiectele noi de același fel își primesc propriul teanc; dacă ajung totuși în teancul roșu, sunt și ele blocate. La Masa de Încântare EpicLoot, obiectele cu lacăt roșu [[gc.schloesser.epicloot|nu plătesc niciodată]].",
+    "aliases": [
+      "Lacăt roșu"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Lacăte la Masa de Încântare",
+    "short": "Cu EpicLoot, obiectele blocate nu sunt oferite pentru sacrificiu, dezvrăjire, identificare sau ca sursă de rune.",
+    "body": "Fiecare fereastră a Mesei de Încântare EpicLoot care consumă un obiect sau ia ceva din el sare peste obiectele cu [[gc.schloesser.white|lacăt alb]] sau [[gc.schloesser.red|roșu]]: sacrificiu, dezvrăjire, identificare, extragerea runelor, precum și rune și rune de set ca sursă. Vrăjirea și augmentarea unui obiect blocat rămân permise, fiindcă obiectul este schimbat, nu consumat.\n\nPlata funcționează ca la fabricare: obiectele cu lacăt alb pot plăti costuri, cele cu lacăt roșu niciodată. Fără EpicLoot nu se schimbă nimic."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Înapoi la locul lor după moarte",
+    "short": "Când îți golești propria piatră funerară, toate obiectele revin la locul lor vechi.",
+    "body": "Aceasta include bara rapidă (1–8). Dacă altceva se află în acel loc, se mută într-un loc liber, pe cât posibil în afara barei rapide. Dacă niciunul nu este liber, obiectele blocate fac schimb de locuri, iar obiectul dislocat rămâne în piatra funerară; obiectele neblocate nu dislocă atunci nimic. Obiectele echipate și obiectele de misiune nu ajung niciodată în piatra funerară pe această cale. Un mesaj spune câte obiecte au revenit și câte au fost mutate; ce nu mai încape în inventarul tău rămâne în piatra funerară ca în vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Blochează cufere pentru automatizare",
+    "short": "Alt+L blochează un cufăr pentru mașinile ValheimPlus, fabricarea din cufere și teancurile automate.",
+    "body": "Uită-te la un cufăr construit și apasă Alt+L (reglabil): este blocat pentru automatizare, iar o a doua apăsare îl eliberează. ValheimPlus nu mai ia din el combustibil sau minereu, nu mai pune produse în el și nu îl mai folosește pentru Craft from Chest și teancuri automate; nici modurile GC nu îl ating. Textul afișat la trecerea cursorului peste cufăr arată „Blocat pentru automatizare”.\n\nLacătul este o [[gc.serverrules|regulă de server]] și necesită modul și pe server; meniul îl listează doar cu ValheimPlus.",
+    "aliases": [
+      "Lacăt de automatizare",
+      "Blocat pentru automatizare"
+    ]
+  }
+}

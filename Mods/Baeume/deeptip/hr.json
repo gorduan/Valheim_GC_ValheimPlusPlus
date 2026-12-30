@@ -1,0 +1,32 @@
+{
+  "$locale": "hr",
+  "gc.baeume": {
+    "title": "Drveće ponovno raste",
+    "short": "Panjevi stabala ponovno izrastu u stablo nakon vremena rasta sadnice.",
+    "body": "Mod omogućuje da posječena stabla [[gc.baeume.treeregrow|ponovno izrastu]]: nakon vremena čekanja panj se opet pretvara u isto stablo. Pripada paketu **ValheimPlusPlus** ([[gc.kern.stufe|nivo]] 4 „GC lagano“), poslužitelj i svi igrači trebaju ga imati.\n\nPrekidač i vremena čekanja su [[gc.serverrules|pravila poslužitelja]]; samo [[gc.baeume.treeregrowhover|preostalo vrijeme na panjevima]] postavljaš sam.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Drveće ponovno raste",
+    "short": "Panjevi se nakon vremena rasta svoje sadnice ponovno pretvore u isto stablo.",
+    "body": "Kad se stablo posiječe, njegov panj pamti koje je stablo tamo stajalo i nakon vremena čekanja ga ponovno prikazuje uz animaciju rasta. Vrijeme čekanja jednako je vremenu odgovarajuće sadnice u igri; stablima bez sadnice, npr. u [[valheim.biome.swamp|Močvari]] ili [[valheim.biome.ashlands|Pepelnim zemljama]], treba {gc_baeume_treeregrow_fallback}, a [[gc.baeume.treeregrow_override|fiksno vrijeme čekanja]] zamjenjuje oboje. Vrijeme teče u igraćem vremenu i sprema se u panj, čak i preko ponovnih pokretanja.\n\nAko ukloniš panj ili izgradiš nešto izravno na njemu, ništa ne izraste. Panjevi iz generiranja svijeta ostaju panjevi."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fiksno vrijeme čekanja",
+    "short": "0 uzima vrijeme rasta sadnice; više od 0 primjenjuje se to igraće vrijeme na sva stabla.",
+    "body": "Trenutno {gc_baeume_treeregrow_override}. Kod 0 svaki panj čeka koliko i sadnica njegova stabla; ako drugi mod mijenja to vrijeme, vrijedi njegova vrijednost. Iznad 0 vrijeme vrijedi za sva stabla, i ona bez sadnice; jedan Valheimov dan traje 30 minuta. Fiksna vremena variraju za [[gc.baeume.treeregrow_spread|nasumično odstupanje]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Nasumično odstupanje",
+    "short": "Raspršuje fiksna vremena čekanja: drveće ponovno raste u različito vrijeme, a ne sve odjednom.",
+    "body": "Trenutno {gc_baeume_treeregrow_spread}; 0,25 znači plus ili minus 25 %. Vrijedi za [[gc.baeume.treeregrow_override|fiksno vrijeme čekanja]] i vrijeme bez sadnice, jer vremena sadnica već imaju svoj raspon."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Preostalo vrijeme na panjevima",
+    "short": "Tekst pri prelasku mišem preko panja pokazuje kada stablo ponovno izraste.",
+    "body": "Kad pogledaš panj, njegovo stanje prikazuje se kao kod biljaka: preostalo vrijeme, „izrast će svaki čas“ ili „blokirano dijelom građevine“. Panjevi koji ne [[gc.baeume.treeregrow|izrastaju ponovno]] ne pokazuju ništa od toga. Ovaj prikaz postavljaš za sebe."
+  }
+}

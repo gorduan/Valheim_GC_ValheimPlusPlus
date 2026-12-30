@@ -1,0 +1,9 @@
+# texte.Japanese.yml - Japanese. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "チェストに1個だけ残す"
+vpp_t_keepone_desc: "ValheimPlus がチェストから取り出すとき（作成、火、溶解炉、調理台、発酵樽、エンチャントテーブル、入力用・出力用チェスト）、種類ごとに1個がチェストに残る。並べ替えとスタックを置くため。"
+vpp_t_keepone_craft_name: "… 作成と建築のとき"
+vpp_t_keepone_craft_desc: "チェストから作成や建築をするときにも適用される（ValheimPlus の Craft from Chest）。"
+vpp_t_keepone_machines_name: "… 機械のとき"
+vpp_t_keepone_machines_desc: "火、溶解炉、調理台、発酵樽、シールドジェネレーターがチェストから補充するときにも適用される。入力用・出力用チェスト経由でも同様。"
+vpp_t_keepone_table_name: "… エンチャントテーブルのとき"
+vpp_t_keepone_table_desc: "EpicLoot のエンチャントテーブルがチェストから支払うときにも適用される。"

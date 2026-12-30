@@ -1,0 +1,18 @@
+{
+  "$locale": "cs",
+  "gc.stackfix": {
+    "title": "Oprava automatického ukládání pro ValheimPlus",
+    "short": "Automatické ukládání hromad ValheimPlus ukládá i zbroj, šperky a předměty EpicLoot; rychlá lišta zůstává chráněná.",
+    "body": "Mod přidává dvě funkce: [[gc.stackfix.stackfix|ukládání zbroje, šperků a materiálů EpicLoot]], které funguje jen s ValheimPlus, a [[gc.stackfix.hotbar|ochranu rychlé lišty]]. Patří do balíčku **ValheimPlusPlus** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\nNastavuje se v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Ukládání zbroje, šperků a materiálů EpicLoot",
+    "short": "Automatické ukládání hromad ValheimPlus znovu ukládá zbroj, štíty, šperky a materiály EpicLoot do odpovídajících truhel.",
+    "body": "Pokud je ValheimPlus nastaven, aby při automatickém ukládání hromad vynechával vybavení, přeskakuje každý vybavitelný předmět, takže předměty EpicLoot nikdy nedojdou do truhly, ani když tam leží stejný předmět. S touto funkcí zbroj, štíty a šperky, i magické, znovu jdou do truhel, které obsahují stejný předmět. Totéž platí pro materiály EpicLoot jako prach, esence, reagencie, runové kameny a střepové kameny, které ValheimPlus kvůli označení považuje za munici.\n\nZbraně, nástroje, pochodně a skutečná munice se dál řídí nastavením ValheimPlus. Vybavené předměty, na přání [[gc.stackfix.hotbar|rychlá lišta]] a [[gc.schloesser.itemlock|zamčené předměty]] zůstávají v inventáři."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Chránit rychlou lištu",
+    "short": "Předměty v horní řadě inventáře se při ukládání hromad nikdy nepřesunou do truhel.",
+    "body": "Platí to pro každé ukládání z tvého inventáře do truhel, s ValheimPlus i bez: tlačítko „Uložit hromady“, podržení E u truhly a automatické ukládání hromad ValheimPlus. Nástroje, zbraně a jídlo na klávesách 1 až 8 tak zůstanou u tebe. Jednotlivé předměty chráníš kdekoli [[gc.schloesser.itemlock|zámky]]."
+  }
+}

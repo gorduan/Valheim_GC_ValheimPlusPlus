@@ -1,0 +1,32 @@
+{
+  "$locale": "no",
+  "gc.baeume": {
+    "title": "Trær vokser tilbake",
+    "short": "Trestubber vokser tilbake til et tre etter vekstiden til en spire.",
+    "body": "Modden lar fellede trær [[gc.baeume.treeregrow|vokse tilbake]]: etter ventetiden blir stubben til det samme treet igjen. Den hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 4 «GC lett»), og serveren og alle spillere trenger den.\n\nBryteren og ventetidene er [[gc.serverrules|serverregler]]; bare [[gc.baeume.treeregrowhover|gjenstående tid på stubber]] bestemmer du selv.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Trær vokser tilbake",
+    "short": "Stubber blir til det samme treet igjen etter vekstiden til spiren dets.",
+    "body": "Når et tre felles, husker stubben hvilket tre som sto der, og får det til å dukke opp igjen med en vekstanimasjon etter ventetiden. Ventetiden er den til den tilsvarende spiren i spillet; trær uten spire, for eksempel i [[valheim.biome.swamp|Sump]] eller [[valheim.biome.ashlands|Askelandet]], trenger {gc_baeume_treeregrow_fallback}, og en [[gc.baeume.treeregrow_override|fast ventetid]] erstatter begge. Tiden går i spilltid og lagres i stubben, selv over omstarter.\n\nFjerner du stubben eller bygger noe rett på den, vokser ingenting tilbake. Stubber fra verdensgenereringen forblir stubber."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fast ventetid",
+    "short": "0 bruker spirens vekstid; over 0 gjelder denne spilltiden for alle trær.",
+    "body": "For øyeblikket {gc_baeume_treeregrow_override}. Ved 0 venter hver stubbe like lenge som spiren til treet sitt; endrer en annen modd den tiden, gjelder verdien dens. Over 0 gjelder tiden for alle trær, også de uten spire; en Valheim-dag varer 30 minutter. Faste tider varierer med den [[gc.baeume.treeregrow_spread|tilfeldige spredningen]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Tilfeldig spredning",
+    "short": "Varierer faste ventetider slik at ikke alle trær vokser tilbake samtidig.",
+    "body": "For øyeblikket {gc_baeume_treeregrow_spread}; 0,25 betyr pluss eller minus 25 %. Den gjelder den [[gc.baeume.treeregrow_override|faste ventetiden]] og tiden uten spire, fordi spiretider allerede har sitt eget spenn."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Gjenstående tid på stubber",
+    "short": "Teksten over en stubbe viser når treet vokser tilbake.",
+    "body": "Når du ser på en stubbe, vises tilstanden som på planter: gjenstående tid, «vokser tilbake når som helst» eller «blokkert av en byggdel». Stubber som ikke [[gc.baeume.treeregrow|vokser tilbake]], viser ikke noe av dette. Denne visningen er din egen innstilling."
+  }
+}

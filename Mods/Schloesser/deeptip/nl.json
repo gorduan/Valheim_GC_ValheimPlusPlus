@@ -1,0 +1,51 @@
+{
+  "$locale": "nl",
+  "gc.schloesser": {
+    "title": "Sloten",
+    "short": "Wit en rood slot voor items en een slot dat kisten buiten de automatisering van ValheimPlus houdt.",
+    "body": "De mod voegt twee functies toe: [[gc.schloesser.itemlock|itemsloten]] met het [[gc.schloesser.white|witte]] en het [[gc.schloesser.red|rode slot]], en het [[gc.schloesser.chestlock|kistslot tegen automatisering]]. Met EpicLoot beschermen de sloten ook bij de [[gc.schloesser.epicloot|Betrekkings Tafel]].\n\nHij hoort bij het pakket **ValheimPlusPlus** ([[gc.kern.stufe|level]] 2 “Vanilla”). Itemsloten werken met de mod alleen bij jou, voor het kistslot is de mod ook op de server nodig; heeft de server de mod, dan hebben alle spelers hem nodig. Stel hem in via het [[gc.option|GC Option-menu]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Items vergrendelen",
+    "short": "Alt+linkermuisklik zet een wit slot op een item, Alt+rechtermuisklik een rood slot.",
+    "body": "Houd de slottoets (nu {gc_schloesser_itemlock_key}) ingedrukt en klik op een item: linkermuisklik zet het [[gc.schloesser.white|witte slot]] erop of haalt het weg, rechtermuisklik het [[gc.schloesser.red|rode]]. Dit werkt in je eigen inventaris en in geopende kisten, karren en schepen; een slotpictogram in de hoek van de plek en een regel in de tooltip tonen het.\n\nVergrendelde items houden hun plek: stapelen en “Alles pakken” laten ze met rust, en na je dood keren ze [[gc.schloesser.itemlock_grave|terug naar hun plek]]. Het slot blijft behouden bij opslaan, neerleggen, oppakken en upgraden. Met EpicLoot beschermt het ook bij de [[gc.schloesser.epicloot|Betrekkings Tafel]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Wit slot",
+    "short": "Het item behoudt zijn plek: het wordt niet opgeborgen of gesorteerd en keert na je dood terug.",
+    "body": "Een wit vergrendeld item gaat bij het stapelen niet in kisten (stapels neerleggen, E ingedrukt houden, auto-stack van ValheimPlus) en blijft bij “Alles pakken” uit kisten en voertuigen liggen. Sorteren en vernietigen laten het met rust, en als je je grafsteen leegmaakt, gaat het [[gc.schloesser.itemlock_grave|terug naar zijn oude plek]].\n\nMaken en bouwen mogen het verbruiken; moet dat nooit gebeuren, neem dan het [[gc.schloesser.red|Rood slot]]. Standaard komen nieuwe items van dezelfde soort in de witte stapel. Bij de Betrekkings Tafel van EpicLoot is het [[gc.schloesser.epicloot|beschermd]], maar het mag er wel kosten betalen.",
+    "aliases": [
+      "Wit slot"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Rood slot",
+    "short": "Als het witte slot, en maken, upgraden en bouwen gebruiken het item nooit, ook niet uit kisten.",
+    "body": "Een rood vergrendeld item telt niet mee bij het maken, upgraden en bouwen, ook niet via “Craft from Chest” van ValheimPlus, en de hoeveelheidsweergave laat het weg. Machines van ValheimPlus zoals smelterijen, ovens of vuren halen het niet uit kisten. Voor het overige geldt alles van het [[gc.schloesser.white|witte slot]].\n\nNieuwe items van dezelfde soort krijgen standaard een eigen stapel; belanden ze toch in de rode stapel, dan zijn ze ook vergrendeld. Bij de Betrekkings Tafel van EpicLoot betalen rood vergrendelde items [[gc.schloesser.epicloot|nooit]].",
+    "aliases": [
+      "Rood slot"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Sloten bij de Betrekkings Tafel",
+    "short": "Met EpicLoot worden vergrendelde items niet aangeboden om te offeren, onttoveren, identificeren of als runebron.",
+    "body": "Elk venster van de EpicLoot Betrekkings Tafel dat een item verbruikt of er iets van afneemt, biedt items met een [[gc.schloesser.white|wit]] of [[gc.schloesser.red|rood slot]] niet aan: offeren, onttoveren, identificeren, een rune eruit halen, en runen en setrunen als bron. Betoveren en versterken van een vergrendeld item blijven toegestaan, want het item wordt veranderd, niet verbruikt.\n\nBetalen werkt als bij het maken: wit vergrendelde items mogen kosten dragen, rood vergrendelde nooit. Zonder EpicLoot verandert er niets."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Na je dood terug naar de oude plek",
+    "short": "Als je je eigen grafsteen leegmaakt, keren alle items terug naar hun oude plek.",
+    "body": "Dit geldt ook voor de hotbar (1–8). Ligt er op die plek al iets anders, dan schuift dat naar een vrije plek, zo mogelijk buiten de hotbar. Is er geen vrije, dan wisselen vergrendelde items van plek en blijft het verdrongen item in de grafsteen; niet-vergrendelde items verdringen dan niets. Uitgeruste items en questitems gaan hierbij nooit in de grafsteen. Een melding vermeldt hoeveel items terugkwamen en hoeveel er zijn verplaatst; wat niet meer in je inventaris past, blijft zoals in vanilla in de grafsteen."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Kisten vergrendelen tegen automatisering",
+    "short": "Alt+L vergrendelt een kist voor ValheimPlus-machines, maken uit kisten en auto-stack.",
+    "body": "Kijk naar een gebouwde kist en druk op Alt+L (instelbaar): hij is vergrendeld voor automatisering, een tweede druk geeft hem weer vrij. ValheimPlus haalt er dan geen brandstof of erts meer uit, legt er geen producten in en gebruikt hem niet voor Craft from Chest en auto-stack; ook de GC-mods laten hem met rust. De hovertekst van de kist toont “Vergrendeld voor automatisering”.\n\nHet slot is een [[gc.serverrules|serverregel]] en vereist de mod ook op de server; in het menu staat het alleen met ValheimPlus.",
+    "aliases": [
+      "Automatiseringsslot",
+      "Vergrendeld voor automatisering"
+    ]
+  }
+}

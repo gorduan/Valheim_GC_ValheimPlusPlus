@@ -1,0 +1,32 @@
+{
+  "$locale": "hu",
+  "gc.baeume": {
+    "title": "Újranövő fák",
+    "short": "A fatönkökből a csemete növekedési ideje után újra fa nő.",
+    "body": "A mod hagyja, hogy a kivágott fák [[gc.baeume.treeregrow|visszanőjenek]]: a várakozási idő után a fatönk ugyanazzá a fává változik vissza. A **ValheimPlusPlus** csomaghoz tartozik ([[gc.kern.stufe|szint]] 4 „GC light”), és a szervernek és minden játékosnak szüksége van rá.\n\nA kapcsoló és a várakozási idők [[gc.serverrules|szerverszabályok]]; csak a [[gc.baeume.treeregrowhover|fatönkök hátralévő ideje]] függ tőled.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "A fák visszanőnek",
+    "short": "A fatönkökből a csemetéjük növekedési ideje után ugyanaz a fa nő vissza.",
+    "body": "Ha kivágnak egy fát, a fatönkje megjegyzi, melyik fa állt ott, és a várakozási idő után növekedési animációval újra megjelenteti. A várakozási idő a játékbeli megfelelő csemetéé; a csemete nélküli fáknak, például a [[valheim.biome.swamp|Mocsár]]ban vagy a [[valheim.biome.ashlands|Hamuvidék]]en, {gc_baeume_treeregrow_fallback} kell, a [[gc.baeume.treeregrow_override|fix várakozási idő]] pedig mindkettőt felülírja. Az idő játékidőben telik, és a fatönkben van tárolva, újraindításokon át is.\n\nHa eltávolítod a fatönköt, vagy közvetlenül ráépítesz valamit, semmi sem nő vissza. A világgenerálásból származó fatönkök fatönkök maradnak."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fix várakozási idő",
+    "short": "A 0 a csemete növekedési idejét használja; 0 felett ez a játékidő érvényes minden fára.",
+    "body": "Jelenleg {gc_baeume_treeregrow_override}. 0-nál minden fatönk annyit vár, mint a fájához tartozó csemete; ha egy másik mod megváltoztatja ezt az időt, annak értéke érvényes. 0 felett az idő minden fára vonatkozik, a csemete nélküliekre is; egy Valheim-nap 30 percig tart. A fix időket a [[gc.baeume.treeregrow_spread|véletlen szórás]] módosítja."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Véletlen szórás",
+    "short": "Változtatja a fix várakozási időket, hogy ne minden fa nőjön vissza egyszerre.",
+    "body": "Jelenleg {gc_baeume_treeregrow_spread}; a 0,25 plusz-mínusz 25 %-ot jelent. A [[gc.baeume.treeregrow_override|fix várakozási időre]] és a csemete nélküli időre vonatkozik, mert a csemeték idejének már megvan a saját tartománya."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Fatönkök hátralévő ideje",
+    "short": "A fatönkre mutatva megjelenő szöveg mutatja, mikor nő vissza a fa.",
+    "body": "Ha ránézel egy fatönkre, az állapota úgy jelenik meg, mint a növényeknél: a hátralévő idő, „bármelyik pillanatban visszanő” vagy „épületelem akadályozza”. A nem [[gc.baeume.treeregrow|visszanövő]] fatönkökön ebből semmi sem látszik. Ez a megjelenítés a te saját beállításod."
+  }
+}

@@ -1,0 +1,9 @@
+# texte.Bulgarian.yml - Bulgarian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Един остава в сандъка"
+vpp_t_keepone_desc: "Когато ValheimPlus взема от сандъци (изработване, огньове, топилни, станции за готвене, ферментатори, маса за омагьосване, входни и изходни сандъци), от всеки вид един остава в сандъка — за сортиране и „Постави стекове“."
+vpp_t_keepone_craft_name: "… при изработване и строене"
+vpp_t_keepone_craft_desc: "Също когато изработваш или строиш от сандъци (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… при машини"
+vpp_t_keepone_machines_desc: "Също когато огньове, топилни, станции за готвене, ферментатори и генератори на щитове се зареждат от сандъци, включително през входни и изходни сандъци."
+vpp_t_keepone_table_name: "… при масата за омагьосване"
+vpp_t_keepone_table_desc: "Също когато масата за омагьосване на EpicLoot плаща от сандъци."

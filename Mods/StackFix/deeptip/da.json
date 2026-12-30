@@ -1,0 +1,18 @@
+{
+  "$locale": "da",
+  "gc.stackfix": {
+    "title": "Automatisk stakfix til ValheimPlus",
+    "short": "ValheimPlus’ automatiske stakning lægger også rustning, smykker og EpicLoot-genstande i kisten; hurtiglinjen er beskyttet.",
+    "body": "Modden tilføjer to funktioner: [[gc.stackfix.stackfix|lagring af rustning, smykker og EpicLoot-materialer]], som kun virker med ValheimPlus, og [[gc.stackfix.hotbar|beskyttelse af hurtiglinjen]]. Den hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 3 “Vanilla+”) og kører kun hos dig; hvis en server kun tillader et lavere niveau, er den slået fra dér.\n\nIndstil den i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Læg rustning, smykker og EpicLoot-materialer i kisten",
+    "short": "ValheimPlus’ automatiske stakning lægger igen rustning, skjolde, smykker og EpicLoot-materialer i passende kister.",
+    "body": "Hvis ValheimPlus er indstillet til at ignorere udstyr ved automatisk stakning, springer det hver genstand, der kan anvendes, over, så EpicLoot-genstande aldrig når kisten, selv om den rummer den samme genstand. Med denne funktion havner rustning, skjolde og smykker, også magiske, igen i kister, der rummer den samme genstand. Det samme gælder EpicLoot-materialer som støv, essenser, reagenser, runesten og skærvesten, som ValheimPlus forveksler med ammunition på grund af en markering.\n\nVåben, værktøj, fakler og ægte ammunition følger stadig ValheimPlus-indstillingen. Anvendte genstande, [[gc.stackfix.hotbar|hurtiglinjen]] hvis du vil, og [[gc.schloesser.itemlock|låste genstande]] bliver i din oppakning."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Beskyt hurtiglinjen",
+    "short": "Genstande i den øverste række af oppakningen stakkes aldrig ind i kister.",
+    "body": "Dette gælder al stakning fra din oppakning ind i kister, med eller uden ValheimPlus: knappen “Placer stakke”, E holdt nede ved en kiste og ValheimPlus’ automatiske stakning. Så værktøj, våben og mad på tasterne 1 til 8 bliver hos dig. Enkelte genstande beskytter du overalt med [[gc.schloesser.itemlock|låsene]]."
+  }
+}

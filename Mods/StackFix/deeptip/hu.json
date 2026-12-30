@@ -1,0 +1,18 @@
+{
+  "$locale": "hu",
+  "gc.stackfix": {
+    "title": "Automatikus halmozás javítás a ValheimPlushoz",
+    "short": "A ValheimPlus automatikus halmozása a páncélt, ékszereket és EpicLoot tárgyakat is tárolja; a gyorssáv védett marad.",
+    "body": "A mod két funkciót ad hozzá: a [[gc.stackfix.stackfix|páncél, ékszerek és EpicLoot anyagok tárolását]], amely csak ValheimPlusszal működik, és a [[gc.stackfix.hotbar|gyorssáv védelmét]]. A **ValheimPlusPlus** csomaghoz tartozik ([[gc.kern.stufe|szint]] 3 „Vanilla+”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA [[gc.option|GC Option menüben]] állíthatod be; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Páncél, ékszerek és EpicLoot anyagok tárolása",
+    "short": "A ValheimPlus automatikus halmozása a páncélt, pajzsokat, ékszereket és EpicLoot anyagokat újra a megfelelő ládákba teszi.",
+    "body": "Ha a ValheimPlus úgy van beállítva, hogy az automatikus halmozásnál figyelmen kívül hagyja a felszerelést, kihagy minden felszerelhető tárgyat, így az EpicLoot tárgyak soha nem jutnak el a ládába, még ha az ugyanazt a tárgyat tartalmazza is. Ezzel a funkcióval a páncél, a pajzsok és az ékszerek, a mágikusak is, újra olyan ládákba kerülnek, amelyek ugyanazt a tárgyat tartalmazzák. Ugyanez igaz az EpicLoot anyagokra, mint a por, az esszenciák, a reagensek, a rúnakövek és a szilánkkövek, amelyeket a ValheimPlus egy címke miatt lőszernek néz.\n\nA fegyverek, eszközök, fáklyák és a valódi lőszer továbbra is a ValheimPlus beállítását követik. A felszerelt tárgyak, ha szeretnéd, a [[gc.stackfix.hotbar|gyorssáv]], és a [[gc.schloesser.itemlock|zárolt tárgyak]] a leltáradban maradnak."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Gyorssáv védelme",
+    "short": "A leltár felső sorában lévő tárgyak soha nem kerülnek halomba a ládákban.",
+    "body": "Ez a leltáradból a ládákba történő minden halmozásra vonatkozik, ValheimPlusszal vagy anélkül: a „Halmokat elhelyez” gombra, az E nyomva tartására egy ládánál és a ValheimPlus automatikus halmozására. Így az 1–8 billentyűkön lévő eszközök, fegyverek és ételek nálad maradnak. Egyes tárgyakat bárhol a [[gc.schloesser.itemlock|zárakkal]] védhetsz."
+  }
+}

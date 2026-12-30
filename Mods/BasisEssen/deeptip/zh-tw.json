@@ -1,0 +1,21 @@
+{
+  "$locale": "zh-tw",
+  "gc.basisessen": {
+    "title": "基地飢餓減少（模組）",
+    "short": "在工作台旁以及保護石範圍內，食物消耗得更慢。",
+    "body": "此模組帶來[[gc.basisessen.basefood|基地飢餓減少]]：在工作台或啟用中的保護石範圍內，你的食物會持續更久。它屬於 **ValheimPlusPlus** 套件（[[gc.kern.stufe|等級]] 4「GC 輕量」）；伺服器與所有玩家都需要它，所有數值都是[[gc.serverrules|伺服器規則]]。\n\n由於它讓遊戲變得更簡單，開啟期間會為 [[gc.kern.bossscale|Boss 進程]]加上每擊敗一名 Boss 1 % 的補償；所有執行中模組裡最高的值才會被採用。",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "基地飢餓減少",
+    "short": "在工作台或啟用中的保護石範圍內，食物持續更久。",
+    "body": "在[[valheim.station.workbench|工作台]]的建造半徑內，你的飢餓損失會減少 {gc_basisessen_basefood_workbench}，所以你的[[valheim.food.food|食物]]持續更久；在啟用中的保護石範圍內則減少 {gc_basisessen_basefood_ward}。100 % 代表完全沒有飢餓損失，而如果你同時站在兩個範圍內，則採用較大的值。\n\n預設情況下，只有工作台算作設施，而且只有你有[[gc.basisessen.basefood_access|權限]]的保護石才算。其他改變食物持續時間的模組，例如 ValheimPlus，仍然有效；節省的部分會再疊加上去。"
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "僅限有權限的保護石",
+    "short": "只有你自己的或已准許的保護石才會減少飢餓。",
+    "body": "開啟：只有你有權限的啟用中保護石才算，也就是你自己的，或是你已獲准許的。關閉：每個啟用中的保護石都算，包括別人的。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  }
+}

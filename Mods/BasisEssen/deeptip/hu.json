@@ -1,0 +1,21 @@
+{
+  "$locale": "hu",
+  "gc.basisessen": {
+    "title": "Kevesebb éhség a bázison (mod)",
+    "short": "Az élelem lassabban fogy egy munkaasztalnál és egy védőkő hatókörében.",
+    "body": "A mod [[gc.basisessen.basefood|kevesebb éhséget hoz a bázison]]: egy munkaasztal vagy egy aktív védőkő hatókörében az élelmed tovább tart. A **ValheimPlusPlus** csomaghoz tartozik ([[gc.kern.stufe|szint]] 4 „GC light”); a szervernek és minden játékosnak szüksége van rá, és minden értéke [[gc.serverrules|szerverszabály]].\n\nMivel könnyebbé teszi a játékot, bekapcsolt állapotában legyőzött bossonként 1 % kiegyenlítést ad a [[gc.kern.bossscale|boss-előrehaladáshoz]]; a futó modok legmagasabb értéke számít.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Kevesebb éhség a bázison",
+    "short": "Az élelem tovább tart egy munkaasztal vagy egy aktív védőkő hatókörében.",
+    "body": "Egy [[valheim.station.workbench|munkaasztal]] építési sugarában az éhségvesztésed csökkenése {gc_basisessen_basefood_workbench}, így az [[valheim.food.food|élelmed]] tovább tart; egy aktív védőkőn belül a csökkenés {gc_basisessen_basefood_ward}. A 100 % azt jelenti, hogy egyáltalán nincs éhségvesztés, és ha mindkét területen állsz, a nagyobb érték számít.\n\nAlapértelmezés szerint csak a munkaasztal számít állomásnak, és csak azok a védőkövek, amelyekhez van [[gc.basisessen.basefood_access|hozzáférésed]]. A többi, az élelem időtartamát módosító mod, például a ValheimPlus, tovább működik; a megtakarítás ráadásként jön."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Csak hozzáféréssel rendelkező védőkövek",
+    "short": "Csak a saját vagy engedélyezett védőkövek csökkentik az éhséget.",
+    "body": "Be: csak az az aktív védőkő számít, amelyhez van hozzáférésed, vagyis a saját vagy az, amelyiknél engedélyezett vagy. Ki: minden aktív védőkő számít, másoké is. A beállítás [[gc.serverrules|szerverszabály]]."
+  }
+}

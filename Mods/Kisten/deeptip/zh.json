@@ -1,0 +1,71 @@
+{
+  "$locale": "zh",
+  "gc.kisten": {
+    "title": "相连宝箱与建筑菜单",
+    "short": "相连的宝箱会共同显示内容；建筑菜单显示冶炼炉等设施，并为ValheimPlus选择宝箱。",
+    "body": "该模组添加了三项功能：\n- [[gc.kisten.linked]]：把多个宝箱当作一个大仓库\n- [[gc.kisten.stationmenu]]：查看、取回并填入冶炼炉等设施的内容\n- 面向ValheimPlus的[[gc.kisten.stationchests]]，以及[[gc.kisten.table|从宝箱支付的附魔台]]\n\n它属于**ValheimPlusPlus**包（[[gc.kern.stufe|等级]]3“原版+”）。这三项功能都是[[gc.serverrules|服务器规则]]，并且服务器上也需要装有该模组，在你自己的世界中始终如此；如果服务器装有该模组，所有玩家也都需要它。",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "相连宝箱",
+    "short": "Alt+K把宝箱与主宝箱相连；打开其中任意一个，就能看到所有宝箱的内容。",
+    "body": "看向一个宝箱并按Alt+K（可调整）：它会成为[[gc.kisten.mainchest|主宝箱]]。然后在每个要加入的宝箱上按同一个键；在已相连的宝箱上再按一次，就会把它解除。打开该组中的任意一个宝箱时，窗口会把所有宝箱的格子上下排列显示，你可以在任何位置取出、存放、排序和[[gc.schloesser.itemlock|锁定]]。\n\n每个宝箱都保留自己的物品，即使模组以后缺失也是如此；别人正在打开的宝箱不会出现在视图中。相连宝箱是一条[[gc.serverrules|服务器规则]]。",
+    "aliases": [
+      "相连宝箱",
+      "相连的宝箱",
+      "连接宝箱"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "主宝箱",
+    "short": "其他宝箱挂接的宝箱；在共同视图中，它的格子排在最前面。",
+    "body": "每一组[[gc.kisten.linked|相连宝箱]]恰好有一个主宝箱，而主宝箱本身不能再挂接到别的宝箱上。只有已建造的、隐私设置相同（公开或私有）、你有权限访问、位于同样的守护石范围内、且与主宝箱相距不超过{gc_kisten_linked_distance}的宝箱，才能被连接。\n\n按住Alt并看向某个宝箱，它所在的组会亮起：主宝箱为橙色，其余为绿色。悬停文字会显示相连宝箱的数量。",
+    "aliases": [
+      "主宝箱"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "建筑菜单",
+    "short": "在冶炼炉等设施处按Shift+E：查看内容、取回矿石和燃料、一键全部填入。",
+    "body": "按Shift+E使用冶炼炉、高炉、木炭窑、风车、纺车或埃达之力提炼器等生产建筑：菜单会显示队列和燃料，你可以取出原料、燃料或在那里等待取走的产物，点击“全部添加”则会从物品栏中补满。在蜂箱、鸟巢和树汁提取器处，它会显示填充量并进行收获；单按E在所有地方都和平常一样。\n\n使用ValheimPlus时，你还可以在这里选择[[gc.kisten.stationchests|输入和输出宝箱]]，在EpicLoot附魔台处则选择用于其[[gc.kisten.table|材料]]的宝箱。该菜单是一条[[gc.serverrules|服务器规则]]。",
+    "aliases": [
+      "建筑菜单",
+      "内容与宝箱"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "输入和输出宝箱",
+    "short": "为ValheimPlus自动化给每座建筑指定宝箱：从哪里补充材料，产出送到哪里。",
+    "body": "在[[gc.kisten.stationmenu|建筑菜单]]中，你可以为冶炼炉等设施的每种原料和燃料选择[[gc.kisten.inputchests|输入宝箱]]，并为产物选择输出宝箱；蜂箱、鸟巢和树汁提取器只有输出宝箱。没有指定时，ValheimPlus和以前一样使用范围内的所有宝箱。\n\n如果你愿意，菜单打开期间，已指定的宝箱会发光：输入为绿色，输出为红色，两者兼有为蓝色。该功能需要ValheimPlus，是一条[[gc.serverrules|服务器规则]]；有了它，EpicLoot的[[gc.kisten.table|从宝箱支付的附魔台]]也能支付费用。"
+  },
+  "gc.kisten.inputchests": {
+    "title": "输入宝箱",
+    "short": "建筑或附魔台取材料的宝箱，而不是周围所有的宝箱。",
+    "body": "如果某种原料或某座建筑的燃料指定了输入宝箱，ValheimPlus自动化就只会从这些宝箱中取用；没有指定的，仍然从范围内所有宝箱中获取。EpicLoot附魔台为全部[[gc.kisten.table|材料]]使用同一组输入宝箱。\n\n在[[gc.kisten.stationmenu|建筑菜单]]中点击“选择”，再点击宝箱，鼠标右键点击则取消。宝箱必须是公开的，与建筑位于同样的守护石范围内，且相距不超过{gc_kisten_stationchests_distance}；选择一个[[gc.kisten.linked|相连宝箱]]时，会连带它的整个组。用Alt+L[[gc.schloesser.chestlock|锁定]]的宝箱永远不算数。",
+    "aliases": [
+      "输入宝箱"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "从宝箱支付的附魔台",
+    "short": "EpicLoot附魔台先用你的物品栏支付费用，不够时再从宝箱支付。",
+    "body": "如果你的物品栏中的材料、货币或符文在EpicLoot附魔台处不够，附魔台会从宝箱中支付其余部分。没有指定时，它会像ValheimPlus制作时（Craft from Chest）一样，按ValheimPlus的范围和设置使用所有宝箱；如果Craft from Chest处于关闭状态，则只使用你的物品栏。如果你在附魔台处按Shift+E选择了[[gc.kisten.inputchests|输入宝箱]]，它就只从这些宝箱支付，即使Craft from Chest已关闭也是如此。\n\n用Alt+L[[gc.schloesser.chestlock|锁定]]的宝箱和[[gc.schloesser.red|红色锁定]]的物品永远不会用于支付。宝箱中的物品不会出现在献祭或附魔的列表中，它们只用于支付费用。",
+    "aliases": [
+      "附魔台材料"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "从宝箱支付的EpicLoot附魔台",
+    "short": "服务器规则：EpicLoot附魔台也可以从宝箱支付费用。",
+    "body": "当前为{gc_kisten_stationchests_table}。具体运作方式见[[gc.kisten.table]]。它需要EpicLoot和ValheimPlus、已开启的[[gc.kisten.stationchests|输入和输出宝箱]]，以及服务器上也装有该模组；该设置是一条[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.kisten.keepone": {
+    "title": "宝箱里留下一个",
+    "short": "服务器规则：ValheimPlus从宝箱中取东西时，每种物品会在宝箱里留下一个。",
+    "body": "当前为{gc_kisten_keepone}。在从宝箱制作、为火堆、冶炼炉、烹饪台、发酵器和护盾发生器补充燃料或材料、在EpicLoot附魔台处，以及通过[[gc.kisten.stationchests|输入和输出宝箱]]取用时，每个宝箱中每种物品都会留下一个。这样宝箱就仍然知道哪些东西属于它，“全部堆叠”和排序也会把这种物品放回那里。制作时最后一个不计入。如果宝箱中有该种物品被红色[[gc.schloesser.itemlock|锁定]]的一件，其余的就可以被取走。你自己取出的东西以及“全部拿取”不受影响。该规则何时生效，可在下方设置：制作和建造时、机器、附魔台处。它需要ValheimPlus；这些设置是[[gc.serverrules|服务器规则]]。"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "ko",
+  "gc.stackfix": {
+    "title": "ValheimPlus용 자동 스택 수정",
+    "short": "ValheimPlus의 자동 스택이 방어구, 장신구, EpicLoot 아이템도 보관하며, 핫바는 보호됩니다.",
+    "body": "이 모드는 두 가지 기능을 추가합니다. ValheimPlus가 있을 때만 작동하는 [[gc.stackfix.stackfix|방어구, 장신구, EpicLoot 재료 보관]]과 [[gc.stackfix.hotbar|핫바 보호]]입니다. **ValheimPlusPlus** 패키지([[gc.kern.stufe|레벨]] 3 “바닐라+”)에 속하며 내 쪽에서만 작동합니다. 서버가 더 낮은 레벨만 허용하면 그 서버에서는 꺼집니다.\n\n설정은 [[gc.option|GC Option 메뉴]]에서 하며, 모드 전체는 [[gc.modswitch|모드]] 탭에서 끌 수 있습니다."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "방어구, 장신구, EpicLoot 재료 보관",
+    "short": "ValheimPlus 자동 스택이 방어구, 방패, 장신구, EpicLoot 재료를 다시 알맞은 상자에 넣습니다.",
+    "body": "ValheimPlus가 자동 스택 때 장비를 제외하도록 설정되어 있으면 착용 가능한 모든 아이템을 건너뛰기 때문에, 같은 아이템이 들어 있는 상자에도 EpicLoot 아이템이 들어가지 않습니다. 이 기능을 쓰면 마법이 붙은 것을 포함해 방어구, 방패, 장신구가 다시 같은 아이템이 있는 상자로 들어갑니다. ValheimPlus가 태그 때문에 탄약으로 착각하는 EpicLoot 재료(가루, 정수, 시약, 룬석, 파편석)도 마찬가지입니다.\n\n무기, 도구, 횃불, 진짜 탄약은 계속 ValheimPlus의 설정을 따릅니다. 착용한 아이템, 원하면 [[gc.stackfix.hotbar|핫바]], 그리고 [[gc.schloesser.itemlock|잠긴 아이템]]은 인벤토리에 남습니다."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "핫바 보호",
+    "short": "인벤토리 맨 윗줄의 아이템은 절대 상자에 쌓이지 않습니다.",
+    "body": "ValheimPlus가 있든 없든, 내 인벤토리에서 상자로 쌓는 모든 경우에 적용됩니다. “묶음 놓기” 버튼, 상자에서 E 길게 누르기, ValheimPlus 자동 스택이 해당합니다. 그래서 1번부터 8번 키에 있는 도구, 무기, 식량이 내게 남습니다. 개별 아이템은 어디서든 [[gc.schloesser.itemlock|잠금]]으로 보호할 수 있습니다."
+  }
+}

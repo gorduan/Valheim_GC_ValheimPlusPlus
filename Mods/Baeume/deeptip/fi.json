@@ -1,0 +1,32 @@
+{
+  "$locale": "fi",
+  "gc.baeume": {
+    "title": "Puut kasvavat takaisin",
+    "short": "Puiden kannot kasvavat takaisin puuksi taimen kasvuajan kuluttua.",
+    "body": "Modi antaa kaadettujen puiden [[gc.baeume.treeregrow|kasvaa takaisin]]: odotusajan jälkeen kanto muuttuu taas samaksi puuksi. Se kuuluu **ValheimPlusPlus**-pakettiin ([[gc.kern.stufe|taso]] 4 ”GC-kevyt”), ja palvelin sekä kaikki pelaajat tarvitsevat sen.\n\nKytkin ja odotusajat ovat [[gc.serverrules|palvelimen sääntöjä]]; vain [[gc.baeume.treeregrowhover|kantojen jäljellä olevan ajan]] näytön asetat itse.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Puut kasvavat takaisin",
+    "short": "Kannot muuttuvat takaisin samaksi puuksi sen taimen kasvuajan kuluttua.",
+    "body": "Kun puu kaadetaan, sen kanto muistaa, mikä puu siinä seisoi, ja saa sen ilmestymään uudelleen kasvuanimaation kera odotusajan jälkeen. Odotusaika on pelin vastaavan taimen aika; puut ilman tainta, esimerkiksi [[valheim.biome.swamp|Suolla]] tai [[valheim.biome.ashlands|Tuhkamailla]], tarvitsevat ajan {gc_baeume_treeregrow_fallback}, ja [[gc.baeume.treeregrow_override|kiinteä odotusaika]] korvaa molemmat. Aika kuluu peliajassa ja tallentuu kantoon, myös uudelleenkäynnistysten yli.\n\nJos poistat kannon tai rakennat jotain suoraan sen päälle, mikään ei kasva takaisin. Maailman luonnissa syntyneet kannot pysyvät kantoina."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Kiinteä odotusaika",
+    "short": "0 käyttää taimen kasvuaikaa; yli 0 tämä peliaika pätee kaikille puille.",
+    "body": "Tällä hetkellä {gc_baeume_treeregrow_override}. Arvolla 0 jokainen kanto odottaa yhtä kauan kuin sen puun taimi; jos jokin toinen modi muuttaa tätä aikaa, sen arvo pätee. Yli 0 oleva aika pätee kaikille puille, myös niille, joilla ei ole tainta; yksi Valheimin päivä kestää 30 minuuttia. Kiinteät ajat vaihtelevat [[gc.baeume.treeregrow_spread|satunnaisen poikkeaman]] verran."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Satunnainen poikkeama",
+    "short": "Hajauttaa kiinteitä odotusaikoja, jotta kaikki puut eivät kasva takaisin yhtä aikaa.",
+    "body": "Tällä hetkellä {gc_baeume_treeregrow_spread}; 0,25 tarkoittaa plus tai miinus 25 %. Se koskee [[gc.baeume.treeregrow_override|kiinteää odotusaikaa]] ja aikaa ilman tainta, koska taimien ajoilla on jo oma vaihteluvälinsä."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Kantojen jäljellä oleva aika",
+    "short": "Kannon osoitinteksti näyttää, milloin puu kasvaa takaisin.",
+    "body": "Kun katsot kantoa, sen tila näkyy kuten kasveilla: jäljellä oleva aika, ”kasvaa takaisin kohta” tai ”rakennusosa tiellä”. Kannot, jotka eivät [[gc.baeume.treeregrow|kasva takaisin]], eivät näytä tästä mitään. Tämän näytön asetat itse."
+  }
+}

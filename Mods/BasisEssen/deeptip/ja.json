@@ -1,0 +1,21 @@
+{
+  "$locale": "ja",
+  "gc.basisessen": {
+    "title": "拠点で空腹になりにくい（Mod）",
+    "short": "作業台の近くや守護石の範囲内では、食物の消耗が遅くなります。",
+    "body": "このModは[[gc.basisessen.basefood|拠点で空腹になりにくくなる]]効果をもたらします。作業台または発動中の守護石の範囲内では、食物が長持ちします。**ValheimPlusPlus**パッケージ（[[gc.kern.stufe|レベル]]4「GCライト」）に含まれ、サーバーと全プレイヤーに必要で、すべての値が[[gc.serverrules|サーバールール]]です。\n\nゲームが楽になるため、オンになっている間は、[[gc.kern.bossscale|ボス進行]]に対して倒したボス1体につき1%の補正が加わります。動作中のすべてのModの中で、最も高い値が適用されます。",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "拠点で空腹になりにくい",
+    "short": "作業台または発動中の守護石の範囲内では、食物が長持ちします。",
+    "body": "[[valheim.station.workbench|作業台]]の建築範囲内では食物の消耗が{gc_basisessen_basefood_workbench}減り、[[valheim.food.food|食物]]が長持ちします。発動中の守護石の範囲内では{gc_basisessen_basefood_ward}減ります。100%なら食物がまったく消耗せず、両方の範囲内にいる場合は大きいほうの値が適用されます。\n\n初期設定では、クラフトステーションとして数えられるのは作業台だけで、守護石も[[gc.basisessen.basefood_access|アクセス権]]のあるものだけが対象です。食物の持続時間を変更する他のMod（ValheimPlusなど）も引き続き動作し、この軽減分は上乗せされます。"
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "アクセス権のある守護石のみ",
+    "short": "自分の守護石か、許可されている守護石だけが食物の消耗を減らします。",
+    "body": "オン：アクセス権のある発動中の守護石、つまり自分の守護石または許可済みの守護石だけが対象になります。オフ：他人のものも含め、発動中のすべての守護石が対象になります。この設定は[[gc.serverrules|サーバールール]]です。"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "ro",
+  "gc.stackfix": {
+    "title": "Reparare teancuri automate pentru ValheimPlus",
+    "short": "Teancurile automate din ValheimPlus pun în cufere și armuri, bijuterii și obiecte EpicLoot; bara rapidă rămâne protejată.",
+    "body": "Modul adaugă două funcții: [[gc.stackfix.stackfix|depozitarea armurilor, bijuteriilor și materialelor EpicLoot]], care funcționează doar cu ValheimPlus, și [[gc.stackfix.hotbar|protecția barei rapide]]. Face parte din pachetul **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 3 „Vanilla+”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nÎl setezi în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Depozitează armuri, bijuterii și materiale EpicLoot",
+    "short": "Teancurile automate din ValheimPlus pun din nou armuri, scuturi, bijuterii și materiale EpicLoot în cufere potrivite.",
+    "body": "Dacă ValheimPlus este setat să ignore echipamentul la teancurile automate, sare peste orice obiect echipabil, așa că obiectele EpicLoot nu ajung niciodată în cufăr, chiar dacă acesta conține același obiect. Cu această funcție, armurile, scuturile și bijuteriile, inclusiv cele magice, ajung din nou în cufere care conțin același obiect. La fel se întâmplă cu materialele EpicLoot, cum sunt praful, esențele, reactivii, pietrele cu rune și așchiile de piatră, pe care ValheimPlus le confundă cu muniția din cauza unei etichete.\n\nArmele, uneltele, torțele și muniția reală urmează în continuare setarea ValheimPlus. Obiectele echipate, [[gc.stackfix.hotbar|bara rapidă]], dacă dorești, și [[gc.schloesser.itemlock|obiectele blocate]] rămân în inventarul tău."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Protejează bara rapidă",
+    "short": "Obiectele din rândul de sus al inventarului nu sunt niciodată puse în teancuri în cufere.",
+    "body": "Se aplică tuturor punerilor în teancuri din inventarul tău în cufere, cu sau fără ValheimPlus: butonul „Pune teancuri”, ținerea apăsată a lui E la un cufăr și teancurile automate din ValheimPlus. Astfel uneltele, armele și mâncarea de pe tastele 1 până la 8 rămân la tine. Obiectele individuale le protejezi oriunde cu [[gc.schloesser.itemlock|blocările]]."
+  }
+}

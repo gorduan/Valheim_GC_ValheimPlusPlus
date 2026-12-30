@@ -1,0 +1,9 @@
+# texte.Korean.yml - Korean. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "상자에 하나는 남기기"
+vpp_t_keepone_desc: "ValheimPlus가 상자에서 무언가를 가져갈 때(제작, 모닥불, 제련소, 조리대, 발효기, 인챈트 탁자, 입력·출력 상자) 종류마다 하나씩 상자에 남겨 둬요. 정렬과 묶음 놓기를 위해서예요."
+vpp_t_keepone_craft_name: "… 제작과 건설할 때"
+vpp_t_keepone_craft_desc: "상자에서 제작하거나 건설할 때도 적용돼요 (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… 기계에서"
+vpp_t_keepone_machines_desc: "모닥불, 제련소, 조리대, 발효기, 방어막 생성기가 상자에서 다시 채울 때도 적용돼요. 입력·출력 상자를 거칠 때도 마찬가지예요."
+vpp_t_keepone_table_name: "… 인챈트 탁자에서"
+vpp_t_keepone_table_desc: "EpicLoot 인챈트 탁자가 상자에서 비용을 지불할 때도 적용돼요."

@@ -1,0 +1,18 @@
+{
+  "$locale": "fi",
+  "gc.stackfix": {
+    "title": "Automaattipinon korjaus ValheimPlusille",
+    "short": "ValheimPlusin automaattipino varastoi myös panssarit, korut ja EpicLoot-esineet; pikapalkki pysyy suojattuna.",
+    "body": "Modi tuo kaksi ominaisuutta: [[gc.stackfix.stackfix|panssarien, korujen ja EpicLoot-materiaalien varastoinnin]], joka toimii vain ValheimPlusin kanssa, ja [[gc.stackfix.hotbar|pikapalkin suojan]]. Se kuuluu **ValheimPlusPlus**-pakettiin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nAsetukset teet [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Varastoi panssarit, korut ja EpicLoot-materiaalit",
+    "short": "ValheimPlusin automaattipino laittaa panssarit, kilvet, korut ja EpicLoot-materiaalit taas sopiviin arkkuihin.",
+    "body": "Jos ValheimPlus on asetettu ohittamaan varusteet automaattipinossa, se ohittaa jokaisen puettavan esineen, joten EpicLoot-esineet eivät koskaan päädy arkkuun, vaikka siellä olisi sama esine. Tällä ominaisuudella panssarit, kilvet ja korut, myös taianomaiset, menevät taas arkkuihin, joissa on sama esine. Samoin EpicLoot-materiaalit, kuten pöly, olemukset, reagenssit, riimukivet ja sirukivet, joita ValheimPlus luulee ammuksiksi tunnisteen vuoksi.\n\nAseet, työkalut, soihdut ja oikeat ammukset noudattavat edelleen ValheimPlusin asetusta. Puetut esineet, halutessasi [[gc.stackfix.hotbar|pikapalkki]] ja [[gc.schloesser.itemlock|lukitut esineet]] pysyvät repussasi."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Suojaa pikapalkki",
+    "short": "Repun ylimmän rivin esineitä ei koskaan pinota arkkuihin.",
+    "body": "Tämä koskee kaikkea pinoamista repustasi arkkuihin, ValheimPlusin kanssa tai ilman: ”Pinoa kaikki” -painiketta, E pohjassa arkulla ja ValheimPlusin automaattipinoa. Näin työkalut, aseet ja ruoka näppäimillä 1–8 pysyvät luonasi. Yksittäisiä esineitä suojaat kaikkialla [[gc.schloesser.itemlock|lukoilla]]."
+  }
+}

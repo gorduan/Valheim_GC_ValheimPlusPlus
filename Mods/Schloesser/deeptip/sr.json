@@ -1,0 +1,51 @@
+{
+  "$locale": "sr",
+  "gc.schloesser": {
+    "title": "Brave",
+    "short": "Bela i crvena brava za predmete i brava koja drži sanduke podalje od automatike ValheimPlus-a.",
+    "body": "Mod dodaje dve funkcije: [[gc.schloesser.itemlock|brave za predmete]] sa [[gc.schloesser.white|belom]] i [[gc.schloesser.red|crvenom bravom]], i [[gc.schloesser.chestlock|bravu sanduka protiv automatike]]. Uz EpicLoot brave štite i na [[gc.schloesser.epicloot|stolu za očaravanje]].\n\nPripada paketu **ValheimPlusPlus** ([[gc.kern.stufe|nivo]] 2 „Vanilla“). Brave za predmete rade sa modom samo kod tebe, brava sanduka ga traži i na serveru; ako server ima mod, trebaju ga svi igrači. Podešava se u [[gc.option|meniju GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Zaključaj predmete",
+    "short": "Alt+levi klik stavlja belu bravu na predmet, Alt+desni klik crvenu.",
+    "body": "Drži taster za bravu (trenutno {gc_schloesser_itemlock_key}) i klikni predmet: levi klik postavlja ili skida [[gc.schloesser.white|belu bravu]], desni klik [[gc.schloesser.red|crvenu]]. Ovo radi u tvom inventaru i u otvorenim sanducima, kolima i brodovima; ikona brave u uglu mesta i red u opisu to pokazuju.\n\nZaključani predmeti zadržavaju svoje mesto: slaganje i „Uzmi sve“ ih ne diraju, a posle smrti se vraćaju [[gc.schloesser.itemlock_grave|na svoje mesto]]. Brava ostaje pri čuvanju, spuštanju, pokupljanju i nadogradnji. Uz EpicLoot štiti i na [[gc.schloesser.epicloot|stolu za očaravanje]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Bela brava",
+    "short": "Predmet zadržava svoje mesto: ne odlaže se i ne sortira, a posle smrti se vraća na mesto.",
+    "body": "Predmet sa belom bravom ne ide pri slaganju u sanduke (odloži gomile, držanje E, automatsko slaganje ValheimPlus-a) i ostaje na mestu pri „Uzmi sve“ iz sanduka i vozila. Sortiranje i uništavanje ga ne diraju, a pri pražnjenju tvog nadgrobnog spomenika vraća se [[gc.schloesser.itemlock_grave|na staro mesto]].\n\nIzrada i gradnja smeju da ga potroše; ako to nikad ne sme da se desi, uzmi [[gc.schloesser.red|crvenu bravu]]. Novi predmeti iste vrste podrazumevano idu u belu gomilu. Na EpicLoot stolu za očaravanje je [[gc.schloesser.epicloot|zaštićen]], ali tamo sme da plati troškove.",
+    "aliases": [
+      "bela brava"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Crvena brava",
+    "short": "Kao bela brava, a uz to izrada, nadogradnja i gradnja nikad ne troše predmet, ni iz sanduka.",
+    "body": "Predmet sa crvenom bravom ne računa se pri izradi, nadogradnji i gradnji, ni preko „Craft from Chest“ iz ValheimPlus-a, a prikaz količine ga izostavlja. Mašine ValheimPlus-a poput topionice, peći ili vatre ne uzimaju ga iz sanduka. Sve ostalo važi kao kod [[gc.schloesser.white|bele brave]].\n\nNovi predmeti iste vrste podrazumevano dobijaju sopstvenu gomilu; ako ipak završe u crvenoj gomili, i oni su zaključani. Na EpicLoot stolu za očaravanje predmeti sa crvenom bravom [[gc.schloesser.epicloot|nikad ne plaćaju]].",
+    "aliases": [
+      "crvena brava"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Brave na stolu za očaravanje",
+    "short": "Uz EpicLoot, zaključani predmeti se ne nude za žrtvovanje, razčaravanje, identifikaciju ni kao izvor runa.",
+    "body": "Svaki prozor EpicLoot stola za očaravanje koji troši predmet ili mu nešto uzima preskače predmete sa [[gc.schloesser.white|belom]] ili [[gc.schloesser.red|crvenom bravom]]: žrtvovanje, razčaravanje, identifikaciju, vađenje runa, te rune i rune kompleta kao izvor. Začaravanje i pojačavanje zaključanog predmeta ostaju dozvoljeni, jer se predmet menja, a ne troši.\n\nPlaćanje radi kao pri izradi: predmeti sa belom bravom smeju da plate troškove, oni sa crvenom nikad. Bez EpicLoot-a se ništa ne menja."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Posle smrti na staro mesto",
+    "short": "Pri pražnjenju sopstvenog nadgrobnog spomenika svi predmeti se vraćaju na svoje staro mesto.",
+    "body": "To obuhvata i traku prečica (1–8). Ako na tom mestu već leži nešto drugo, to se pomera na slobodno mesto, po mogućstvu van trake prečica. Ako nijedno nije slobodno, zaključani predmeti menjaju mesta s njim, a potisnuti predmet ostaje u nadgrobnom spomeniku; predmeti koji nisu zaključani tada ništa ne potiskuju. Opremljeni predmeti i predmeti za zadatke na ovaj način nikad ne idu u nadgrobni spomenik. Poruka navodi koliko je predmeta vraćeno i koliko ih je premešteno; ono što više ne staje u inventar ostaje u nadgrobnom spomeniku kao u vanilli."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Zaključaj sanduke za automatiku",
+    "short": "Alt+L zaključava sanduk za mašine ValheimPlus-a, izradu iz sanduka i automatsko slaganje.",
+    "body": "Pogledaj izgrađen sanduk i pritisni Alt+L (podesivo): zaključan je za automatiku, a drugi pritisak ga oslobađa. ValheimPlus tada iz njega ne uzima ni gorivo ni rudu, ne stavlja u njega proizvode i ne koristi ga za Craft from Chest i automatsko slaganje; ni GC modovi ga ne diraju. Tekst sanduka pri nailasku mišem pokazuje „Zaključano za automatiku“.\n\nBrava je [[gc.serverrules|pravilo servera]] i traži mod i na serveru; u meniju se navodi samo uz ValheimPlus.",
+    "aliases": [
+      "brava za automatiku",
+      "Zaključano za automatiku"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$locale": "es",
+  "gc.kisten": {
+    "title": "Cofres enlazados y menú de edificios",
+    "short": "Los cofres enlazados muestran su contenido juntos; el menú de edificios muestra hornos y más y elige cofres para ValheimPlus.",
+    "body": "El mod añade tres funciones:\n- [[gc.kisten.linked]]: varios cofres como un gran almacén\n- [[gc.kisten.stationmenu]]: ver, recuperar y rellenar el contenido de hornos de fundición y más\n- [[gc.kisten.stationchests]] para ValheimPlus, además de la [[gc.kisten.table|mesa de encantamiento desde cofres]]\n\nPertenece al paquete **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 3 “Vanilla+”). Las tres funciones son [[gc.serverrules|reglas del servidor]] y necesitan el mod también en el servidor, algo que siempre se cumple en tu propio mundo; si el servidor tiene el mod, todos los jugadores lo necesitan.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Cofres enlazados",
+    "short": "Alt+K enlaza cofres con un cofre principal; abres uno de ellos y ves el contenido de todos.",
+    "body": "Mira un cofre y pulsa Alt+K (configurable): se convierte en el [[gc.kisten.mainchest|cofre principal]]. Después pulsa la misma tecla en cada cofre que deba formar parte del grupo; pulsarla de nuevo en un cofre enlazado lo desenlaza. Cuando abres un cofre del grupo, la ventana muestra las casillas de todos los cofres una debajo de otra, y puedes coger, guardar, ordenar y [[gc.schloesser.itemlock|bloquear]] en cualquier parte.\n\nCada cofre conserva sus propios objetos, incluso si el mod llegara a faltar; un cofre que otra persona tiene abierto falta en la vista. Los cofres enlazados son una [[gc.serverrules|regla del servidor]].",
+    "aliases": [
+      "Cofres enlazados",
+      "cofre enlazado",
+      "Enlazar cofres"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Cofre principal",
+    "short": "El cofre al que se añaden otros cofres; sus casillas aparecen primero en la vista conjunta.",
+    "body": "Cada grupo de [[gc.kisten.linked|cofres enlazados]] tiene exactamente un cofre principal, y un cofre principal no puede enlazarse a otro. Solo se pueden enlazar cofres construidos con la misma privacidad (público o privado) a los que tengas acceso, dentro de las mismas estatuas guardianas y como máximo a {gc_kisten_linked_distance} del cofre principal.\n\nMantén Alt y mira un cofre para iluminar su grupo: el cofre principal en naranja y los demás en verde. El texto emergente indica el número de cofres enlazados.",
+    "aliases": [
+      "Cofre principal"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Menú de edificios",
+    "short": "Mayús+E en hornos y más: ver el contenido, recuperar mineral y combustible, añadirlo todo.",
+    "body": "Usa un edificio de producción, como un horno de fundición, un gran horno, un horno de carbón, un molino de viento, una rueca o una refinería de Eitr, con Mayús+E: el menú muestra la cola y el combustible, sacas materias primas, combustible o productos que esperan allí, y “Añadir todo” lo rellena desde tu inventario. En colmenas, nidos de pájaro y extractores de savia muestra el nivel y recolecta; E a secas funciona como siempre en todas partes.\n\nCon ValheimPlus también eliges aquí los [[gc.kisten.stationchests|cofres de entrada y salida]], y en la mesa de encantamiento de EpicLoot los cofres para su [[gc.kisten.table|material]]. El menú es una [[gc.serverrules|regla del servidor]].",
+    "aliases": [
+      "Menú de edificios",
+      "Contenido y cofres"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Cofres de entrada y salida",
+    "short": "Cofres propios por edificio para la automatización de ValheimPlus: de dónde se rellena y adónde va el rendimiento.",
+    "body": "En el [[gc.kisten.stationmenu|menú de edificios]] eliges [[gc.kisten.inputchests|cofres de entrada]] por materia prima y para el combustible de los hornos de fundición y demás, además de cofres de salida para los productos; las colmenas, los nidos de pájaro y los extractores de savia solo tienen cofres de salida. Sin asignación, ValheimPlus usa, como hasta ahora, todos los cofres a su alcance.\n\nSi quieres, los cofres asignados brillan mientras el menú está abierto: entradas en verde, salidas en rojo, ambos en azul. La función necesita ValheimPlus y es una [[gc.serverrules|regla del servidor]]; con ella también puede pagar la [[gc.kisten.table|mesa de encantamiento desde cofres]] de EpicLoot."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Cofres de entrada",
+    "short": "Cofres de los que un edificio o la mesa de encantamiento toma su material, en lugar de todos los cofres de alrededor.",
+    "body": "Si una materia prima o el combustible de un edificio tiene cofres de entrada, la automatización de ValheimPlus lo toma solo de ellos; lo que no tiene asignación sigue viniendo de todos los cofres a su alcance. La mesa de encantamiento de EpicLoot tiene un conjunto de cofres de entrada para todo el [[gc.kisten.table|material]].\n\nEn el [[gc.kisten.stationmenu|menú de edificios]] haz clic en “Elegir” y luego en el cofre; un clic derecho cancela. El cofre debe ser público, estar dentro de las mismas estatuas guardianas que el edificio y a no más de {gc_kisten_stationchests_distance}; un [[gc.kisten.linked|cofre enlazado]] aporta todo su grupo. Los cofres [[gc.schloesser.chestlock|bloqueados]] con Alt+L nunca cuentan.",
+    "aliases": [
+      "Cofres de entrada",
+      "cofre de entrada"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Mesa de encantamiento desde cofres",
+    "short": "La mesa de encantamiento de EpicLoot paga los costes primero con tu inventario y después con cofres.",
+    "body": "Si a tu inventario le falta material, monedas o runas en la mesa de encantamiento de EpicLoot, la mesa paga el resto con cofres. Sin asignación toma, como ValheimPlus al elaborar (Craft from Chest), todos los cofres a su alcance y según sus ajustes; si Craft from Chest está desactivado, se queda con tu inventario. Si eliges [[gc.kisten.inputchests|cofres de entrada]] con Mayús+E en la mesa, paga solo con esos, incluso con Craft from Chest desactivado.\n\nLos cofres [[gc.schloesser.chestlock|bloqueados]] con Alt+L y los objetos [[gc.schloesser.red|bloqueados en rojo]] nunca pagan. Los objetos de los cofres no aparecen en las listas para sacrificar o encantar; solo cubren costes.",
+    "aliases": [
+      "Material para la mesa de encantamiento"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Mesa de encantamiento de EpicLoot desde cofres",
+    "short": "Regla del servidor: la mesa de encantamiento de EpicLoot también puede pagar costes con cofres.",
+    "body": "Ahora mismo {gc_kisten_stationchests_table}. Cómo funciona se describe en [[gc.kisten.table]]. Necesita EpicLoot y ValheimPlus, los [[gc.kisten.stationchests|cofres de entrada y salida]] activados y el mod también en el servidor; el ajuste es una [[gc.serverrules|regla del servidor]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Una unidad se queda en el cofre",
+    "short": "Regla del servidor: cuando ValheimPlus toma de los cofres, de cada tipo queda una unidad dentro.",
+    "body": "Ahora mismo {gc_kisten_keepone}. Al elaborar desde cofres, al rellenar hogueras, hornos de fundición, estaciones de cocina, fermentadores y generadores de escudo, en la mesa de encantamiento de EpicLoot y mediante [[gc.kisten.stationchests|cofres de entrada y salida]], de cada tipo queda una unidad en cada cofre. Así el cofre sigue sabiendo qué le corresponde, y apilar todo y ordenar devuelven ese tipo allí. La última unidad no cuenta al elaborar. Si en el cofre hay un objeto de ese tipo [[gc.schloesser.itemlock|bloqueado]] en rojo, el resto puede salir. Lo que sacas tú mismo y “Coger todo” no se ven afectados. Cuándo se aplica la regla se ajusta debajo: al elaborar y construir, en máquinas, en la mesa de encantamiento. Necesita ValheimPlus; los ajustes son [[gc.serverrules|reglas del servidor]]."
+  }
+}

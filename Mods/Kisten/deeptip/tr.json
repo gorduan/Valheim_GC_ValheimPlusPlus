@@ -1,0 +1,72 @@
+{
+  "$locale": "tr",
+  "gc.kisten": {
+    "title": "Bağlı sandıklar ve tesis menüsü",
+    "short": "Bağlı sandıkların içeriği birlikte görünür; tesis menüsü eritme fırınlarını ve diğerlerini gösterir, ValheimPlus için sandık seçer.",
+    "body": "Mod üç özellik ekler:\n- [[gc.kisten.linked]]: birkaç sandık tek büyük bir depo olarak\n- [[gc.kisten.stationmenu]]: eritme fırınlarının ve diğerlerinin içeriğini gör, geri al ve doldur\n- ValheimPlus için [[gc.kisten.stationchests]] ve ayrıca [[gc.kisten.table|sandıklardan büyüleme masası]]\n\n**ValheimPlusPlus** paketine ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) aittir. Üç özelliğin hepsi [[gc.serverrules|sunucu kurallarıdır]] ve modun sunucuda da bulunmasını gerektirir; kendi dünyanda bu her zaman geçerlidir; sunucuda mod varsa tüm oyuncuların buna ihtiyacı vardır.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Bağlı sandıklar",
+    "short": "Alt+K sandıkları bir ana sandığa bağlar; birini aç, hepsinin içeriğini görürsün.",
+    "body": "Bir sandığa bak ve Alt+K'ya bas (ayarlanabilir): o [[gc.kisten.mainchest|ana sandık]] olur. Sonra katılacak her sandıkta aynı tuşa bas; bağlı bir sandıkta tekrar basmak o sandığı çıkarır. Grubun bir sandığını açtığında pencere tüm sandıkların yuvalarını alt alta gösterir ve her yerde alabilir, depolayabilir, sıralayabilir ve [[gc.schloesser.itemlock|kilitleyebilirsin]].\n\nHer sandık, mod bir gün olmasa bile kendi eşyalarını tutar; başkasının açık tuttuğu bir sandık görünümde yer almaz. Bağlı sandıklar bir [[gc.serverrules|sunucu kuralıdır]].",
+    "aliases": [
+      "Bağlı sandıklar",
+      "bağlı sandık",
+      "Sandıkları bağla"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Ana sandık",
+    "short": "Diğer sandıkların bağlandığı sandık; yuvaları ortak görünümde ilk sırada gelir.",
+    "body": "Her [[gc.kisten.linked|bağlı sandık]] grubunun tam olarak bir ana sandığı vardır ve bir ana sandık kendisi başka birine bağlanamaz. Yalnızca erişimin olan, aynı gizliliğe (herkese açık veya özel) sahip, aynı nazarlıkların içinde duran ve ana sandıktan en fazla {gc_kisten_linked_distance} uzakta olan inşa edilmiş sandıklar bağlanabilir.\n\nBir sandığın grubunu ışıklandırmak için Alt'a basılı tut ve ona bak: ana sandık turuncu, diğerleri yeşil. İmleç metni bağlı sandıkların sayısını belirtir.",
+    "aliases": [
+      "Ana sandık"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Tesis menüsü",
+    "short": "Eritme fırınlarında ve diğerlerinde Shift+E: içeriği gör, cevheri ve yakıtı geri al, hepsini ekle.",
+    "body": "Eritme fırını, yüksek fırın, kömür fırını, yel değirmeni, çıkrık veya eitr rafinerisi gibi bir üretim tesisini Shift+E ile kullan: menü kuyruğu ve yakıtı gösterir, orada bekleyen hammaddeyi, yakıtı veya ürünleri çıkarırsın ve “Hepsini ekle” onu envanterinden doldurur. Arı kovanlarında, kuş yuvalarında ve özsu çıkarıcılarda seviyeyi gösterir ve hasat eder; tek başına E her yerde her zamanki gibi çalışır.\n\nValheimPlus ile burada ayrıca [[gc.kisten.stationchests|giriş ve çıkış sandıklarını]], EpicLoot büyüleme masasında ise onun [[gc.kisten.table|malzemesi]] için sandıkları seçersin. Menü bir [[gc.serverrules|sunucu kuralıdır]].",
+    "aliases": [
+      "Tesis menüsü",
+      "İçerik ve sandıklar"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Giriş ve çıkış sandıkları",
+    "short": "ValheimPlus otomasyonu için tesis başına sandıklar: nereden doldurulacağı ve ürünün nereye gideceği.",
+    "body": "[[gc.kisten.stationmenu|Tesis menüsünde]] eritme fırınlarının ve diğerlerinin her hammaddesi ve yakıtı için [[gc.kisten.inputchests|giriş sandıkları]] ve ürünler için çıkış sandıkları seçersin; arı kovanlarının, kuş yuvalarının ve özsu çıkarıcıların yalnızca çıkış sandıkları vardır. Atama yoksa ValheimPlus eskisi gibi menzildeki her sandığı kullanır.\n\nİstersen atanan sandıklar menü açıkken parlar: girişler yeşil, çıkışlar kırmızı, ikisi birden mavi. Özellik ValheimPlus gerektirir ve bir [[gc.serverrules|sunucu kuralıdır]]; bununla EpicLoot [[gc.kisten.table|sandıklardan büyüleme masası]] da ödeme yapabilir."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Giriş sandıkları",
+    "short": "Bir tesisin veya büyüleme masasının, çevredeki tüm sandıklar yerine malzemesini aldığı sandıklar.",
+    "body": "Bir hammaddenin veya bir tesisin yakıtının giriş sandıkları varsa ValheimPlus otomasyonu onu yalnızca oralardan alır; ataması olmayanlar yine menzildeki her sandıktan gelir. EpicLoot büyüleme masasının tüm [[gc.kisten.table|malzeme]] için tek bir giriş sandığı kümesi vardır.\n\n[[gc.kisten.stationmenu|Tesis menüsünde]] “Seç”e ve sonra sandığa tıkla; sağ tık iptal eder. Sandık herkese açık olmalı, tesisle aynı nazarlıkların içinde bulunmalı ve en fazla {gc_kisten_stationchests_distance} uzakta olmalıdır; bir [[gc.kisten.linked|bağlı sandık]] tüm grubunu getirir. Alt+L ile [[gc.schloesser.chestlock|kilitlenmiş]] sandıklar asla sayılmaz.",
+    "aliases": [
+      "Giriş sandıkları",
+      "giriş sandığı"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Sandıklardan büyüleme masası",
+    "short": "EpicLoot büyüleme masası maliyetleri önce envanterinden, sonra sandıklardan öder.",
+    "body": "EpicLoot büyüleme masasında envanterinde malzeme, sikke veya rün yetmezse masa kalanı sandıklardan öder. Atama yoksa, ValheimPlus üretiminde (Craft from Chest) olduğu gibi, menzilindeki ve ayarlarına göre her sandığı kullanır; Craft from Chest kapalıysa envanterinde kalır. Masada Shift+E ile [[gc.kisten.inputchests|giriş sandıkları]] seçersen, Craft from Chest kapalı olsa bile yalnızca onlardan öder.\n\nAlt+L ile [[gc.schloesser.chestlock|kilitlenmiş]] sandıklar ve [[gc.schloesser.red|kırmızı kilitli]] eşyalar asla ödeme yapmaz. Sandıklardaki eşyalar kurban etme veya büyüleme listelerinde görünmez; yalnızca maliyetleri öderler.",
+    "aliases": [
+      "Büyüleme masası için malzeme"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Sandıklardan EpicLoot büyüleme masası",
+    "short": "Sunucu kuralı: EpicLoot büyüleme masası maliyetleri sandıklardan da ödeyebilir.",
+    "body": "Şu an {gc_kisten_stationchests_table}. Nasıl çalıştığı [[gc.kisten.table]] altında anlatılır. EpicLoot ve ValheimPlus, açık [[gc.kisten.stationchests|giriş ve çıkış sandıkları]] ve sunucuda da mod gerektirir; ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Bir tane sandıkta kalır",
+    "short": "Sunucu kuralı: ValheimPlus sandıklardan alırken her türden bir tane içeride kalır.",
+    "body": "Şu an {gc_kisten_keepone}. Sandıklardan üretirken, ateşlere, eritme fırınlarına, pişirme istasyonlarına, mayalandırıcılara ve kalkan jeneratörlerine yakıt eklerken, EpicLoot büyüleme masasında ve [[gc.kisten.stationchests|giriş ve çıkış sandıkları]] üzerinden her sandıkta her türden bir tane kalır. Böylece sandık neyin kendisine ait olduğunu hâlâ bilir ve hepsini yığınla ile sıralama o türü oraya geri koyar. Sonuncusu üretim için sayılmaz. Sandıkta o türden kırmızı [[gc.schloesser.itemlock|kilitli]] bir eşya varsa, kalanlar gidebilir. Kendin çıkardıkların ve “hepsini al” etkilenmez. Kuralın ne zaman uygulandığı altında ayarlanır: üretirken ve inşa ederken, makineler için, büyüleme masasında. ValheimPlus gerektirir; ayarlar [[gc.serverrules|sunucu kurallarıdır]]."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "cs",
+  "gc.basisessen": {
+    "title": "Menší hlad v základně (mod)",
+    "short": "Jídlo se u pracovního stolu a v dosahu strážce spotřebovává pomaleji.",
+    "body": "Mod přináší [[gc.basisessen.basefood|menší hlad v základně]]: v dosahu pracovního stolu nebo aktivního strážce vydrží tvé jídlo déle. Patří do balíčku **ValheimPlusPlus** ([[gc.kern.stufe|úroveň]] 4 „GC lehká“); potřebují ho server i všichni hráči a všechny jeho hodnoty jsou [[gc.serverrules|pravidla serveru]].\n\nProtože hru usnadňuje, přidává k [[gc.kern.bossscale|postupu bossů]] vyrovnání 1 % za každého poraženého bosse, dokud je zapnutý; počítá se nejvyšší hodnota ze všech běžících modů.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Menší hlad v základně",
+    "short": "Jídlo vydrží déle v dosahu pracovního stolu nebo aktivního strážce.",
+    "body": "V okruhu stavění [[valheim.station.workbench|pracovního stolu]] klesne tvá ztráta hladem o {gc_basisessen_basefood_workbench}, takže tvé [[valheim.food.food|jídlo]] vydrží déle; v dosahu aktivního strážce klesne o {gc_basisessen_basefood_ward}. 100 % znamená žádnou ztrátu hladem a pokud stojíš v obou oblastech, platí větší hodnota.\n\nVe výchozím nastavení se jako stanoviště počítá jen pracovní stůl a jen strážci, ke kterým máš [[gc.basisessen.basefood_access|přístup]]. Jiné mody, které mění dobu trvání jídla, například ValheimPlus, fungují dál; úspora se přičítá navíc."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Jen strážci s přístupem",
+    "short": "Hlad snižují jen tvoji vlastní nebo povolení strážci.",
+    "body": "Zapnuto: počítá se jen aktivní strážce, ke kterému máš přístup, tedy tvůj vlastní nebo takový, pro který jsi povolen. Vypnuto: počítá se každý aktivní strážce, i cizí. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  }
+}

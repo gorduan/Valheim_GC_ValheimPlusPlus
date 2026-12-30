@@ -1,0 +1,51 @@
+{
+  "$locale": "sk",
+  "gc.schloesser": {
+    "title": "Zámky",
+    "short": "Biely a červený zámok na predmety a zámok, ktorý drží truhly mimo automatiky ValheimPlus.",
+    "body": "Mod pridáva dve funkcie: [[gc.schloesser.itemlock|zámky predmetov]] s [[gc.schloesser.white|bielym]] a [[gc.schloesser.red|červeným zámkom]] a [[gc.schloesser.chestlock|zámok truhly proti automatike]]. S EpicLoot zámky chránia aj pri [[gc.schloesser.epicloot|Očarovacom stole]].\n\nPatrí do balíka **ValheimPlusPlus** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“). Zámky predmetov fungujú s modom len u teba, zámok truhly ho potrebuje aj na serveri; ak server mod má, potrebujú ho všetci hráči. Nastavíš ho v [[gc.option|menu GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Zamknúť predmety",
+    "short": "Alt+ľavý klik dá predmetu biely zámok, Alt+pravý klik červený.",
+    "body": "Podrž kláves zámku (momentálne {gc_schloesser_itemlock_key}) a klikni na predmet: ľavý klik nastaví alebo odstráni [[gc.schloesser.white|biely zámok]], pravý klik [[gc.schloesser.red|červený]]. Funguje to vo vlastnom inventári a v otvorených truhliach, vozíkoch a lodiach; ikona zámku v rohu miesta a riadok v popise to ukazujú.\n\nZafixované predmety si držia miesto: stohovanie a „Zobrať všetko“ ich nechajú na pokoji a po smrti sa vrátia [[gc.schloesser.itemlock_grave|na svoje miesto]]. Zámok zostane pri ukladaní, odkladaní, dvíhaní a vylepšovaní. S EpicLoot chráni aj pri [[gc.schloesser.epicloot|Očarovacom stole]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Biely zámok",
+    "short": "Predmet si drží miesto: neukladá sa ani netriedi a po smrti sa vráti na svoje miesto.",
+    "body": "Bielo zafixovaný predmet pri stohovaní nejde do truhiel (odkladanie stohov, držanie E, auto-stack ValheimPlus) a pri „Zobrať všetko“ z truhiel a vozidiel zostane ležať. Triedenie a ničenie ho nechajú na pokoji a pri vyprázdňovaní tvojho náhrobku sa vráti [[gc.schloesser.itemlock_grave|na svoje staré miesto]].\n\nVýroba a stavba ho smú spotrebovať; ak sa to nemá stať nikdy, použi [[gc.schloesser.red|červený zámok]]. Nové predmety rovnakého druhu predvolene pristanú v bielom stohu. Pri Očarovacom stole EpicLoot je [[gc.schloesser.epicloot|chránený]], ale smie tam hradiť náklady.",
+    "aliases": [
+      "Biely zámok"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Červený zámok",
+    "short": "Ako biely zámok, a výroba, vylepšovanie a stavba predmet nikdy nespotrebujú, ani z truhiel.",
+    "body": "Červeno zafixovaný predmet sa pri výrobe, vylepšovaní a stavbe nepočíta, ani cez „Craft from Chest“ z ValheimPlus, a zobrazenie množstva ho vynecháva. Stroje ValheimPlus ako zlievarne, pece alebo ohne ho z truhiel neberú. Inak platí všetko ako pri [[gc.schloesser.white|bielom zámku]].\n\nNové predmety rovnakého druhu predvolene dostanú vlastný stoh; ak aj pristanú v červenom stohu, sú tiež zamknuté. Pri Očarovacom stole EpicLoot červené predmety [[gc.schloesser.epicloot|nikdy neplatia]].",
+    "aliases": [
+      "Červený zámok"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Zámky pri Očarovacom stole",
+    "short": "S EpicLoot sa zamknuté predmety neponúkajú na obetovanie, rozobratie, identifikáciu ani ako zdroj run.",
+    "body": "Každé okno Očarovacieho stola EpicLoot, ktoré predmet spotrebuje alebo mu niečo vezme, vynecháva predmety s [[gc.schloesser.white|bielym]] alebo [[gc.schloesser.red|červeným zámkom]]: obetovanie, rozobratie očarovania, identifikáciu, vybratie runy a runy a runy sád ako zdroj. Očarovanie a zdokonaľovanie zafixovaného predmetu zostáva povolené, lebo sa predmet mení, nespotrebúva.\n\nPri platení platí to isté ako pri výrobe: bielo zafixované predmety smú hradiť náklady, červeno zafixované nikdy. Bez EpicLoot sa nič nemení."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Po smrti na staré miesto",
+    "short": "Pri vyprázdňovaní vlastného náhrobku sa všetky predmety vrátia na svoje pôvodné miesto.",
+    "body": "To platí aj pre hotbar (1–8). Ak na danom mieste leží už niečo iné, presunie sa na voľné miesto, podľa možnosti mimo hotbaru. Ak žiadne nie je voľné, zafixované predmety si vymenia miesta a vytlačený predmet zostane v náhrobku; nezafixované predmety potom nič nevytlačia. Nasadené predmety a questové predmety týmto spôsobom do náhrobku nikdy nejdú. Správa uvedie, koľko predmetov sa vrátilo a koľko sa premiestnilo; čo sa už nezmestí do inventára, zostane v náhrobku ako vo vanille."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Zamknúť truhly pre automatiku",
+    "short": "Alt+L zamkne truhlu pre stroje ValheimPlus, výrobu z truhiel a auto-stack.",
+    "body": "Pozri sa na postavenú truhlu a stlač Alt+L (nastaviteľné): je zamknutá pre automatiku a druhé stlačenie ju uvoľní. ValheimPlus z nej potom neberie palivo ani rudu, neukladá do nej produkty a nepoužíva ju na Craft from Chest a auto-stack; aj mody GC ju nechajú na pokoji. Text pri nasmerovaní na truhlu ukazuje „Zamknuté pre automatiku“.\n\nZámok je [[gc.serverrules|pravidlo servera]] a potrebuje mod aj na serveri; v menu sa uvádza len s ValheimPlus.",
+    "aliases": [
+      "Zámok automatiky",
+      "Zamknuté pre automatiku"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$locale": "is",
+  "gc.schloesser": {
+    "title": "Lásar",
+    "short": "Hvítir og rauðir lásar fyrir hluti og lás sem heldur kistum frá sjálfvirkni ValheimPlus.",
+    "body": "Modið bætir við tveimur eiginleikum: [[gc.schloesser.itemlock|hlutalásum]] með [[gc.schloesser.white|hvíta]] og [[gc.schloesser.red|rauða lásnum]], og [[gc.schloesser.chestlock|kistulásnum gegn sjálfvirkni]]. Með EpicLoot vernda lásarnir líka við [[gc.schloesser.epicloot|galdurborðið]].\n\nÞað tilheyrir pakkanum **ValheimPlusPlus** ([[gc.kern.stufe|stig]] 2 „Vanilla“). Hlutalásar virka með modinu aðeins hjá þér, kistulásinn þarf það líka á netþjóninum; ef netþjónninn hefur modið þurfa allir spilarar það. Stilltu það í [[gc.option|GC Option valmyndinni]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Læsa hlutum",
+    "short": "Alt+vinstri smellur setur hvítan lás á hlut, Alt+hægri smellur rauðan.",
+    "body": "Haltu lyklinum fyrir lás inni (núna {gc_schloesser_itemlock_key}) og smelltu á hlut: vinstri smellur setur eða fjarlægir [[gc.schloesser.white|hvíta lásinn]], hægri smellur [[gc.schloesser.red|þann rauða]]. Þetta virkar í þinni eigin eignaskrá og í opnum kistum, kerrum og skipum; lástákn í horni plássins og lína í ábendingunni sýna það.\n\nLæstir hlutir halda plássi sínu: hrúgun og „Taka allt“ láta þá í friði, og eftir dauða fara þeir aftur [[gc.schloesser.itemlock_grave|í sitt pláss]]. Lásinn lifir af vistun, að henda, taka upp og uppfæra. Með EpicLoot verndar hann líka við [[gc.schloesser.epicloot|galdurborðið]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Hvítur lás",
+    "short": "Hluturinn heldur plássi sínu: hann er ekki geymdur eða raðaður og fer aftur í sitt pláss eftir dauða.",
+    "body": "Hvítlæstur hlutur er ekki hrúgaður í kistur (bæta við hrúgur, E haldið inni, sjálfvirk hrúga ValheimPlus) og helst kyrr við „Taka allt“ úr kistum og farartækjum. Röðun og eyðing láta hann í friði, og þegar þú tæmir legsteininn þinn fer hann aftur [[gc.schloesser.itemlock_grave|í sitt gamla pláss]].\n\nSmíði og bygging mega nota hann; ef það má aldrei gerast, notaðu [[gc.schloesser.red|rauða lásinn]]. Sjálfgefið fara nýir hlutir af sömu gerð í hvíta stafla. Við EpicLoot galdurborðið er hann [[gc.schloesser.epicloot|varinn]] en má greiða kostnað þar.",
+    "aliases": [
+      "hvítur lás"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Rauður lás",
+    "short": "Eins og hvíti lásinn, og smíði, uppfærsla og bygging nota hlutinn aldrei, ekki einu sinni úr kistum.",
+    "body": "Rauðlæstur hlutur telst ekki með við smíði, uppfærslu og byggingu, ekki einu sinni gegnum ValheimPlus „Craft from Chest“, og magnbirtingin sleppir honum. ValheimPlus vélar eins og bræðsluofnar, ofnar eða eldar taka hann ekki úr kistum. Allt annað er eins og með [[gc.schloesser.white|hvíta lásinn]].\n\nSjálfgefið fá nýir hlutir af sömu gerð eigin stafla; ef þeir fara í rauða stafla eru þeir líka læstir. Við EpicLoot galdurborðið [[gc.schloesser.epicloot|greiða]] rauðlæstir hlutir aldrei.",
+    "aliases": [
+      "rauður lás"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Lásar við galdurborðið",
+    "short": "Með EpicLoot eru læstir hlutir ekki boðnir til fórnar, afgaldrunar, auðkenningar eða sem rúnauppspretta.",
+    "body": "Hver gluggi EpicLoot galdurborðsins sem eyðir hlut eða tekur eitthvað úr honum sleppir hlutum með [[gc.schloesser.white|hvítum]] eða [[gc.schloesser.red|rauðum lás]]: fórn, afgaldrun, auðkenning, rúnavinnsla, og rúnir og settrúnir sem uppspretta. Að töfra og efla læstan hlut helst leyft, því hlutnum er breytt, ekki eytt.\n\nGreiðsla virkar eins og við smíði: hvítlæstir hlutir mega greiða kostnað, rauðlæstir aldrei. Án EpicLoot breytist ekkert."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Aftur í sitt pláss eftir dauða",
+    "short": "Þegar þú tæmir þinn eigin legstein fara allir hlutir aftur í sitt gamla pláss.",
+    "body": "Þetta á líka við um flýtirimilinn (1–8). Ef eitthvað annað liggur í plássinu færist það í laust pláss, helst utan flýtirimilsins. Ef ekkert er laust skipta læstir hlutir um pláss og hluturinn sem er færður til helst í legsteininum; hlutir sem eru ekki læstir færa þá ekkert til. Hlutir sem þú berð og verkefnahlutir fara aldrei í legsteininn þannig. Skilaboð segja hversu margir hlutir komu aftur og hversu margir voru færðir; það sem passar ekki lengur í eignaskrána þína helst í legsteininum eins og í vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Læsa kistum fyrir sjálfvirkni",
+    "short": "Alt+L læsir kistu fyrir vélum ValheimPlus, smíði úr kistum og sjálfvirkri hrúgu.",
+    "body": "Horfðu á byggða kistu og ýttu á Alt+L (stillanlegt): hún er læst fyrir sjálfvirkni, og önnur ýting leysir hana. ValheimPlus tekur þá hvorki eldsneyti né málmgrýti úr henni né setur afurðir í hana, og notar hana ekki fyrir Craft from Chest og sjálfvirka hrúgu; GC modin láta hana líka í friði. Sveimitexti kistunnar sýnir „Læst fyrir sjálfvirkni“.\n\nLásinn er [[gc.serverrules|netþjónaregla]] og þarf modið líka á netþjóninum; valmyndin telur hann aðeins upp með ValheimPlus.",
+    "aliases": [
+      "sjálfvirknilás",
+      "Læst fyrir sjálfvirkni"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$locale": "sr",
+  "gc.kisten": {
+    "title": "Povezani sanduci i meni zgrada",
+    "short": "Povezani sanduci zajedno prikazuju sadržaj; meni zgrada prikazuje topionice i ostalo i bira sanduke za ValheimPlus.",
+    "body": "Mod dodaje tri funkcije:\n- [[gc.kisten.linked|Povezani sanduci]]: više sanduka kao jedno veliko skladište\n- [[gc.kisten.stationmenu|Meni zgrada]]: vidi, vraćaj i puni sadržaj topionica i ostalog\n- [[gc.kisten.stationchests|Sanduci ulaza i izlaza]] za ValheimPlus, plus [[gc.kisten.table|sto za očaravanje iz sanduka]]\n\nPripada paketu **ValheimPlusPlus** ([[gc.kern.stufe|nivo]] 3 „Vanilla+“). Sve tri funkcije su [[gc.serverrules|pravila servera]] i traže mod i na serveru, što je u tvom sopstvenom svetu uvek slučaj; ako server ima mod, trebaju ga svi igrači.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Povezani sanduci",
+    "short": "Alt+K povezuje sanduke sa glavnim sandukom; otvoriš li jedan od njih, vidiš sadržaj svih.",
+    "body": "Pogledaj sanduk i pritisni Alt+K (podesivo): postaje [[gc.kisten.mainchest|glavni sanduk]]. Zatim pritisni isti taster na svakom sanduku koji treba da se pridruži; ponovni pritisak na povezanom sanduku ga razdvaja. Kad otvoriš sanduk iz grupe, prozor prikazuje mesta svih sanduka jedno ispod drugog, a možeš da uzimaš, odlažeš, sortiraš i [[gc.schloesser.itemlock|zaključavaš]] bilo gde.\n\nSvaki sanduk zadržava svoje predmete, čak i ako mod jednom nedostaje; sanduk koji neko drugi trenutno ima otvoren nedostaje u prikazu. Povezani sanduci su [[gc.serverrules|pravilo servera]].",
+    "aliases": [
+      "povezani sanduci",
+      "povezani sanduk",
+      "poveži sanduke"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Glavni sanduk",
+    "short": "Sanduk za koji se vezuju drugi sanduci; njegova mesta su prva u zajedničkom prikazu.",
+    "body": "Svaka grupa [[gc.kisten.linked|povezanih sanduka]] ima tačno jedan glavni sanduk, a glavni sanduk se ne može sam vezati za drugi. Povezati se mogu samo sagrađeni sanduci iste privatnosti (javni ili privatni) na koje imaš pristup, unutar istih zaštitnih kamenova i najviše {gc_kisten_linked_distance} od glavnog sanduka.\n\nDrži Alt i pogledaj sanduk da bi zasvetlela njegova grupa: glavni sanduk narandžasto, ostali zeleno. Tekst pri nailasku mišem navodi broj povezanih sanduka.",
+    "aliases": [
+      "glavni sanduk"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Meni zgrada",
+    "short": "Shift+E kod topionica i ostalog: vidi sadržaj, vrati rudu i gorivo, dodaj sve.",
+    "body": "Koristi proizvodnu zgradu poput topionice, visoke peći, ugljenare, vetrenjače, preslice ili Eitr rafinerije sa Shift+E: meni prikazuje red čekanja i gorivo, vadiš sirovine, gorivo ili proizvode koji tamo čekaju, a „Dodaj sve“ dopunjava iz tvog inventara. Kod košnica, ptičjih gnezda i vađenja soka prikazuje nivo punjenja i bere; samo E svuda radi kao i obično.\n\nUz ValheimPlus ovde biraš i [[gc.kisten.stationchests|sanduke ulaza i izlaza]], a kod EpicLoot stola za očaravanje sanduke za njegov [[gc.kisten.table|materijal]]. Meni je [[gc.serverrules|pravilo servera]].",
+    "aliases": [
+      "meni zgrada",
+      "sadržaj i sanduci"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Sanduci ulaza i izlaza",
+    "short": "Sanduci po zgradi za automatiku ValheimPlus-a: odakle se puni i kuda ide prinos.",
+    "body": "U [[gc.kisten.stationmenu|meniju zgrada]] biraš za topionice i ostalo po sirovini i za gorivo [[gc.kisten.inputchests|sanduke ulaza]], plus sanduke izlaza za proizvode; košnice, ptičja gnezda i vađenje soka imaju samo sanduke izlaza. Bez dodele ValheimPlus koristi sve sanduke u dometu kao i do sada.\n\nDodeljeni sanduci po želji svetle dok je meni otvoren: ulaz zeleno, izlaz crveno, oba plavo. Funkcija traži ValheimPlus i [[gc.serverrules|pravilo servera]] je; uz nju može da plaća i EpicLoot [[gc.kisten.table|sto za očaravanje iz sanduka]]."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Sanduci ulaza",
+    "short": "Sanduci iz kojih zgrada ili sto za očaravanje uzima materijal, umesto iz svih sanduka unaokolo.",
+    "body": "Ako sirovina ili gorivo zgrade imaju sanduke ulaza, automatika ValheimPlus-a ih uzima samo iz njih; ono što nema dodelu i dalje stiže iz svih sanduka u dometu. EpicLoot sto za očaravanje ima jedan skup sanduka ulaza za sav [[gc.kisten.table|materijal]].\n\nU [[gc.kisten.stationmenu|meniju zgrada]] klikni „Izaberi“ pa na sanduk; desni klik prekida. Sanduk mora biti javan, unutar istih zaštitnih kamenova kao zgrada i najviše {gc_kisten_stationchests_distance} daleko; [[gc.kisten.linked|povezani sanduk]] donosi celu svoju grupu. Sanduci [[gc.schloesser.chestlock|zaključani]] sa Alt+L nikad se ne računaju.",
+    "aliases": [
+      "sanduci ulaza",
+      "sanduk ulaza"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Sto za očaravanje iz sanduka",
+    "short": "EpicLoot sto za očaravanje plaća troškove prvo iz inventara, zatim iz sanduka.",
+    "body": "Ako tvom inventaru kod EpicLoot stola za očaravanje nedostaje materijala, novčića ili runa, sto plaća ostatak iz sanduka. Bez dodele koristi, kao ValheimPlus pri izradi (Craft from Chest), sve sanduke u njegovom dometu i po njegovim podešavanjima; ako je Craft from Chest isključeno, ostaje se na inventaru. Ako kod stola izabereš [[gc.kisten.inputchests|sanduke ulaza]] sa Shift+E, plaća samo iz njih, čak i kad je Craft from Chest isključeno.\n\nSanduci [[gc.schloesser.chestlock|zaključani]] sa Alt+L i [[gc.schloesser.red|crveno zaključani]] predmeti nikad ne plaćaju. Predmeti iz sanduka ne pojavljuju se u listama za žrtvovanje ili začaravanje, samo nose troškove.",
+    "aliases": [
+      "materijal za sto za očaravanje"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoot sto za očaravanje iz sanduka",
+    "short": "Pravilo servera: EpicLoot sto za očaravanje sme da plaća troškove i iz sanduka.",
+    "body": "Trenutno {gc_kisten_stationchests_table}. Kako to teče opisano je pod [[gc.kisten.table]]. Traži EpicLoot i ValheimPlus, uključene [[gc.kisten.stationchests|sanduke ulaza i izlaza]] i mod i na serveru; podešavanje je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Jedan ostaje u sanduku",
+    "short": "Pravilo servera: kad ValheimPlus uzima iz sanduka, po jedan komad svake vrste ostaje unutra.",
+    "body": "Trenutno {gc_kisten_keepone}. Pri izradi iz sanduka, dopunjavanju vatre, topionica, kuvala, bureta za fermentaciju i generatora štita, kod EpicLoot stola za očaravanje i preko [[gc.kisten.stationchests|sanduka ulaza i izlaza]], po jedan komad svake vrste ostaje u svakom sanduku. Tako sanduk i dalje zna šta mu pripada, a odlaganje gomila i sortiranje vraćaju tu vrstu tamo. Poslednji komad se pri izradi ne računa. Ako u sanduku leži crveno [[gc.schloesser.itemlock|zaključan]] komad te vrste, ostatak sme da ode. Ono što sam vadiš i „uzmi sve“ nisu pogođeni. Kada pravilo važi podešava se ispod njega: pri izradi i gradnji, kod mašina, kod stola za očaravanje. Traži ValheimPlus; podešavanja su [[gc.serverrules|pravila servera]]."
+  }
+}

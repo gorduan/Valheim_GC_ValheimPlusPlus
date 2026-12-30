@@ -1,0 +1,51 @@
+{
+  "$locale": "es",
+  "gc.schloesser": {
+    "title": "Candados",
+    "short": "Candados blanco y rojo para objetos y un bloqueo que mantiene los cofres fuera de la automatización de ValheimPlus.",
+    "body": "El mod añade dos funciones: [[gc.schloesser.itemlock|candados de objetos]] con el [[gc.schloesser.white|candado blanco]] y el [[gc.schloesser.red|candado rojo]], y el [[gc.schloesser.chestlock|bloqueo de cofres contra la automatización]]. Con EpicLoot, los candados también protegen en la [[gc.schloesser.epicloot|mesa de encantamiento]].\n\nPertenece al paquete **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 2 “Vanilla”). Los candados de objetos funcionan con el mod solo en tu lado; el bloqueo de cofres también lo necesita en el servidor; si el servidor tiene el mod, todos los jugadores lo necesitan. Configúralo en el [[gc.option|menú GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Bloquear objetos",
+    "short": "Alt+clic izquierdo pone un candado blanco en un objeto, Alt+clic derecho uno rojo.",
+    "body": "Mantén la tecla de candado (ahora {gc_schloesser_itemlock_key}) y haz clic en un objeto: el clic izquierdo pone o quita el [[gc.schloesser.white|candado blanco]]; el derecho, el [[gc.schloesser.red|rojo]]. Esto funciona en tu propio inventario y en cofres, carros y barcos abiertos; un icono de candado en la esquina de la casilla y una línea en el tooltip lo indican.\n\nLos objetos bloqueados conservan su casilla: apilar y “Coger todo” los dejan en paz, y tras la muerte vuelven [[gc.schloesser.itemlock_grave|a su casilla]]. El candado se mantiene al guardar, soltar, recoger y mejorar. Con EpicLoot también protege en la [[gc.schloesser.epicloot|mesa de encantamiento]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Candado blanco",
+    "short": "El objeto conserva su casilla: no se guarda ni se ordena y vuelve a su casilla tras la muerte.",
+    "body": "Un objeto con candado blanco no se apila en los cofres (colocar montones, mantener E, apilado automático de ValheimPlus) y se queda donde está al usar “Coger todo” en cofres y vehículos. Ordenar y destruir lo dejan en paz, y cuando vacías tu lápida vuelve [[gc.schloesser.itemlock_grave|a su casilla anterior]].\n\nLa elaboración y la construcción pueden consumirlo; si eso no debe ocurrir nunca, usa el [[gc.schloesser.red|candado rojo]]. De forma predeterminada, los objetos nuevos del mismo tipo van a la pila blanca. En la mesa de encantamiento de EpicLoot está [[gc.schloesser.epicloot|protegido]], pero allí puede pagar costes.",
+    "aliases": [
+      "Candado blanco"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Candado rojo",
+    "short": "Como el candado blanco, y la elaboración, la mejora y la construcción nunca usan el objeto, ni siquiera de los cofres.",
+    "body": "Un objeto con candado rojo no cuenta para elaborar, mejorar ni construir, ni siquiera mediante “Craft from Chest” de ValheimPlus, y el indicador de cantidad lo omite. Las máquinas de ValheimPlus, como hornos de fundición, hornos o fuegos, no lo toman de los cofres. Todo lo demás es como con el [[gc.schloesser.white|candado blanco]].\n\nDe forma predeterminada, los objetos nuevos del mismo tipo reciben una pila propia; si acaban en la pila roja, también quedan bloqueados. En la mesa de encantamiento de EpicLoot, los objetos con candado rojo [[gc.schloesser.epicloot|nunca pagan]].",
+    "aliases": [
+      "Candado rojo"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Candados en la mesa de encantamiento",
+    "short": "Con EpicLoot, los objetos bloqueados no se ofrecen para sacrificar, desencantar, identificar ni como fuente de runas.",
+    "body": "Cada ventana de la mesa de encantamiento de EpicLoot que consume un objeto o le quita algo omite los objetos con [[gc.schloesser.white|candado blanco]] o [[gc.schloesser.red|candado rojo]]: sacrificar, desencantar, identificar, extraer runas, y runas y runas de conjunto como fuente. Encantar y potenciar un objeto bloqueado siguen permitidos, porque el objeto se modifica, no se consume.\n\nPagar funciona como al elaborar: los objetos con candado blanco pueden pagar costes; los de candado rojo, nunca. Sin EpicLoot no cambia nada."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "De vuelta a su casilla tras la muerte",
+    "short": "Al vaciar tu propia lápida, todos los objetos vuelven a su antigua casilla.",
+    "body": "Esto incluye la barra rápida (1–8). Si en la casilla hay otra cosa, esta pasa a una casilla libre, fuera de la barra rápida si es posible. Si no hay ninguna, los objetos bloqueados intercambian su sitio y el objeto desplazado se queda en la lápida; los objetos no bloqueados entonces no desplazan nada. Los objetos equipados y los objetos de misión nunca van a la lápida de esta forma. Un mensaje indica cuántos objetos han vuelto y cuántos se han recolocado; lo que ya no cabe en tu inventario se queda en la lápida, como en vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Bloquear cofres para la automatización",
+    "short": "Alt+L bloquea un cofre para las máquinas de ValheimPlus, la elaboración desde cofres y el apilado automático.",
+    "body": "Mira un cofre construido y pulsa Alt+L (configurable): queda bloqueado para la automatización, y una segunda pulsación lo libera. ValheimPlus ya no saca combustible ni mineral de él, no le añade productos y no lo usa para Craft from Chest ni para el apilado automático; los mods GC tampoco lo tocan. El texto emergente del cofre muestra “Bloqueado para la automatización”.\n\nEl bloqueo es una [[gc.serverrules|regla del servidor]] y necesita el mod también en el servidor; el menú solo lo muestra con ValheimPlus.",
+    "aliases": [
+      "Bloqueo de automatización",
+      "Bloqueado para la automatización"
+    ]
+  }
+}

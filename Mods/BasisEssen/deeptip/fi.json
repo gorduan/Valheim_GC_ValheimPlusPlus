@@ -1,0 +1,21 @@
+{
+  "$locale": "fi",
+  "gc.basisessen": {
+    "title": "Vähemmän nälkää tukikohdassa (modi)",
+    "short": "Ruoka kuluu hitaammin työpöydän lähellä ja suojeluskiven alueella.",
+    "body": "Modi tuo [[gc.basisessen.basefood|vähemmän nälkää tukikohdassa]]: työpöydän tai aktiivisen suojeluskiven alueella ruokasi kestää pidempään. Se kuuluu **ValheimPlusPlus**-pakettiin ([[gc.kern.stufe|taso]] 4 ”GC-kevyt”); palvelin ja kaikki pelaajat tarvitsevat sen, ja kaikki sen arvot ovat [[gc.serverrules|palvelimen sääntöjä]].\n\nKoska se tekee pelistä helpomman, se lisää [[gc.kern.bossscale|pomojen etenemiseen]] 1 %:n tasoituksen jokaista kukistettua pomoa kohti niin kauan kuin se on päällä; korkein kaikista käynnissä olevista modeista tuleva arvo lasketaan.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Vähemmän nälkää tukikohdassa",
+    "short": "Ruoka kestää pidempään työpöydän tai aktiivisen suojeluskiven alueella.",
+    "body": "[[valheim.station.workbench|Työpöydän]] rakennussäteellä nälän kuluminen vähenee {gc_basisessen_basefood_workbench}, joten [[valheim.food.food|ruokasi]] kestää pidempään; aktiivisen suojeluskiven alueella se vähenee {gc_basisessen_basefood_ward}. 100 % tarkoittaa, ettei nälkää kulu lainkaan, ja jos seisot molemmilla alueilla, suurempi arvo pätee.\n\nOletuksena vain työpöytä lasketaan asemaksi, ja vain suojeluskivet, joihin sinulla on [[gc.basisessen.basefood_access|pääsy]]. Muut modit, jotka muuttavat ruoan kestoa, kuten ValheimPlus, toimivat edelleen; säästö tulee niiden päälle."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Vain suojeluskivet, joihin on pääsy",
+    "short": "Vain omat tai sallitut suojeluskivet vähentävät nälkää.",
+    "body": "Päällä: vain aktiivinen suojeluskivi, johon sinulla on pääsy, lasketaan eli oma tai sellainen, jolle sinulla on lupa. Pois päältä: jokainen aktiivinen suojeluskivi lasketaan, myös toisen pelaajan. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "no",
+  "gc.basisessen": {
+    "title": "Mindre sult i basen (modd)",
+    "short": "Maten varer lenger ved en sløydbenk og innenfor en verge.",
+    "body": "Modden gir [[gc.basisessen.basefood|mindre sult i basen]]: innenfor rekkevidden til en sløydbenk eller en aktiv verge varer maten din lenger. Den hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 4 «GC lett»); serveren og alle spillere trenger den, og alle verdiene er [[gc.serverrules|serverregler]].\n\nSiden den gjør spillet enklere, legger den til en kompensasjon på 1 % per beseiret boss i [[gc.kern.bossscale|bossprogresjonen]] så lenge den er slått på; den høyeste verdien blant alle moddene som kjører, teller.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Mindre sult i basen",
+    "short": "Maten varer lenger innenfor rekkevidden til en sløydbenk eller en aktiv verge.",
+    "body": "Innenfor byggeradiusen til en [[valheim.station.workbench|sløydbenk]] synker sultetapet ditt med {gc_basisessen_basefood_workbench}, så [[valheim.food.food|maten]] din varer lenger; innenfor en aktiv verge synker det med {gc_basisessen_basefood_ward}. 100 % betyr ikke noe sultetap i det hele tatt, og står du i begge områdene, teller den største verdien.\n\nSom standard teller bare sløydbenken som stasjon, og bare verger du har [[gc.basisessen.basefood_access|tilgang]] til. Andre modder som endrer varigheten på mat, for eksempel ValheimPlus, fungerer fortsatt; besparelsen kommer i tillegg."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Bare verger med tilgang",
+    "short": "Bare dine egne eller tillatte verger reduserer sulten.",
+    "body": "På: Bare en aktiv verge du har tilgang til teller, altså din egen eller en der du står som tillatt. Av: Alle aktive verger teller, også andres. Innstillingen er en [[gc.serverrules|serverregel]]."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$locale": "is",
+  "gc.baeume": {
+    "title": "Tré vaxa aftur",
+    "short": "Trjástubbar vaxa aftur í tré eftir vaxtartíma græðlings.",
+    "body": "Modið lætur felld tré [[gc.baeume.treeregrow|vaxa aftur]]: eftir biðtímann breytist stubburinn aftur í sama tré. Það tilheyrir pakkanum **ValheimPlusPlus** ([[gc.kern.stufe|stig]] 4 „GC létt“), og netþjónninn og allir spilarar þurfa það.\n\nRofinn og biðtímarnir eru [[gc.serverrules|netþjónareglur]]; aðeins [[gc.baeume.treeregrowhover|tíminn sem eftir er á stubbum]] er undir þér komið.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Tré vaxa aftur",
+    "short": "Stubbar breytast aftur í sama tré eftir vaxtartíma græðlings þess.",
+    "body": "Þegar tré er fellt man stubburinn þess hvaða tré stóð þar og lætur það birtast aftur með vaxtarhreyfingu eftir biðtímann. Biðtíminn er sá sem samsvarandi græðlingur hefur í leiknum; tré án græðlings, til dæmis í [[valheim.biome.swamp|mýrinni]] eða [[valheim.biome.ashlands|Gjóskulöndum]], þurfa {gc_baeume_treeregrow_fallback}, og [[gc.baeume.treeregrow_override|fastur biðtími]] kemur í stað beggja. Tíminn líður í leiktíma og er geymdur í stubbnum, jafnvel yfir endurræsingar.\n\nEf þú fjarlægir stubbinn eða byggir eitthvað beint á honum vex ekkert aftur. Stubbar úr heimsmyndun haldast stubbar."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fastur biðtími",
+    "short": "0 notar vaxtartíma græðlingsins; yfir 0 gildir þessi leiktími um öll tré.",
+    "body": "Núna {gc_baeume_treeregrow_override}. Við 0 bíður hver stubbur jafn lengi og græðlingur trésins hans; ef annað mod breytir þeim tíma gildir gildi þess. Yfir 0 gildir tíminn um öll tré, líka þau án græðlings; einn Valheim dagur varir í 30 mínútur. Fastir tímar breytast um [[gc.baeume.treeregrow_spread|tilviljunarkennda dreifingu]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Tilviljunarkennd dreifing",
+    "short": "Breytir föstum biðtímum svo ekki vaxi öll tré aftur í einu.",
+    "body": "Núna {gc_baeume_treeregrow_spread}; 0,25 þýðir plús eða mínus 25 %. Hún gildir um [[gc.baeume.treeregrow_override|fasta biðtímann]] og tímann án græðlings, því tímar græðlinga hafa nú þegar eigið svið."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Tími sem eftir er á stubbum",
+    "short": "Sveimitexti stubbs sýnir hvenær tréð vex aftur.",
+    "body": "Þegar þú horfir á stubb birtist staða hans eins og á plöntum: tíminn sem eftir er, „vex aftur þá og þegar“ eða „hindrað af byggingarhluta“. Stubbar sem [[gc.baeume.treeregrow|vaxa ekki aftur]] sýna ekkert af þessu. Þessi birting er þín eigin stilling."
+  }
+}

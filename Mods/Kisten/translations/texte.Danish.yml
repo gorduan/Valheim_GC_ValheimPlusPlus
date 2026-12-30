@@ -1,0 +1,9 @@
+# texte.Danish.yml - Danish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Én bliver i kisten"
+vpp_t_keepone_desc: "Når ValheimPlus tager fra kister (fremstilling, bål, smelteværker, madlavningsstationer, gæringstanke, fortryllelsesbord, indgangs- og udgangskister), bliver ét af hver slags i kisten, til sortering og stak alt."
+vpp_t_keepone_craft_name: "… ved fremstilling og konstruering"
+vpp_t_keepone_craft_desc: "Også når du fremstiller eller konstruerer fra kister (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… ved maskiner"
+vpp_t_keepone_machines_desc: "Også når bål, smelteværker, madlavningsstationer, gæringstanke og skjoldgeneratorer genopfylder fra kister, også via indgangs- og udgangskister."
+vpp_t_keepone_table_name: "… ved fortryllelsesbordet"
+vpp_t_keepone_table_desc: "Også når EpicLoot-fortryllelsesbordet betaler fra kister."

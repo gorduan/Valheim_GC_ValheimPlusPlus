@@ -1,0 +1,18 @@
+{
+  "$locale": "it",
+  "gc.stackfix": {
+    "title": "Correzione automatica delle pile per ValheimPlus",
+    "short": "L'auto-stack di ValheimPlus deposita anche armature, gioielli e oggetti EpicLoot; la barra rapida resta protetta.",
+    "body": "La mod aggiunge due funzioni: il [[gc.stackfix.stackfix|deposito di armature, gioielli e materiali EpicLoot]], che funziona solo con ValheimPlus, e la [[gc.stackfix.hotbar|protezione della barra rapida]]. Fa parte del pacchetto **ValheimPlusPlus** ([[gc.kern.stufe|livello]] 3 “Vanilla+”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nImpostala nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Depositare armature, gioielli e materiali EpicLoot",
+    "short": "L'auto-stack di ValheimPlus rimette armature, scudi, gioielli e materiali EpicLoot negli scrigni corrispondenti.",
+    "body": "Se ValheimPlus è impostato per ignorare l'equipaggiamento durante l'auto-stack, salta ogni oggetto equipaggiabile, quindi gli oggetti EpicLoot non arrivano mai nello scrigno, nemmeno se contiene lo stesso oggetto. Con questa funzione armature, scudi e gioielli, anche magici, finiscono di nuovo negli scrigni che contengono lo stesso oggetto. Lo stesso vale per i materiali EpicLoot come polvere, essenze, reagenti, pietre runiche e pietre di frammento, che ValheimPlus scambia per munizioni a causa di un'etichetta.\n\nArmi, strumenti, torce e vere munizioni seguono ancora l'impostazione di ValheimPlus. Gli oggetti equipaggiati, se vuoi la [[gc.stackfix.hotbar|barra rapida]] e gli [[gc.schloesser.itemlock|oggetti bloccati]] restano nel tuo inventario."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Proteggi la barra rapida",
+    "short": "Gli oggetti nella riga superiore dell'inventario non vengono mai impilati negli scrigni.",
+    "body": "Vale per ogni impilamento dal tuo inventario agli scrigni, con o senza ValheimPlus: il pulsante “Deposita oggetti”, tenere premuto E su uno scrigno e l'auto-stack di ValheimPlus. Così strumenti, armi e cibo sui tasti da 1 a 8 restano con te. Proteggi i singoli oggetti ovunque con i [[gc.schloesser.itemlock|lucchetti]]."
+  }
+}

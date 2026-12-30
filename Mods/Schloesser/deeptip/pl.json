@@ -1,0 +1,51 @@
+{
+  "$locale": "pl",
+  "gc.schloesser": {
+    "title": "Kłódki",
+    "short": "Biała i czerwona kłódka dla przedmiotów oraz blokada, która chroni skrzynie przed automatyką ValheimPlus.",
+    "body": "Mod dodaje dwie funkcje: [[gc.schloesser.itemlock|blokady przedmiotów]] z [[gc.schloesser.white|białą]] i [[gc.schloesser.red|czerwoną kłódką]] oraz [[gc.schloesser.chestlock|blokadę skrzyń przed automatyką]]. Z EpicLoot kłódki chronią także przy [[gc.schloesser.epicloot|stole do zaklęć]].\n\nNależy do pakietu **ValheimPlusPlus** ([[gc.kern.stufe|poziom]] 2 „Vanilla”). Blokady przedmiotów działają, gdy mod masz tylko ty, blokada skrzyń wymaga go także na serwerze; jeśli serwer ma moda, potrzebują go wszyscy gracze. Ustawiasz go w [[gc.option|menu GC Option]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Blokowanie przedmiotów",
+    "short": "Alt+lewy przycisk myszy nakłada na przedmiot białą kłódkę, Alt+prawy czerwoną.",
+    "body": "Przytrzymaj klawisz kłódki (obecnie {gc_schloesser_itemlock_key}) i kliknij przedmiot: lewy przycisk nakłada lub zdejmuje [[gc.schloesser.white|białą kłódkę]], prawy [[gc.schloesser.red|czerwoną]]. Działa to we własnym ekwipunku oraz w otwartych skrzyniach, wózkach i statkach; widać to po ikonie kłódki w rogu miejsca i po wierszu w opisie.\n\nZablokowane przedmioty zachowują swoje miejsce: układanie w stosy i „Weź wszystko” je pomijają, a po śmierci wracają [[gc.schloesser.itemlock_grave|na swoje miejsce]]. Kłódka zostaje przy zapisie, upuszczeniu, podniesieniu i ulepszeniu. Z EpicLoot chroni także przy [[gc.schloesser.epicloot|stole do zaklęć]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Biała kłódka",
+    "short": "Przedmiot zachowuje swoje miejsce: nie jest odkładany ani sortowany i po śmierci wraca na miejsce.",
+    "body": "Przedmiot z białą kłódką nie jest układany w stosy w skrzyniach („Umieść stosy”, przytrzymanie E, auto-stack z ValheimPlus) i zostaje na miejscu przy „Weź wszystko” ze skrzyń i pojazdów. Sortowanie i niszczenie go pomijają, a przy opróżnianiu nagrobka wraca [[gc.schloesser.itemlock_grave|na swoje dawne miejsce]].\n\nWytwarzanie i budowanie mogą go zużyć; jeśli ma się to nigdy nie zdarzyć, użyj [[gc.schloesser.red|czerwonej kłódki]]. Domyślnie nowe przedmioty tego samego rodzaju trafiają do białego stosu. Przy stole do zaklęć EpicLoot jest [[gc.schloesser.epicloot|chroniony]], ale może tam pokrywać koszty.",
+    "aliases": [
+      "Biała kłódka"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Czerwona kłódka",
+    "short": "Jak biała kłódka, a ponadto wytwarzanie, ulepszanie i budowanie nigdy nie zużywają przedmiotu, nawet ze skrzyń.",
+    "body": "Przedmiot z czerwoną kłódką nie liczy się przy wytwarzaniu, ulepszaniu i budowaniu, nawet przez „Craft from Chest” z ValheimPlus, a wyświetlanie ilości go pomija. Maszyny z ValheimPlus, takie jak odlewnie, piece czy ogniska, nie biorą go ze skrzyń. Poza tym obowiązuje wszystko to, co przy [[gc.schloesser.white|białej kłódce]].\n\nDomyślnie nowe przedmioty tego samego rodzaju dostają własny stos; jeśli jednak trafią do czerwonego stosu, są również zablokowane. Przy stole do zaklęć EpicLoot przedmioty z czerwoną kłódką [[gc.schloesser.epicloot|nigdy nie płacą]].",
+    "aliases": [
+      "Czerwona kłódka"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Kłódki przy stole do zaklęć",
+    "short": "Z EpicLoot zablokowane przedmioty nie są oferowane do poświęcenia, odczarowania, identyfikacji ani jako źródło run.",
+    "body": "Każde okno stołu do zaklęć EpicLoot, które zużywa przedmiot lub coś z niego zabiera, pomija przedmioty z [[gc.schloesser.white|białą]] lub [[gc.schloesser.red|czerwoną kłódką]]: poświęcanie, odczarowywanie, identyfikację, wydobywanie runy oraz runy i runy zestawów jako źródło. Zaklinanie i wzmacnianie zablokowanego przedmiotu pozostają dozwolone, ponieważ przedmiot jest zmieniany, a nie zużywany.\n\nPłacenie działa jak przy wytwarzaniu: przedmioty z białą kłódką mogą pokrywać koszty, z czerwoną nigdy. Bez EpicLoot nic się nie zmienia."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Po śmierci z powrotem na swoje miejsce",
+    "short": "Przy opróżnianiu własnego nagrobka wszystkie przedmioty wracają na swoje dawne miejsce.",
+    "body": "Dotyczy to także paska szybkiego wyboru (1–8). Jeśli na tym miejscu leży już coś innego, przesuwa się to na wolne miejsce, w miarę możliwości poza paskiem szybkiego wyboru. Jeśli żadne nie jest wolne, zablokowane przedmioty zamieniają się miejscami, a wyparty przedmiot zostaje w nagrobku; przedmioty niezablokowane niczego wtedy nie wypierają. Założone przedmioty i przedmioty zadań nigdy w ten sposób nie trafiają do nagrobka. Komunikat podaje, ile przedmiotów wróciło i ile zostało przeniesionych; to, co już nie mieści się w ekwipunku, zostaje w nagrobku jak w wersji vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Blokowanie skrzyń dla automatyki",
+    "short": "Alt+L blokuje skrzynię dla maszyn ValheimPlus, wytwarzania ze skrzyń i auto-stacku.",
+    "body": "Spójrz na zbudowaną skrzynię i naciśnij Alt+L (do zmiany): zostaje zablokowana dla automatyki, a drugie naciśnięcie ją zwalnia. ValheimPlus nie bierze wtedy z niej ani paliwa, ani rudy, nie wkłada do niej produktów i nie używa jej do Craft from Chest ani auto-stacku; mody GC także jej nie ruszają. Tekst skrzyni po najechaniu pokazuje „Zablokowana dla automatyki”.\n\nBlokada jest [[gc.serverrules|regułą serwera]] i wymaga moda także na serwerze; w menu pojawia się tylko z ValheimPlus.",
+    "aliases": [
+      "Blokada automatyki",
+      "Zablokowana dla automatyki"
+    ]
+  }
+}

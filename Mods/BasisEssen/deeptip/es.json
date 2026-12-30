@@ -1,0 +1,21 @@
+{
+  "$locale": "es",
+  "gc.basisessen": {
+    "title": "Menos hambre en la base (mod)",
+    "short": "La comida se agota más despacio junto a un banco de trabajo y dentro del alcance de una estatua guardiana.",
+    "body": "El mod aporta [[gc.basisessen.basefood|menos hambre en la base]]: dentro del alcance de un banco de trabajo o de una estatua guardiana activa, tu comida dura más. Pertenece al paquete **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 4 “GC ligero”); el servidor y todos los jugadores lo necesitan, y todos sus valores son [[gc.serverrules|reglas del servidor]].\n\nComo facilita el juego, mientras está activado suma al [[gc.kern.bossscale|progreso de jefes]] una compensación del 1 % por cada jefe derrotado; cuenta el valor más alto de todos los mods activos.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Menos hambre en la base",
+    "short": "La comida dura más dentro del alcance de un banco de trabajo o de una estatua guardiana activa.",
+    "body": "Dentro del radio de construcción de un [[valheim.station.workbench|banco de trabajo]], tu pérdida por hambre se reduce en {gc_basisessen_basefood_workbench}, así que tu [[valheim.food.food|comida]] dura más; dentro de una estatua guardiana activa se reduce en {gc_basisessen_basefood_ward}. 100 % significa que no hay pérdida por hambre en absoluto, y si te encuentras en ambas zonas, cuenta el valor mayor.\n\nDe forma predeterminada solo cuenta como estación el banco de trabajo, y solo las estatuas guardianas a las que tienes [[gc.basisessen.basefood_access|acceso]]. Otros mods que cambian la duración de la comida, como ValheimPlus, siguen funcionando; el ahorro se suma."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Solo estatuas guardianas con acceso",
+    "short": "Solo las estatuas guardianas propias o autorizadas reducen el hambre.",
+    "body": "Activado: solo cuenta una estatua guardiana activa a la que tienes acceso, es decir, la tuya o una en la que estás autorizado. Desactivado: cuenta cualquier estatua guardiana activa, también la de otro jugador. El ajuste es una [[gc.serverrules|regla del servidor]]."
+  }
+}

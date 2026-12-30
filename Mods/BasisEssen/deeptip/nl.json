@@ -1,0 +1,21 @@
+{
+  "$locale": "nl",
+  "gc.basisessen": {
+    "title": "Minder honger in de basis (mod)",
+    "short": "Voedsel raakt langzamer op bij een werkbank en binnen een verzegeling.",
+    "body": "De mod zorgt voor [[gc.basisessen.basefood|minder honger in de basis]]: binnen bereik van een werkbank of een actieve verzegeling gaat je voedsel langer mee. Hij hoort bij het pakket **ValheimPlusPlus** ([[gc.kern.stufe|level]] 4 “GC licht”); de server en alle spelers hebben hem nodig, en alle waarden zijn [[gc.serverrules|serverregels]].\n\nOmdat hij het spel makkelijker maakt, voegt hij zolang hij is ingeschakeld een compensatie van 1 % per verslagen baas toe aan de [[gc.kern.bossscale|baasvoortgang]]; de hoogste waarde van alle actieve mods telt.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Minder honger in de basis",
+    "short": "Voedsel gaat langer mee binnen bereik van een werkbank of een actieve verzegeling.",
+    "body": "Binnen de bouwstraal van een [[valheim.station.workbench|werkbank]] daalt je hongerverlies met {gc_basisessen_basefood_workbench}, dus je [[valheim.food.food|voedsel]] gaat langer mee; binnen een actieve verzegeling daalt het met {gc_basisessen_basefood_ward}. 100 % betekent helemaal geen hongerverlies, en sta je in beide gebieden, dan geldt de grootste waarde.\n\nStandaard telt alleen de werkbank als station, en alleen verzegelingen waar je [[gc.basisessen.basefood_access|toegang]] toe hebt. Andere mods die de duur van voedsel veranderen, zoals ValheimPlus, blijven werken; de besparing komt erbovenop."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Alleen verzegelingen met toegang",
+    "short": "Alleen je eigen of toegestane verzegelingen verminderen de honger.",
+    "body": "Aan: alleen een actieve verzegeling waar je toegang toe hebt, telt, dus je eigen of een waarvoor je toestemming hebt. Uit: elke actieve verzegeling telt, ook die van een ander. De instelling is een [[gc.serverrules|serverregel]]."
+  }
+}

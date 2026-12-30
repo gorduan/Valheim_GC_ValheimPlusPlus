@@ -1,0 +1,32 @@
+{
+  "$locale": "tr",
+  "gc.baeume": {
+    "title": "Ağaçlar yeniden büyür",
+    "short": "Ağaç kökleri, bir fidanın büyüme süresinden sonra yeniden ağaca dönüşür.",
+    "body": "Mod, kesilmiş ağaçların [[gc.baeume.treeregrow|yeniden büyümesini]] sağlar: bekleme süresinden sonra kök yine aynı ağaca dönüşür. **ValheimPlusPlus** paketine ([[gc.kern.stufe|seviye]] 4 “GC hafif”) aittir ve sunucunun ve tüm oyuncuların buna ihtiyacı vardır.\n\nAçma/kapama ayarı ve bekleme süreleri [[gc.serverrules|sunucu kurallarıdır]]; yalnızca [[gc.baeume.treeregrowhover|köklerdeki kalan süre]] sana bağlıdır.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Ağaçlar yeniden büyür",
+    "short": "Ağaç kökleri, fidanının büyüme süresinden sonra yeniden aynı ağaca dönüşür.",
+    "body": "Bir ağaç kesildiğinde kökü orada hangi ağacın durduğunu hatırlar ve bekleme süresinden sonra onu bir büyüme animasyonuyla yeniden belirdirir. Bekleme süresi, oyundaki ilgili fidanın süresidir; fidanı olmayan ağaçlar, örneğin [[valheim.biome.swamp|Bataklık'ta]] veya [[valheim.biome.ashlands|Kül Diyarı'nda]], {gc_baeume_treeregrow_fallback} bekler ve [[gc.baeume.treeregrow_override|sabit bir bekleme süresi]] ikisinin de yerine geçer. Süre oyun zamanında işler ve kökün içinde saklanır, yeniden başlatmalarda bile.\n\nKökü kaldırırsan veya tam üstüne bir şey inşa edersen hiçbir şey yeniden büyümez. Dünya oluşturulurken gelen kökler kök olarak kalır."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Sabit bekleme süresi",
+    "short": "0, fidanın büyüme süresini kullanır; 0'ın üstü bu oyun süresini tüm ağaçlara uygular.",
+    "body": "Şu an {gc_baeume_treeregrow_override}. 0'da her kök, ağacının fidanı kadar bekler; başka bir mod bu süreyi değiştirirse onun değeri geçerlidir. 0'ın üstünde süre, fidanı olmayanlar dahil tüm ağaçlara uygulanır; bir Valheim günü 30 dakika sürer. Sabit süreler [[gc.baeume.treeregrow_spread|rastgele dağılım]] kadar değişir."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Rastgele dağılım",
+    "short": "Tüm ağaçlar aynı anda yeniden büyümesin diye sabit bekleme sürelerini değiştirir.",
+    "body": "Şu an {gc_baeume_treeregrow_spread}; 0.25, artı eksi %25 demektir. [[gc.baeume.treeregrow_override|Sabit bekleme süresine]] ve fidansız süreye uygulanır, çünkü fidan sürelerinin zaten kendi aralığı vardır."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Köklerdeki kalan süre",
+    "short": "Bir kökün üzerine gelince çıkan metin, ağacın ne zaman yeniden büyüyeceğini gösterir.",
+    "body": "Bir köke baktığında durumu bitkilerdeki gibi gösterilir: kalan süre, “her an yeniden büyüyecek” veya “bir yapı parçası tarafından engelleniyor”. [[gc.baeume.treeregrow|Yeniden büyümeyen]] kökler bunlardan hiçbirini göstermez. Bu gösterim senin kendi ayarındır."
+  }
+}

@@ -1,0 +1,9 @@
+# texte.Russian.yml - Russian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Один предмет остается в сундуке"
+vpp_t_keepone_desc: "Когда ValheimPlus берет что-то из сундуков (создание предметов, костры, плавильни, кухонные станции, ферментеры, стол зачарования, сундуки входа и выхода), по одному предмету каждого вида остается в сундуке — для сортировки и действия «Переместить похожие»."
+vpp_t_keepone_craft_name: "… при создании и строительстве"
+vpp_t_keepone_craft_desc: "Также когда вы создаете предметы или строите из сундуков (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… у машин"
+vpp_t_keepone_machines_desc: "Также когда костры, плавильни, кухонные станции, ферментеры и генераторы щита пополняются из сундуков, в том числе через сундуки входа и выхода."
+vpp_t_keepone_table_name: "… у стола зачарования"
+vpp_t_keepone_table_desc: "Также когда стол зачарования EpicLoot берет оплату из сундуков."

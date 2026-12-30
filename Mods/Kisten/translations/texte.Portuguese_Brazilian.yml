@@ -1,0 +1,9 @@
+# texte.Portuguese_Brazilian.yml - Portuguese_Brazilian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Um item fica no baú"
+vpp_t_keepone_desc: "Quando o ValheimPlus pega algo de baús (produção, fogueiras, fundições, estações de cozinha, fermentadores, mesa de encantamento, baús de entrada e saída), um de cada tipo fica no baú, para ordenar e colocar pilhas."
+vpp_t_keepone_craft_name: "… ao produzir e construir"
+vpp_t_keepone_craft_desc: "Também quando você produz ou constrói com itens de baús (Craft from Chest do ValheimPlus)."
+vpp_t_keepone_machines_name: "… em máquinas"
+vpp_t_keepone_machines_desc: "Também quando fogueiras, fundições, estações de cozinha, fermentadores e geradores de escudo se reabastecem de baús, inclusive por baús de entrada e saída."
+vpp_t_keepone_table_name: "… na mesa de encantamento"
+vpp_t_keepone_table_desc: "Também quando a mesa de encantamento do EpicLoot paga com baús."

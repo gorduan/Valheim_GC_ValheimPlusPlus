@@ -1,0 +1,32 @@
+{
+  "$locale": "fr",
+  "gc.baeume": {
+    "title": "Les arbres repoussent",
+    "short": "Les souches repoussent en arbre après le temps de croissance de leur pousse.",
+    "body": "Le mod fait [[gc.baeume.treeregrow|repousser]] les arbres abattus : après le temps d'attente, la souche redevient le même arbre. Il fait partie du paquet **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 4 « GC léger »), et le serveur comme tous les joueurs en ont besoin.\n\nL'interrupteur et les temps d'attente sont des [[gc.serverrules|règles du serveur]] ; seul le [[gc.baeume.treeregrowhover|temps restant sur les souches]] dépend de vous.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Les arbres repoussent",
+    "short": "Les souches redeviennent le même arbre après le temps de croissance de leur pousse.",
+    "body": "Lorsqu'un arbre est abattu, sa souche retient quel arbre se trouvait là et le fait réapparaître avec une animation de croissance après le temps d'attente. Le temps d'attente est celui de la pousse correspondante dans le jeu ; les arbres sans pousse, par exemple dans les [[valheim.biome.swamp|Marécages]] ou les [[valheim.biome.ashlands|Terres de cendres]], demandent {gc_baeume_treeregrow_fallback}, et un [[gc.baeume.treeregrow_override|temps d'attente fixe]] remplace les deux. Le temps s'écoule en temps de jeu et reste enregistré dans la souche, même après un redémarrage.\n\nSi vous supprimez la souche ou construisez quelque chose directement dessus, rien ne repousse. Les souches issues de la génération du monde restent des souches."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Temps d'attente fixe",
+    "short": "0 reprend le temps de croissance de la pousse ; au-dessus de 0, ce temps de jeu s'applique à tous les arbres.",
+    "body": "Actuellement {gc_baeume_treeregrow_override}. À 0, chaque souche attend aussi longtemps que la pousse de son arbre ; si un autre mod modifie ce temps, sa valeur s'applique. Au-dessus de 0, le temps s'applique à tous les arbres, y compris ceux sans pousse ; un jour de Valheim dure 30 minutes. Les temps fixes varient selon l'[[gc.baeume.treeregrow_spread|écart aléatoire]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Écart aléatoire",
+    "short": "Fait varier les temps d'attente fixes pour que tous les arbres ne repoussent pas en même temps.",
+    "body": "Actuellement {gc_baeume_treeregrow_spread} ; 0,25 signifie plus ou moins 25 %. Il s'applique au [[gc.baeume.treeregrow_override|temps d'attente fixe]] et au temps sans pousse, car les temps des pousses ont déjà leur propre fourchette."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Temps restant sur les souches",
+    "short": "Le texte de survol d'une souche indique quand l'arbre repoussera.",
+    "body": "Lorsque vous regardez une souche, son état s'affiche comme pour les plantes : le temps restant, « repousse d'un instant à l'autre » ou « bloquée par une pièce de construction ». Les souches qui ne [[gc.baeume.treeregrow|repoussent]] pas n'affichent rien de tout cela. Cet affichage est un réglage personnel."
+  }
+}

@@ -1,0 +1,9 @@
+# texte.Czech.yml - Czech. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Jeden kus zůstane v truhle"
+vpp_t_keepone_desc: "Když ValheimPlus bere z truhel (výroba, ohně, hutě, vařicí stanice, kvasné kádě, zaklínací stůl, vstupní a výstupní truhly), zůstane z každého druhu jeden kus v truhle, pro řazení a Uložit hromady."
+vpp_t_keepone_craft_name: "… při výrobě a stavění"
+vpp_t_keepone_craft_desc: "Také když vyrábíš nebo stavíš z truhel (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… u strojů"
+vpp_t_keepone_machines_desc: "Také když ohně, hutě, vařicí stanice, kvasné kádě a generátory štítu doplňují z truhel, i přes vstupní a výstupní truhly."
+vpp_t_keepone_table_name: "… u zaklínacího stolu"
+vpp_t_keepone_table_desc: "Také když zaklínací stůl EpicLoot platí z truhel."

@@ -1,0 +1,72 @@
+{
+  "$locale": "pt",
+  "gc.kisten": {
+    "title": "Baús ligados e menu de estações",
+    "short": "Os baús ligados mostram o conteúdo em conjunto; o menu de construção mostra fornalhas e mais e escolhe baús para o ValheimPlus.",
+    "body": "A mod acrescenta três funções:\n- [[gc.kisten.linked]]: vários baús como um grande armazém\n- [[gc.kisten.stationmenu]]: ver, retirar e encher o conteúdo de fornalhas e mais\n- [[gc.kisten.stationchests]] para o ValheimPlus, além da [[gc.kisten.table|mesa de encantamento a partir de baús]]\n\nPertence ao pacote **ValheimPlusPlus** ([[gc.kern.stufe|nível]] 3 “Vanilla+”). As três funções são [[gc.serverrules|regras do servidor]] e precisam da mod também no servidor, o que acontece sempre no teu próprio mundo; se o servidor tiver a mod, todos os jogadores precisam dela.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Baús ligados",
+    "short": "Alt+K liga baús a um baú principal; abre um deles e vês o conteúdo de todos.",
+    "body": "Olha para um baú e prime Alt+K (ajustável): torna-se o [[gc.kisten.mainchest|baú principal]]. Depois prime a mesma tecla em cada baú que deva fazer parte; premi-la de novo num baú ligado desliga-o. Quando abres um baú do grupo, a janela mostra os espaços de todos os baús uns por baixo dos outros, e podes retirar, guardar, ordenar e [[gc.schloesser.itemlock|bloquear]] em qualquer lado.\n\nCada baú mantém os seus próprios objetos, mesmo que a mod falte um dia; um baú que outra pessoa tenha aberto no momento não aparece na vista. Os baús ligados são uma [[gc.serverrules|regra do servidor]].",
+    "aliases": [
+      "Baús ligados",
+      "baú ligado",
+      "Ligar baús"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Baú principal",
+    "short": "O baú a que os outros baús são ligados; os seus espaços aparecem primeiro na vista partilhada.",
+    "body": "Cada grupo de [[gc.kisten.linked|baús ligados]] tem exatamente um baú principal, e um baú principal não pode ser ligado a outro. Só podem ser ligados baús construídos com a mesma privacidade (públicos ou privados) a que tenhas acesso, dentro das mesmas sentinelas e a, no máximo, {gc_kisten_linked_distance} do baú principal.\n\nMantém Alt e olha para um baú para iluminar o seu grupo: o baú principal a laranja, os restantes a verde. O texto ao apontar indica o número de baús ligados.",
+    "aliases": [
+      "Baú principal"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Menu de construção",
+    "short": "Shift+E em fornalhas e mais: ver o conteúdo, retirar minério e combustível, adicionar tudo.",
+    "body": "Usa um edifício de produção, como uma fornalha, alto forno, forno de carvão, moinho, roda de fiar ou refinaria de Eitr, com Shift+E: o menu mostra a fila e o combustível, retiras matérias-primas, combustível ou produtos que lá estão à espera, e “Adicionar tudo” enche a partir do inventário. Em colmeias, ninhos de pássaros e extratores de seiva mostra o nível e colhe; E sozinho funciona em todo o lado como de costume.\n\nCom o ValheimPlus escolhes também aqui os [[gc.kisten.stationchests|baús de entrada e saída]], e na mesa de encantamento do EpicLoot os baús para o seu [[gc.kisten.table|material]]. O menu é uma [[gc.serverrules|regra do servidor]].",
+    "aliases": [
+      "Menu de construção",
+      "Conteúdo e baús"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Baús de entrada e saída",
+    "short": "Baús por edifício para a automatização do ValheimPlus: de onde é abastecido e para onde vai o rendimento.",
+    "body": "No [[gc.kisten.stationmenu|menu de construção]] escolhes [[gc.kisten.inputchests|baús de entrada]] por matéria-prima e para o combustível das fornalhas e mais, além de baús de saída para os produtos; colmeias, ninhos de pássaros e extratores de seiva só têm baús de saída. Sem atribuição, o ValheimPlus usa todos os baús ao alcance como até aqui.\n\nSe quiseres, os baús atribuídos brilham enquanto o menu está aberto: entradas a verde, saídas a vermelho, ambos a azul. A função precisa do ValheimPlus e é uma [[gc.serverrules|regra do servidor]]; com ela, também a [[gc.kisten.table|mesa de encantamento a partir de baús]] do EpicLoot pode pagar."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Baús de entrada",
+    "short": "Baús de onde um edifício ou a mesa de encantamento tira o seu material, em vez de todos os baús em redor.",
+    "body": "Se uma matéria-prima ou o combustível de um edifício tiver baús de entrada, a automatização do ValheimPlus tira-os apenas desses; o que não tem atribuição continua a vir de todos os baús ao alcance. A mesa de encantamento do EpicLoot tem um conjunto de baús de entrada para todo o [[gc.kisten.table|material]].\n\nNo [[gc.kisten.stationmenu|menu de construção]], clica em “Escolher” e depois no baú; um clique direito cancela. O baú tem de ser público, estar dentro das mesmas sentinelas que o edifício e a, no máximo, {gc_kisten_stationchests_distance} de distância; um [[gc.kisten.linked|baú ligado]] traz consigo todo o seu grupo. Os baús [[gc.schloesser.chestlock|bloqueados]] com Alt+L nunca contam.",
+    "aliases": [
+      "Baús de entrada",
+      "baú de entrada"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Mesa de encantamento a partir de baús",
+    "short": "A mesa de encantamento do EpicLoot paga os custos primeiro com o inventário e depois com baús.",
+    "body": "Se o teu inventário não chegar para material, moedas ou runas na mesa de encantamento do EpicLoot, a mesa paga o restante com baús. Sem atribuição, usa, como o ValheimPlus ao fabricar (Craft from Chest), todos os baús ao alcance deste e segundo as suas definições; se Craft from Chest estiver desligado, fica-se pelo inventário. Se escolheres [[gc.kisten.inputchests|baús de entrada]] com Shift+E na mesa, paga apenas com esses, mesmo com Craft from Chest desligado.\n\nOs baús [[gc.schloesser.chestlock|bloqueados]] com Alt+L e os objetos [[gc.schloesser.red|bloqueados a vermelho]] nunca pagam. Os objetos em baús não aparecem nas listas para sacrificar ou encantar; só cobrem custos.",
+    "aliases": [
+      "Material para a mesa de encantamento"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Mesa de encantamento do EpicLoot a partir de baús",
+    "short": "Regra do servidor: a mesa de encantamento do EpicLoot também pode pagar custos com baús.",
+    "body": "Atualmente {gc_kisten_stationchests_table}. O funcionamento está descrito em [[gc.kisten.table]]. Precisa do EpicLoot e do ValheimPlus, dos [[gc.kisten.stationchests|baús de entrada e saída]] ligados e da mod também no servidor; a definição é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Uma unidade fica no baú",
+    "short": "Regra do servidor: quando o ValheimPlus tira dos baús, fica lá dentro uma unidade de cada tipo.",
+    "body": "Atualmente {gc_kisten_keepone}. Ao fabricar a partir de baús, ao reabastecer fogueiras, fornalhas, estações de cozinha, fermentadores e geradores de escudo, na mesa de encantamento do EpicLoot e através de [[gc.kisten.stationchests|baús de entrada e saída]], fica uma unidade de cada tipo em cada baú. Assim o baú continua a saber o que lhe pertence, e empilhar tudo e ordenar devolvem esse tipo para lá. A última unidade não conta ao fabricar. Se um objeto [[gc.schloesser.itemlock|bloqueado]] a vermelho desse tipo estiver no baú, o resto pode sair. O que tiras tu próprio e “Apanhar tudo” não são afetados. Quando a regra se aplica define-se por baixo: ao fabricar e construir, em máquinas, na mesa de encantamento. Precisa do ValheimPlus; as definições são [[gc.serverrules|regras do servidor]]."
+  }
+}

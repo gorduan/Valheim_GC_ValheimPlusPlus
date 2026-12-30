@@ -1,0 +1,72 @@
+{
+  "$locale": "lt",
+  "gc.kisten": {
+    "title": "Sujungtos skrynios ir pastatų meniu",
+    "short": "Sujungtos skrynios rodo savo turinį kartu; pastatų meniu rodo lydyklas ir kita bei parenka skrynias ValheimPlus.",
+    "body": "Modifikacija prideda tris funkcijas:\n- [[gc.kisten.linked|Sujungtos skrynios]]: kelios skrynios kaip viena didelė saugykla\n- [[gc.kisten.stationmenu|Pastatų meniu]]: matyti, išimti ir pripilti lydyklų ir kitų turinį\n- [[gc.kisten.stationchests|Įvesties ir išvesties skrynios]] ValheimPlus, taip pat [[gc.kisten.table|Užburti stalas iš skrynių]]\n\nJi priklauso paketui **ValheimPlusPlus** ([[gc.kern.stufe|lygis]] 3 „Vanilla+“). Visos trys funkcijos yra [[gc.serverrules|serverio taisyklės]] ir modifikacijos reikia ir serveryje, jūsų pačių pasaulyje taip būna visada; jei serveris turi modifikaciją, jos reikia visiems žaidėjams.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Sujungtos skrynios",
+    "short": "Alt+K sujungia skrynias su pagrindine skrynia; atidarius vieną iš jų, matote visų turinį.",
+    "body": "Pažiūrėkite į skrynią ir paspauskite Alt+K (keičiama): ji tampa [[gc.kisten.mainchest|pagrindine skrynia]]. Tada tą patį klavišą paspauskite ant kiekvienos skrynios, kuri turi prisijungti; dar kartą paspaudus ant sujungtos skrynios, ji atjungiama. Atidarius grupės skrynią, lange matomos visų skrynių vietos viena po kita, ir bet kur galite imti, dėti, rūšiuoti bei [[gc.schloesser.itemlock|užfiksuoti]].\n\nKiekviena skrynia išlaiko savo daiktus, net jei modifikacijos kada nors pritrūktų; skrynios, kurią šiuo metu atidariusi kas nors kitas, rodinyje nėra. Sujungtos skrynios yra [[gc.serverrules|serverio taisyklė]].",
+    "aliases": [
+      "sujungtos skrynios",
+      "sujungta skrynia",
+      "sujungti skrynias"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Pagrindinė skrynia",
+    "short": "Skrynia, prie kurios prijungiamos kitos skrynios; jos vietos bendrame rodinyje yra pirmos.",
+    "body": "Kiekviena [[gc.kisten.linked|sujungtų skrynių]] grupė turi lygiai vieną pagrindinę skrynią, o pati pagrindinė skrynia negali būti prijungta prie kitos. Sujungti galima tik pastatytas skrynias su ta pačia privatumo nuostata (viešas ar privatus), prie kurių turite prieigą, tuose pačiuose apsauginiuose akmenyse ir ne toliau kaip {gc_kisten_linked_distance} nuo pagrindinės skrynios.\n\nLaikydami Alt ir pažvelgę į skrynią, apšviečiate jos grupę: pagrindinė skrynia oranžinė, kitos žalios. Užvedimo tekste nurodomas sujungtų skrynių skaičius.",
+    "aliases": [
+      "pagrindinė skrynia"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Pastatų meniu",
+    "short": "Shift+E prie lydyklų ir kitų: matyti turinį, išimti rūdą ir kurą, pripilti viską.",
+    "body": "Naudokite gamybos pastatą, tokį kaip lydykla, aukštakrosnė, anglies krosnis, vėjo malūnas, verpimo ratelis ar eitiro perdirbykla, su Shift+E: meniu rodo eilę ir kurą, jūs išimate žaliavas, kurą ar ten laukiančius produktus, o „Pridėti viską“ papildo iš jūsų inventoriaus. Prie avilių, paukščių lizdų ir sulos ištraukėjų jis rodo užpildymą ir nuima derlių; vien E visur veikia kaip įprasta.\n\nSu ValheimPlus čia taip pat pasirenkate [[gc.kisten.stationchests|įvesties ir išvesties skrynias]], o prie EpicLoot Užburti stalo – skrynias jo [[gc.kisten.table|medžiagoms]]. Meniu yra [[gc.serverrules|serverio taisyklė]].",
+    "aliases": [
+      "pastatų meniu",
+      "turinys ir skrynios"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Įvesties ir išvesties skrynios",
+    "short": "Kiekvienam pastatui savos skrynios ValheimPlus automatikai: iš kur jis pildomas ir kur keliauja derlius.",
+    "body": "[[gc.kisten.stationmenu|Pastatų meniu]] lydyklai ir kitiems pasirenkate kiekvienai žaliavai ir kurui [[gc.kisten.inputchests|įvesties skrynias]], taip pat išvesties skrynias produktams; aviliai, paukščių lizdai ir sulos ištraukėjai turi tik išvesties skrynias. Be priskyrimo ValheimPlus kaip anksčiau naudoja visas skrynias pasiekiamu atstumu.\n\nPriskirtos skrynios pageidaujant švyti, kol meniu atidarytas: įvestis žaliai, išvestis raudonai, abu mėlynai. Funkcijai reikia ValheimPlus, ji yra [[gc.serverrules|serverio taisyklė]]; su ja ir EpicLoot [[gc.kisten.table|Užburti stalas iš skrynių]] gali mokėti."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Įvesties skrynios",
+    "short": "Skrynios, iš kurių pastatas ar Užburti stalas ima medžiagas, užuot ėmęs iš visų aplinkinių skrynių.",
+    "body": "Jei žaliava ar pastato kuras turi įvesties skrynias, ValheimPlus automatika ima ją tik iš jų; kas priskyrimo neturi, vis dar ateina iš visų skrynių pasiekiamu atstumu. EpicLoot Užburti stalas turi vieną įvesties skrynių rinkinį visoms [[gc.kisten.table|medžiagoms]].\n\n[[gc.kisten.stationmenu|Pastatų meniu]] spustelėkite „Pasirinkti“, tada skrynią, dešinysis spustelėjimas atšaukia. Skrynia turi būti viešas, tuose pačiuose apsauginiuose akmenyse kaip pastatas ir ne toliau kaip {gc_kisten_stationchests_distance}; [[gc.kisten.linked|sujungta skrynia]] atsineša visą savo grupę. Su Alt+L [[gc.schloesser.chestlock|užrakintos skrynios]] neskaičiuojamos niekada.",
+    "aliases": [
+      "įvesties skrynios",
+      "įvesties skrynia"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Užburti stalas iš skrynių",
+    "short": "EpicLoot Užburti stalas kainą pirmiausia moka iš inventoriaus, tada iš skrynių.",
+    "body": "Jei jūsų inventoriuje prie EpicLoot Užburti stalo pritrūksta medžiagų, monetų ar runų, stalas likusią dalį sumoka iš skrynių. Be priskyrimo jis, kaip ValheimPlus gamindamas (Craft from Chest), naudoja visas skrynias jo pasiekiamu atstumu ir pagal jo nustatymus; jei Craft from Chest išjungta, lieka tik inventorius. Jei prie stalo su Shift+E pasirenkate [[gc.kisten.inputchests|įvesties skrynias]], jis moka tik iš jų, net kai Craft from Chest išjungta.\n\nSu Alt+L [[gc.schloesser.chestlock|užrakintos skrynios]] ir [[gc.schloesser.red|raudonai užfiksuoti]] daiktai niekada nemoka. Daiktai iš skrynių nerodomi aukojimo ar užkeikimo sąrašuose, jie tik padengia kainą.",
+    "aliases": [
+      "medžiagos Užburti stalui"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLoot Užburti stalas iš skrynių",
+    "short": "Serverio taisyklė: EpicLoot Užburti stalas kainą gali mokėti ir iš skrynių.",
+    "body": "Šiuo metu {gc_kisten_stationchests_table}. Kaip tai veikia, aprašyta skiltyje [[gc.kisten.table]]. Reikia EpicLoot ir ValheimPlus, įjungtų [[gc.kisten.stationchests|įvesties ir išvesties skrynių]] ir modifikacijos serveryje; nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Vienas daiktas lieka skrynioje",
+    "short": "Serverio taisyklė: kai ValheimPlus ima iš skrynių, kiekvienos rūšies vienas daiktas lieka viduje.",
+    "body": "Šiuo metu {gc_kisten_keepone}. Gaminant iš skrynių, papildant ugnis, lydyklas, maisto gaminimo vietas, fermentatorius ir skydo generatorius, prie EpicLoot Užburti stalo ir per [[gc.kisten.stationchests|įvesties ir išvesties skrynias]] kiekvienoje skrynioje lieka po vieną kiekvienos rūšies daiktą. Taip skrynia ir toliau žino, kas į ją priklauso, o krūvų dėjimas ir rūšiavimas tą rūšį vėl deda ten. Paskutinis daiktas gaminant neskaičiuojamas. Jei skrynioje guli raudonai [[gc.schloesser.itemlock|užfiksuotas]] tos rūšies daiktas, likusieji gali išeiti. Tai, ką išimate patys, ir „Paimti viską“ neliečiama. Kada taisyklė taikoma, nustatote žemiau: gaminant ir statant, mašinoms, prie Užburti stalo. Reikia ValheimPlus; nustatymai yra [[gc.serverrules|serverio taisyklės]]."
+  }
+}

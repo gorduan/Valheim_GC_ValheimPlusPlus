@@ -1,0 +1,51 @@
+{
+  "$locale": "da",
+  "gc.schloesser": {
+    "title": "Låse",
+    "short": "Hvide og røde låse til genstande og en lås, der holder kister uden for ValheimPlus’ automatik.",
+    "body": "Modden tilføjer to funktioner: [[gc.schloesser.itemlock|genstandslåse]] med den [[gc.schloesser.white|hvide]] og den [[gc.schloesser.red|røde lås]] og [[gc.schloesser.chestlock|kistelåsen mod automatik]]. Med EpicLoot beskytter låsene også ved [[gc.schloesser.epicloot|fortryllelsesbordet]].\n\nDen hører til pakken **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 2 “Vanilla”). Genstandslåse virker, når modden kun er hos dig, kistelåsen kræver den også på serveren; har serveren modden, har alle spillere brug for den. Indstil den i [[gc.option|GC Option-menuen]].",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "Lås genstande",
+    "short": "Alt+venstreklik sætter en hvid lås på en genstand, Alt+højreklik en rød.",
+    "body": "Hold låsetasten nede (lige nu {gc_schloesser_itemlock_key}) og klik på en genstand: Venstreklik sætter eller fjerner den [[gc.schloesser.white|hvide lås]], højreklik den [[gc.schloesser.red|røde]]. Det virker i din egen oppakning og i åbne kister, vogne og skibe; et låseikon i hjørnet af pladsen og en linje i tooltippen viser det.\n\nLåste genstande beholder deres plads: Stakning og “Tag alt” lader dem være, og efter døden vender de tilbage [[gc.schloesser.itemlock_grave|til deres plads]]. Låsen overlever at gemme, smide, samle op og opgradere. Med EpicLoot beskytter den også ved [[gc.schloesser.epicloot|fortryllelsesbordet]]."
+  },
+  "gc.schloesser.white": {
+    "title": "Hvid lås",
+    "short": "Genstanden beholder sin plads: Den lagres og sorteres ikke og vender tilbage til sin plads efter døden.",
+    "body": "En genstand med hvid lås stakkes ikke ind i kister (placer stakke, E holdt nede, ValheimPlus’ automatiske stakning) og bliver liggende ved “Tag alt” fra kister og køretøjer. Sortering og ødelæggelse lader den være, og når du tømmer din gravsten, går den tilbage [[gc.schloesser.itemlock_grave|til sin gamle plads]].\n\nFremstilling og bygning må bruge den; hvis det aldrig må ske, så brug den [[gc.schloesser.red|røde lås]]. Som standard havner nye genstande af samme slags i den hvide stak. Ved EpicLoots fortryllelsesbord er den [[gc.schloesser.epicloot|beskyttet]], men må betale omkostninger dér.",
+    "aliases": [
+      "Hvid lås"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "Rød lås",
+    "short": "Som den hvide lås, og fremstilling, opgradering og bygning bruger aldrig genstanden, heller ikke fra kister.",
+    "body": "En genstand med rød lås tæller ikke med til fremstilling, opgradering og bygning, ikke engang gennem ValheimPlus’ “Craft from Chest”, og mængdevisningen udelader den. ValheimPlus-maskiner som smelteværker, ovne eller bål tager den ikke fra kister. Alt andet er som med den [[gc.schloesser.white|hvide lås]].\n\nSom standard får nye genstande af samme slags deres egen stak; havner de alligevel i den røde stak, bliver de også låst. Ved EpicLoots fortryllelsesbord [[gc.schloesser.epicloot|betaler]] genstande med rød lås aldrig.",
+    "aliases": [
+      "Rød lås"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "Låse ved fortryllelsesbordet",
+    "short": "Med EpicLoot tilbydes låste genstande ikke til ofring, fjernelse af fortryllelse, identificering eller som runekilde.",
+    "body": "Hvert vindue ved EpicLoots fortryllelsesbord, der bruger en genstand op eller tager noget fra den, springer genstande med [[gc.schloesser.white|hvid]] eller [[gc.schloesser.red|rød lås]] over: ofring, fjernelse af fortryllelse, identificering, runeudtrækning samt runer og sætruner som kilde. Fortryllelse og forbedring af en låst genstand forbliver tilladt, fordi genstanden ændres, ikke bruges op.\n\nBetaling virker som ved fremstilling: Genstande med hvid lås må betale omkostninger, dem med rød lås aldrig. Uden EpicLoot ændres intet."
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "Tilbage til pladsen efter døden",
+    "short": "Når du tømmer din egen gravsten, vender alle genstande tilbage til deres gamle plads.",
+    "body": "Det gælder også hurtigbjælken (1–8). Hvis noget andet ligger på pladsen, flyttes det til en ledig plads, så vidt muligt uden for hurtigbjælken. Er ingen ledig, bytter låste genstande plads med det, der ligger der, og den fortrængte genstand bliver i gravstenen; genstande, der ikke er låst, fortrænger så ingenting. Anvendte genstande og quest-genstande kommer aldrig i gravstenen på den måde. En besked fortæller, hvor mange genstande der kom tilbage, og hvor mange der blev flyttet; det, der ikke længere kan være i din oppakning, bliver i gravstenen som i vanilla."
+  },
+  "gc.schloesser.chestlock": {
+    "title": "Lås kister mod automatik",
+    "short": "Alt+L låser en kiste for ValheimPlus-maskiner, fremstilling fra kister og automatisk stakning.",
+    "body": "Se på en bygget kiste og tryk på Alt+L (kan ændres): Den er låst mod automatik, og endnu et tryk frigiver den. ValheimPlus tager så hverken brændsel eller malm fra den og lægger ikke produkter i den og bruger den ikke til Craft from Chest og automatisk stakning; GC-modsene lader den også være. Kistens tekst viser “Låst mod automatik”.\n\nLåsen er en [[gc.serverrules|serverregel]] og kræver også modden på serveren; menuen viser den kun med ValheimPlus.",
+    "aliases": [
+      "Automatiklås",
+      "Låst mod automatik"
+    ]
+  }
+}

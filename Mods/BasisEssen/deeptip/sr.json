@@ -1,0 +1,21 @@
+{
+  "$locale": "sr",
+  "gc.basisessen": {
+    "title": "Manje gladi u bazi (mod)",
+    "short": "Hrana se sporije troši kod radnog stola i unutar zaštitnog kamena.",
+    "body": "Mod donosi [[gc.basisessen.basefood|manje gladi u bazi]]: u dometu radnog stola ili aktivnog zaštitnog kamena tvoja hrana traje duže. Pripada paketu **ValheimPlusPlus** ([[gc.kern.stufe|nivo]] 4 „GC light“); server i svi igrači ga moraju imati, a sve njegove vrednosti su [[gc.serverrules|pravila servera]].\n\nPošto igru čini lakšom, dok je uključen dodaje kompenzaciju od 1 % po poraženom bossu u [[gc.kern.bossscale|napredak bossova]]; računa se najveća vrednost svih modova koji rade.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Manje gladi u bazi",
+    "short": "Hrana traje duže u dometu radnog stola ili aktivnog zaštitnog kamena.",
+    "body": "U radijusu gradnje [[valheim.station.workbench|radnog stola]] tvoj gubitak gladi pada za {gc_basisessen_basefood_workbench}, pa tvoja [[valheim.food.food|hrana]] traje duže; unutar aktivnog zaštitnog kamena pada za {gc_basisessen_basefood_ward}. 100 % znači nikakav gubitak gladi, a ako stojiš u oba područja, važi veća vrednost.\n\nPodrazumevano se samo radni sto računa kao stanica, i samo zaštitni kamenovi na koje imaš [[gc.basisessen.basefood_access|pristup]]. Drugi modovi koji menjaju trajanje hrane, na primer ValheimPlus, nastavljaju da rade; ušteda se dodaje povrh toga."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Samo zaštitni kamenovi sa pristupom",
+    "short": "Glad smanjuju samo tvoji ili dozvoljeni zaštitni kamenovi.",
+    "body": "Uključeno: računa se samo aktivni zaštitni kamen na koji imaš pristup, to jest tvoj ili onaj na kojem si dozvoljen. Isključeno: računa se svaki aktivni zaštitni kamen, i tuđi. Podešavanje je [[gc.serverrules|pravilo servera]]."
+  }
+}

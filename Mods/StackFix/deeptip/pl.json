@@ -1,0 +1,18 @@
+{
+  "$locale": "pl",
+  "gc.stackfix": {
+    "title": "Naprawa auto-stacku dla ValheimPlus",
+    "short": "Auto-stack z ValheimPlus odkłada także pancerz, biżuterię i przedmioty EpicLoot; pasek szybkiego wyboru pozostaje chroniony.",
+    "body": "Mod dodaje dwie funkcje: [[gc.stackfix.stackfix|odkładanie pancerza, biżuterii i materiałów EpicLoot]], która działa tylko z ValheimPlus, oraz [[gc.stackfix.hotbar|ochronę paska szybkiego wyboru]]. Należy do pakietu **ValheimPlusPlus** ([[gc.kern.stufe|poziom]] 3 „Vanilla+”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nUstawiasz go w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Odkładanie pancerza, biżuterii i materiałów EpicLoot",
+    "short": "Auto-stack z ValheimPlus znów odkłada pancerz, tarcze, biżuterię i materiały EpicLoot do pasujących skrzyń.",
+    "body": "Jeśli ValheimPlus ma przy auto-stacku pomijać wyposażenie, pomija każdy przedmiot, który można założyć, więc przedmioty EpicLoot nigdy nie trafiają do skrzyni, nawet jeśli leży w niej ten sam przedmiot. Dzięki tej funkcji pancerz, tarcze i biżuteria, także magiczne, znów trafiają do skrzyń zawierających ten sam przedmiot. To samo dotyczy materiałów EpicLoot, takich jak pył, esencje, odczynniki, kamienie run i kamienie odłamków, które ValheimPlus z powodu znacznika uznaje za amunicję.\n\nBroń, narzędzia, pochodnie i prawdziwa amunicja nadal podlegają ustawieniu ValheimPlus. Założone przedmioty, jeśli chcesz [[gc.stackfix.hotbar|pasek szybkiego wyboru]] oraz [[gc.schloesser.itemlock|zablokowane przedmioty]] zostają w ekwipunku."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Chroń pasek szybkiego wyboru",
+    "short": "Przedmioty w górnym rzędzie ekwipunku nigdy nie trafiają przy układaniu w stosy do skrzyń.",
+    "body": "Dotyczy to każdego układania w stosy z twojego ekwipunku do skrzyń, z ValheimPlus i bez: przycisku „Umieść stosy”, przytrzymania E przy skrzyni oraz auto-stacku z ValheimPlus. Dzięki temu narzędzia, broń i jedzenie na klawiszach od 1 do 8 zostają przy tobie. Pojedyncze przedmioty chronisz wszędzie za pomocą [[gc.schloesser.itemlock|kłódek]]."
+  }
+}

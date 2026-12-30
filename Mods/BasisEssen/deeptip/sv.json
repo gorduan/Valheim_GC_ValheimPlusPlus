@@ -1,0 +1,21 @@
+{
+  "$locale": "sv",
+  "gc.basisessen": {
+    "title": "Mindre hunger vid basen (mod)",
+    "short": "Maten tar slut långsammare vid en arbetsbänk och inom en gårdsvakt.",
+    "body": "Modden ger [[gc.basisessen.basefood|mindre hunger vid basen]]: inom räckhåll för en arbetsbänk eller en aktiv gårdsvakt räcker din mat längre. Den tillhör paketet **ValheimPlusPlus** ([[gc.kern.stufe|nivå]] 4 ”GC lätt”); servern och alla spelare behöver den, och alla dess värden är [[gc.serverrules|serverregler]].\n\nEftersom den gör spelet lättare lägger den till en kompensation på 1 % per besegrad boss i [[gc.kern.bossscale|bossprogressionen]] så länge den är påslagen; det högsta värdet bland alla körande moddar räknas.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Mindre hunger vid basen",
+    "short": "Maten räcker längre inom räckhåll för en arbetsbänk eller en aktiv gårdsvakt.",
+    "body": "Inom byggradien för en [[valheim.station.workbench|arbetsbänk]] minskar din hungerförlust med {gc_basisessen_basefood_workbench}, så att din [[valheim.food.food|mat]] räcker längre; inom en aktiv gårdsvakt minskar den med {gc_basisessen_basefood_ward}. 100 % betyder ingen hungerförlust alls, och står du i båda områdena gäller det större värdet.\n\nSom standard räknas bara arbetsbänken som station, och bara gårdsvakter du har [[gc.basisessen.basefood_access|åtkomst]] till. Andra moddar som ändrar matens varaktighet, till exempel ValheimPlus, fortsätter fungera; besparingen läggs ovanpå."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Bara gårdsvakter med åtkomst",
+    "short": "Bara dina egna eller tillåtna gårdsvakter minskar hungern.",
+    "body": "På: bara en aktiv gårdsvakt som du har åtkomst till räknas, alltså din egen eller en där du är tillåten. Av: varje aktiv gårdsvakt räknas, även någon annans. Inställningen är en [[gc.serverrules|serverregel]]."
+  }
+}

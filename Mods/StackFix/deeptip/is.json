@@ -1,0 +1,18 @@
+{
+  "$locale": "is",
+  "gc.stackfix": {
+    "title": "Sjálfvirk hrúgulagfæring fyrir ValheimPlus",
+    "short": "Sjálfvirk hrúga ValheimPlus geymir líka brynjur, skartgripi og EpicLoot hluti; flýtistikan er áfram vernduð.",
+    "body": "Modið bætir við tveimur eiginleikum: [[gc.stackfix.stackfix|geymslu brynja, skartgripa og EpicLoot efna]], sem virkar aðeins með ValheimPlus, og [[gc.stackfix.hotbar|vernd flýtistikunnar]]. Það tilheyrir pakkanum **ValheimPlusPlus** ([[gc.kern.stufe|stig]] 3 „Vanilla+“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nStilltu það í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Geyma brynjur, skartgripi og EpicLoot efni",
+    "short": "Sjálfvirk hrúga ValheimPlus setur brynjur, skyldi, skartgripi og EpicLoot efni aftur í samsvarandi kistur.",
+    "body": "Ef ValheimPlus er stillt á að sleppa búnaði í sjálfvirkri hrúgu sleppir það hverjum hlut sem hægt er að klæðast, svo EpicLoot hlutir ná aldrei í kistuna, jafnvel þótt hún geymi sama hlut. Með þessum eiginleika fara brynjur, skyldir og skartgripir, líka galdraðir, aftur í kistur sem geyma sama hlut. Það sama gildir um EpicLoot efni eins og ryk, kjarna, hráefni, rúnasteina og brotasteina, sem ValheimPlus tekur fyrir skotfæri vegna merkis.\n\nVopn, verkfæri, kyndlar og alvöru skotfæri fylgja áfram stillingu ValheimPlus. Hlutir sem þú klæðist, [[gc.stackfix.hotbar|flýtistikan]] ef þú vilt, og [[gc.schloesser.itemlock|læstir hlutir]] eru áfram í eignaskránni þinni."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Vernda flýtistiku",
+    "short": "Hlutir í efstu röð eignaskrárinnar eru aldrei hrúgaðir í kistur.",
+    "body": "Þetta gildir um alla hrúgun úr eignaskránni þinni í kistur, með eða án ValheimPlus: hnappinn „Bæta við hrúgur“, að halda E inni við kistu og sjálfvirka hrúgu ValheimPlus. Þannig verða verkfæri, vopn og matur á lyklum 1 til 8 áfram hjá þér. Þú verndar stakan hlut hvar sem er með [[gc.schloesser.itemlock|lásunum]]."
+  }
+}

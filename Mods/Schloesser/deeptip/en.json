@@ -30,8 +30,8 @@
   },
   "gc.schloesser.itemlock_grave": {
     "title": "Back to their slot after death",
-    "short": "When you empty your own tombstone, locked items return to their slot.",
-    "body": "If something else lies in a locked item's slot, it moves to a free slot; if none is free, the two swap and the displaced item stays in the tombstone. Equipped items and quest items never go into the tombstone this way. A message says how many items came back and how many were moved; whatever no longer fits into your inventory stays in the tombstone like in vanilla."
+    "short": "When you empty your own tombstone, all items return to their old slot.",
+    "body": "This includes the hotbar (1–8). If something else lies in the slot, it moves to a free slot, outside the hotbar if possible. If none is free, locked items swap places and the displaced item stays in the tombstone; items that are not locked then displace nothing. Equipped items and quest items never go into the tombstone this way. A message says how many items came back and how many were moved; whatever no longer fits into your inventory stays in the tombstone like in vanilla."
   },
   "gc.schloesser.chestlock": {
     "title": "Lock chests for automation",

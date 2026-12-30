@@ -1,0 +1,18 @@
+{
+  "$locale": "sr",
+  "gc.stackfix": {
+    "title": "Ispravka automatskog slaganja za ValheimPlus",
+    "short": "Automatsko slaganje ValheimPlus-a odlaže i oklop, nakit i EpicLoot predmete; brza traka ostaje zaštićena.",
+    "body": "Mod dodaje dve funkcije: [[gc.stackfix.stackfix|odlaganje oklopa, nakita i EpicLoot materijala]], koje radi samo uz ValheimPlus, i [[gc.stackfix.hotbar|zaštitu brze trake]]. Pripada paketu **ValheimPlusPlus** ([[gc.kern.stufe|nivo]] 3 „Vanilla+“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\nPodešava se u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Odlaganje oklopa, nakita i EpicLoot materijala",
+    "short": "Automatsko slaganje ValheimPlus-a opet odlaže oklop, štitove, nakit i EpicLoot materijale u odgovarajuće sanduke.",
+    "body": "Ako je ValheimPlus podešen da pri automatskom slaganju preskače opremu, preskače svaki predmet koji se može opremiti, pa EpicLoot predmeti nikad ne dospeju u sanduk, čak i ako tamo leži isti predmet. Sa ovom funkcijom oklop, štitovi i nakit, i magični, opet idu u sanduke koji sadrže isti predmet. Isto važi za EpicLoot materijale poput prašine, esencija, reagenasa, runskih kamenova i kamenova krhotina, koje ValheimPlus zbog jedne oznake smatra municijom.\n\nOružje, alati, baklje i prava municija i dalje prate podešavanje ValheimPlus-a. Opremljeni predmeti, po želji [[gc.stackfix.hotbar|brza traka]] i [[gc.schloesser.itemlock|zaključani predmeti]] ostaju u inventaru."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Zaštiti brzu traku",
+    "short": "Predmeti u gornjem redu inventara nikad ne završe u sanducima pri slaganju.",
+    "body": "Ovo važi za svako slaganje iz tvog inventara u sanduke, sa ValheimPlus-om i bez njega: dugme „Odloži gomile“, držanje E kod sanduka i automatsko slaganje ValheimPlus-a. Tako alati, oružje i hrana na tasterima 1 do 8 ostaju kod tebe. Pojedinačne predmete svuda štitiš [[gc.schloesser.itemlock|bravama]]."
+  }
+}

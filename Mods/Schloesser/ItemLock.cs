@@ -65,7 +65,7 @@ internal static class Plugin
 		ProtectFromTakeAll = Gc.Bind(Config, "2 - Item Lock - Rules", "ProtectFromTakeAll", true, "Fixierte Items in Kisten und Fahrzeugen bleiben bei 'Alles nehmen' liegen (Grabsteine ausgenommen).");
 		WhiteStacksTakeNew = Gc.Bind(Config, "2 - Item Lock - Rules", "WhiteStacksTakeNewItems", true, "Neue Items gleicher Art (Aufheben, Alles nehmen, Craften) dürfen in weiß fixierte Stapel. Aus = sie bekommen einen eigenen Stapel.");
 		RedStacksTakeNew = Gc.Bind(Config, "2 - Item Lock - Rules", "RedStacksTakeNewItems", false, "Neue Items gleicher Art dürfen in rot fixierte Stapel und sind dann ebenfalls gesperrt. Aus = sie bekommen einen eigenen Stapel.");
-		RestoreAfterDeath = Gc.Bind(Config, "2 - Item Lock - Rules", "RestoreAfterDeath", true, "Beim Leeren des eigenen Grabsteins kommen fixierte Items auf ihren alten Platz. Was dort liegt, wandert auf einen freien Platz oder in den Grabstein.");
+		RestoreAfterDeath = Gc.Bind(Config, "2 - Item Lock - Rules", "RestoreAfterDeath", true, "Beim Leeren des eigenen Grabsteins kommen alle Items auf ihren alten Platz. Was dort liegt, wandert auf einen freien Platz; für fixierte Items notfalls in den Grabstein.");
 
 		VPlusFilter.Apply(harmony);
 	}
@@ -509,6 +509,11 @@ internal static class MoveAllPatch
 /// Bodenitems u. U. nach einer Stunde weg, ItemDrop.cs:1405–1407). Ausgerüstete Items und Quest-Items bleiben im
 /// Inventar; dann läuft das fixierte Item den normalen Weg und bleibt, wenn nichts frei ist, im Grabstein. Was von den
 /// übrigen Grabstein-Items nicht mehr passt, bleibt wie in Vanilla im Grabstein.
+///
+/// Gorduan, 30.12.2026: wrong items ended up in the hotbar (1–8), because only locked items were restored. Whatever the player had
+/// picked up since the death kept its slot, and Valheim put the grave item into the next free one, often another hotbar slot,
+/// which in turn blocked the item that belonged there. Now every grave item returns to its old slot. Unlocked items never push
+/// anything into the tombstone; without a free slot they go Valheim's normal way.
 /// </summary>
 [HarmonyPatch(typeof(Inventory), nameof(Inventory.MoveAll))]
 internal static class GraveRestorePatch
@@ -533,14 +538,21 @@ internal static class GraveRestorePatch
 		}
 		List<ItemDrop.ItemData> locked = fromInventory.m_inventory.FindAll(item =>
 			Gc.IsLocked(item) && item.m_gridPos.x >= 0 && item.m_gridPos.y >= 0 && item.m_gridPos.x < __instance.m_width && item.m_gridPos.y < __instance.m_height);
-		if (locked.Count == 0)
+		List<ItemDrop.ItemData> others = fromInventory.m_inventory.FindAll(item => !Gc.IsLocked(item) && !FromBar(item)
+			&& item.m_gridPos.x >= 0 && item.m_gridPos.y >= 0 && item.m_gridPos.x < __instance.m_width && item.m_gridPos.y < __instance.m_height);
+		if (locked.Count == 0 && others.Count == 0)
 		{
 			return;
 		}
-		HashSet<int> reserved = new();
+		HashSet<int> reserved = new(); // slots of the locked items
 		foreach (ItemDrop.ItemData item in locked)
 		{
 			reserved.Add(Key(item.m_gridPos));
+		}
+		HashSet<int> wanted = new(reserved); // slots of all returning items
+		foreach (ItemDrop.ItemData item in others)
+		{
+			wanted.Add(Key(item.m_gridPos));
 		}
 		__state = new State();
 		foreach (ItemDrop.ItemData item in locked)
@@ -549,7 +561,11 @@ internal static class GraveRestorePatch
 			bool swap = false;
 			if (occupant != null)
 			{
-				Vector2i free = FreeSlot(__instance, reserved, __instance.TopFirst(occupant));
+				Vector2i free = FreeSlot(__instance, wanted, __instance.TopFirst(occupant));
+				if (free.x < 0)
+				{
+					free = FreeSlot(__instance, reserved, __instance.TopFirst(occupant)); // locked items go first
+				}
 				if (free.x >= 0)
 				{
 					occupant.m_gridPos = free; // nur umsetzen: gleiches Objekt, Ausrüstung und Stapel bleiben unverändert
@@ -578,6 +594,7 @@ internal static class GraveRestorePatch
 			__instance.m_inventory.Add(item);
 			__state.Restored++;
 		}
+		RestoreOthers(__instance, fromInventory, others, wanted, __state);
 		__instance.Changed();
 		fromInventory.Changed();
 	}
@@ -604,14 +621,53 @@ internal static class GraveRestorePatch
 		}
 	}
 
+	/// <summary>Unlocked grave items: back to the old slot if it is free or can be freed.</summary>
+	private static void RestoreOthers(Inventory inventory, Inventory grave, List<ItemDrop.ItemData> items, HashSet<int> wanted, State state)
+	{
+		HashSet<ItemDrop.ItemData> home = new(); // two grave items with the same slot: the first one keeps it
+		foreach (ItemDrop.ItemData item in items)
+		{
+			// Too few slots for everything left in the grave: what fits onto existing stacks takes no slot (MoveAll merges it)
+			if (inventory.GetEmptySlots() < grave.m_inventory.Count && item.m_shared.m_maxStackSize > 1
+				&& inventory.FindFreeStackSpace(item.m_shared.m_name, item.m_worldLevel) >= item.m_stack)
+			{
+				continue;
+			}
+			ItemDrop.ItemData? occupant = inventory.GetItemAt(item.m_gridPos.x, item.m_gridPos.y);
+			if (occupant != null)
+			{
+				bool merges = occupant.IsSameType(item) && occupant.m_stack + item.m_stack <= occupant.m_shared.m_maxStackSize && !Plugin.Closed(occupant);
+				Vector2i free = merges || home.Contains(occupant) || Gc.IsLocked(occupant) ? new Vector2i(-1, -1) : FreeSlot(inventory, wanted, inventory.TopFirst(occupant));
+				if (free.x < 0)
+				{
+					continue; // MoveAll merges it or finds another slot
+				}
+				occupant.m_gridPos = free;
+				state.Moved++;
+			}
+			else if (inventory.GetEmptySlots() <= 0)
+			{
+				break;
+			}
+			grave.m_inventory.Remove(item);
+			inventory.m_inventory.Add(item);
+			home.Add(item);
+			state.Restored++;
+		}
+	}
+
+	/// <summary>From the leash bar or the supply bar: its slot in the grave means nothing, the bars fetch it themselves (AfterMove).</summary>
+	private static bool FromBar(ItemDrop.ItemData item) =>
+		item.m_customData != null && (item.m_customData.ContainsKey("gc_lb_slot") || item.m_customData.ContainsKey("gc_sb_slot"));
+
 	private static int Key(Vector2i pos) => pos.y * 1000 + pos.x;
 
-	/// <summary>Freier Platz wie Inventory.FindEmptySlot, aber nicht auf einem Platz, den ein fixiertes Grabstein-Item braucht.</summary>
+	/// <summary>Freier Platz, den kein Grabstein-Item braucht; die Hauptleiste (Reihe 0) erst, wenn sonst nichts frei ist.</summary>
 	private static Vector2i FreeSlot(Inventory inventory, HashSet<int> reserved, bool topFirst)
 	{
-		for (int i = 0; i < inventory.m_height; i++)
+		for (int i = 1; i <= inventory.m_height; i++)
 		{
-			int y = topFirst ? i : inventory.m_height - 1 - i;
+			int y = i == inventory.m_height ? 0 : topFirst ? i : inventory.m_height - i;
 			for (int x = 0; x < inventory.m_width; x++)
 			{
 				if (!reserved.Contains(y * 1000 + x) && inventory.GetItemAt(x, y) == null)
@@ -1180,7 +1236,9 @@ internal static class VPlusFilter
 /// Quelle), fragt EpicLoot.Compatibility.ItemFavorites.IsProtected (gedacht für die Mod Item Favorite Framework). Items mit
 /// Schloss (weiß oder rot) gelten dort jetzt als geschützt und erscheinen nicht zur Auswahl. Verzaubern und Verbessern eines
 /// Items mit Schloss bleibt erlaubt (es wird verändert, nicht verbraucht). Bezahlen wie beim Craften: Weiße Schlösser
-/// dürfen Kosten tragen, rote nie (InventoryManagement.CountItem und RemoveItem im roten Kontext).
+/// dürfen Kosten tragen, rote nie (InventoryManagement.CountItem und RemoveItem im roten Kontext; seit EpicLoot 0.16.0
+/// zusätzlich CanCoverOutside und TakeOutside, über die der Tisch jetzt bezahlt). „Alles einlagern“ ins Tischlager lässt
+/// Items mit Schloss im Inventar.
 /// Ohne EpicLoot oder mit einer Fassung ohne diese Stellen geschieht nichts. Angemeldet in Start, wenn alle Mods geladen sind.
 /// </summary>
 internal static class EpicLootGuard
@@ -1204,20 +1262,49 @@ internal static class EpicLootGuard
 			}
 			harmony.Patch(isProtected, postfix: new HarmonyMethod(typeof(EpicLootGuard), nameof(Protected)));
 			Type? inventory = AccessTools.TypeByName("EpicLoot_UnityLib.InventoryManagement");
-			int costs = 0;
-			foreach (MethodInfo? method in new[]
+			const BindingFlags Any = BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.DeclaredOnly;
+			// Bis 0.15.6 bezahlten die Fenster über CountItem/RemoveItem. Seit 0.16.0 prüft nur noch „leistbar?“ über CountItem;
+			// bezahlt wird in Settle über die privaten CanCoverOutside und TakeOutside, die das Inventar direkt fragen
+			// (InventoryManagement.cs:413, 471 in 0.16.3). Nicht Pay oder Settle selbst: Pay kehrt vor dem asynchronen Settle
+			// zurück, und in Settle läuft am Ende das Verzaubern selbst (onDone), das nicht im roten Kontext laufen soll.
+			bool Cost(MethodInfo? method)
 			{
-				inventory != null ? AccessTools.Method(inventory, "CountItem", new[] { typeof(string) }) : null,
-				inventory != null ? AccessTools.Method(inventory, "RemoveItem", new[] { typeof(string), typeof(int) }) : null,
-			})
-			{
-				if (method != null)
+				if (method == null)
 				{
-					harmony.Patch(method, prefix: new HarmonyMethod(typeof(EpicLootGuard), nameof(CostPrefix)), finalizer: new HarmonyMethod(typeof(EpicLootGuard), nameof(CostFinalizer)));
-					costs++;
+					return false;
+				}
+				harmony.Patch(method, prefix: new HarmonyMethod(typeof(EpicLootGuard), nameof(CostPrefix)), finalizer: new HarmonyMethod(typeof(EpicLootGuard), nameof(CostFinalizer)));
+				return true;
+			}
+			bool count = Cost(inventory != null ? AccessTools.Method(inventory, "CountItem", new[] { typeof(string) }) : null);
+			bool remove = Cost(inventory != null ? AccessTools.Method(inventory, "RemoveItem", new[] { typeof(string), typeof(int) }) : null);
+			bool settles = inventory?.GetMethod("Settle", Any) != null;
+			bool cover = Cost(inventory?.GetMethod("CanCoverOutside", Any));
+			bool take = Cost(inventory?.GetMethod("TakeOutside", Any));
+			bool red = count && remove && (!settles || (cover && take));
+
+			// Tischlager (seit 0.15.6, „Alles einlagern“): Lagerbar ist, was StashCatalog.IsStashable meldet. Items mit Schloss
+			// bleiben beim Einlagern im Inventar, rot fixierte zählen und bezahlen auch auf dem Weg über Lager-Sorten nicht
+			// (CountStashKindInInventory und RemoveStashKindFromInventory gehen die Inventarliste selbst durch).
+			Type? catalog = AccessTools.TypeByName("EpicLoot_UnityLib.StashCatalog");
+			Type? stash = AccessTools.TypeByName("EpicLoot_UnityLib.EnchantingTableStash");
+			MethodInfo? stashable = catalog?.GetMethod("IsStashable", Any, null, new[] { typeof(ItemDrop.ItemData) }, null);
+			MethodInfo? depositAll = stash?.GetMethod("DepositAll", Any, null, Type.EmptyTypes, null);
+			bool stored = false;
+			if (stashable != null)
+			{
+				harmony.Patch(stashable, postfix: new HarmonyMethod(typeof(EpicLootGuard), nameof(Stashable)));
+				if (depositAll != null)
+				{
+					harmony.Patch(depositAll, prefix: new HarmonyMethod(typeof(EpicLootGuard), nameof(DepositPrefix)), finalizer: new HarmonyMethod(typeof(EpicLootGuard), nameof(DepositFinalizer)));
+					stored = true;
 				}
 			}
-			VppPlugin.Log.LogInfo($"Schlösser: Items mit Schloss sind in den EpicLoot-Fenstern geschützt{(costs == 2 ? ", rote bezahlen nie" : "")}.");
+			VppPlugin.Log.LogInfo($"Schlösser: Items mit Schloss sind in den EpicLoot-Fenstern geschützt{(red ? ", rote bezahlen nie" : "")}{(stored ? ", „Alles einlagern“ lässt sie im Inventar" : "")}.");
+			if (!red)
+			{
+				VppPlugin.Log.LogWarning($"Schlösser: Roter Schutz beim Bezahlen am EpicLoot-Verzaubertisch nur teilweise angebunden (CountItem {count}, RemoveItem {remove}, CanCoverOutside {cover}, TakeOutside {take}); rot fixierte Items könnten Kosten tragen.");
+			}
 		}
 		catch (Exception e)
 		{
@@ -1236,6 +1323,21 @@ internal static class EpicLootGuard
 	private static void CostPrefix(out bool __state) => __state = Plugin.ItemsOn && RedContext.Enter(ref GcHooks.RedCraft);
 
 	private static void CostFinalizer(bool __state) => RedContext.Exit(ref GcHooks.RedCraft, __state);
+
+	private static int depositing;
+
+	private static void DepositPrefix(out bool __state) => __state = Plugin.ItemsOn && RedContext.Enter(ref depositing);
+
+	private static void DepositFinalizer(bool __state) => RedContext.Exit(ref depositing, __state);
+
+	/// <summary>Beim „Alles einlagern“ bleibt jedes Item mit Schloss im Inventar; beim Bezahlen (roter Kontext) zählen rot fixierte nicht.</summary>
+	private static void Stashable(ItemDrop.ItemData item, ref bool __result)
+	{
+		if (__result && Plugin.ItemsOn && item != null && ((depositing > 0 && Gc.IsLocked(item)) || (GcHooks.RedCraft > 0 && Gc.IsHardLocked(item))))
+		{
+			__result = false;
+		}
+	}
 }
 
 /// <summary>

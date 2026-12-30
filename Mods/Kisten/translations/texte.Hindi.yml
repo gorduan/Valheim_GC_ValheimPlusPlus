@@ -1,0 +1,9 @@
+# texte.Hindi.yml - Hindi. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "एक नग संदूक में रहता है"
+vpp_t_keepone_desc: "जब ValheimPlus संदूकों से कुछ लेता है (क्राफ्टिंग, आग, स्मेल्टर, खाना पकाने के स्टेशन, किण्वक, मंत्रमुग्ध मेज़, इनपुट और आउटपुट संदूक), तो हर किस्म का एक नग संदूक में रहता है, क्रमबद्ध करने और ढेर रखने के लिए।"
+vpp_t_keepone_craft_name: "… क्राफ्ट और निर्माण करते समय"
+vpp_t_keepone_craft_desc: "तब भी जब आप संदूकों से क्राफ्ट या निर्माण करते हैं (ValheimPlus Craft from Chest)।"
+vpp_t_keepone_machines_name: "… मशीनों के लिए"
+vpp_t_keepone_machines_desc: "तब भी जब आग, स्मेल्टर, खाना पकाने के स्टेशन, किण्वक और ढाल जनरेटर संदूकों से दोबारा भरते हैं, इनपुट और आउटपुट संदूकों के रास्ते भी।"
+vpp_t_keepone_table_name: "… मंत्रमुग्ध मेज़ पर"
+vpp_t_keepone_table_desc: "तब भी जब EpicLoot की मंत्रमुग्ध मेज़ संदूकों से भुगतान करती है।"

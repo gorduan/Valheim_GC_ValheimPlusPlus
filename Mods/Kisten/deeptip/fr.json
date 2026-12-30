@@ -1,0 +1,72 @@
+{
+  "$locale": "fr",
+  "gc.kisten": {
+    "title": "Coffres liés et menu des bâtiments",
+    "short": "Coffres liés : contenu affiché ensemble ; le menu des bâtiments montre fonderies et autres et choisit les coffres pour ValheimPlus.",
+    "body": "Le mod ajoute trois fonctions :\n- [[gc.kisten.linked]] : plusieurs coffres comme un seul grand stockage\n- [[gc.kisten.stationmenu]] : voir, reprendre et remplir le contenu des fonderies et autres\n- [[gc.kisten.stationchests]] pour ValheimPlus, ainsi que la [[gc.kisten.table|table d'enchantement depuis les coffres]]\n\nIl fait partie du paquet **ValheimPlusPlus** ([[gc.kern.stufe|niveau]] 3 « Vanilla+ »). Les trois fonctions sont des [[gc.serverrules|règles du serveur]] et nécessitent aussi le mod sur le serveur, ce qui est toujours le cas dans votre propre monde ; si le serveur a le mod, tous les joueurs en ont besoin.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Coffres liés",
+    "short": "Alt+K lie des coffres à un coffre principal ; ouvrez l'un d'eux et vous voyez le contenu de tous.",
+    "body": "Regardez un coffre et appuyez sur Alt+K (réglable) : il devient le [[gc.kisten.mainchest|coffre principal]]. Appuyez ensuite sur la même touche sur chaque coffre qui doit en faire partie ; une nouvelle pression sur un coffre lié le détache. Lorsque vous ouvrez un coffre du groupe, la fenêtre affiche les emplacements de tous les coffres les uns sous les autres, et vous pouvez prendre, déposer, trier et [[gc.schloesser.itemlock|verrouiller]] partout.\n\nChaque coffre conserve ses propres objets, même si le mod venait à manquer ; un coffre que quelqu'un d'autre a ouvert est absent de la vue. Les coffres liés sont une [[gc.serverrules|règle du serveur]].",
+    "aliases": [
+      "coffres liés",
+      "coffre lié",
+      "Lier des coffres"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Coffre principal",
+    "short": "Le coffre auquel d'autres coffres sont rattachés ; ses emplacements viennent en premier dans la vue commune.",
+    "body": "Chaque groupe de [[gc.kisten.linked|coffres liés]] a exactement un coffre principal, et un coffre principal ne peut pas lui-même être rattaché à un autre. Seuls peuvent être liés les coffres construits ayant la même confidentialité (public ou privé), auxquels vous avez accès, situés dans les mêmes zones de balise et à {gc_kisten_linked_distance} au plus du coffre principal.\n\nMaintenez Alt et regardez un coffre pour éclairer son groupe : le coffre principal en orange, les autres en vert. Le texte de survol indique le nombre de coffres liés.",
+    "aliases": [
+      "coffre principal"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Menu des bâtiments",
+    "short": "Maj+E sur les fonderies et autres : voir le contenu, reprendre minerai et combustible, tout ajouter.",
+    "body": "Utilisez un bâtiment de production comme une fonderie, un haut fourneau, un four à charbon, un moulin, une roue ou une raffinerie d'Eitr avec Maj+E : le menu montre la file d'attente et le combustible, vous retirez les matières premières, le combustible ou les produits qui attendent là, et « Tout ajouter » remplit depuis l'inventaire. Sur les ruches, les nids d'oiseau et les extracteurs de sève, il montre le niveau de remplissage et récolte ; E seul fonctionne partout comme d'habitude.\n\nAvec ValheimPlus, vous choisissez aussi ici les [[gc.kisten.stationchests|coffres d'entrée et de sortie]], et à la table d'enchantement d'EpicLoot les coffres pour son [[gc.kisten.table|matériau]]. Le menu est une [[gc.serverrules|règle du serveur]].",
+    "aliases": [
+      "menu des bâtiments",
+      "Contenu et coffres"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Coffres d'entrée et de sortie",
+    "short": "Des coffres propres à chaque bâtiment pour l'automatisation de ValheimPlus : d'où il est rempli et où va sa production.",
+    "body": "Dans le [[gc.kisten.stationmenu|menu des bâtiments]], vous choisissez pour les fonderies et autres, par matière première et pour le combustible, des [[gc.kisten.inputchests|coffres d'entrée]], ainsi que des coffres de sortie pour les produits ; les ruches, les nids d'oiseau et les extracteurs de sève n'ont que des coffres de sortie. Sans attribution, ValheimPlus utilise comme avant tous les coffres à portée.\n\nSi vous le souhaitez, les coffres attribués brillent tant que le menu est ouvert : entrées en vert, sorties en rouge, les deux en bleu. La fonction nécessite ValheimPlus et est une [[gc.serverrules|règle du serveur]] ; avec elle, la [[gc.kisten.table|table d'enchantement depuis les coffres]] d'EpicLoot peut aussi payer."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Coffres d'entrée",
+    "short": "Coffres où un bâtiment ou la table d'enchantement prend son matériau, au lieu de tous les coffres alentour.",
+    "body": "Si une matière première ou le combustible d'un bâtiment a des coffres d'entrée, l'automatisation de ValheimPlus ne la prend plus que dans ceux-ci ; ce qui n'a pas d'attribution vient toujours de tous les coffres à portée. La table d'enchantement d'EpicLoot a un seul jeu de coffres d'entrée pour tout le [[gc.kisten.table|matériau]].\n\nDans le [[gc.kisten.stationmenu|menu des bâtiments]], cliquez sur « Choisir » puis sur le coffre ; un clic droit annule. Le coffre doit être public, situé dans les mêmes zones de balise que le bâtiment et à {gc_kisten_stationchests_distance} au plus ; un [[gc.kisten.linked|coffre lié]] apporte tout son groupe. Les coffres [[gc.schloesser.chestlock|verrouillés]] avec Alt+L ne comptent jamais.",
+    "aliases": [
+      "coffres d'entrée",
+      "coffre d'entrée"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Table d'enchantement depuis les coffres",
+    "short": "La table d'enchantement EpicLoot paie les coûts d'abord depuis l'inventaire, puis depuis les coffres.",
+    "body": "Si votre inventaire ne suffit pas pour le matériau, les piastres ou les runes à la table d'enchantement d'EpicLoot, la table paie le reste depuis les coffres. Sans attribution, elle utilise, comme la fabrication de ValheimPlus (Craft from Chest), tous les coffres à sa portée et selon ses réglages ; si Craft from Chest est désactivé, elle s'en tient à votre inventaire. Si vous choisissez des [[gc.kisten.inputchests|coffres d'entrée]] avec Maj+E à la table, elle ne paie que depuis ceux-ci, même avec Craft from Chest désactivé.\n\nLes coffres [[gc.schloesser.chestlock|verrouillés]] avec Alt+L et les objets [[gc.schloesser.red|verrouillés en rouge]] ne paient jamais. Les objets des coffres n'apparaissent pas dans les listes de sacrifice ou d'enchantement ; ils ne portent que les coûts.",
+    "aliases": [
+      "Matériau pour la table d'enchantement"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "Table d'enchantement EpicLoot depuis les coffres",
+    "short": "Règle du serveur : la table d'enchantement EpicLoot peut aussi payer les coûts depuis les coffres.",
+    "body": "Actuellement {gc_kisten_stationchests_table}. Le fonctionnement est décrit sous [[gc.kisten.table]]. Il nécessite EpicLoot et ValheimPlus, les [[gc.kisten.stationchests|coffres d'entrée et de sortie]] activés et le mod aussi sur le serveur ; ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Un exemplaire reste dans le coffre",
+    "short": "Règle du serveur : quand ValheimPlus prend dans les coffres, un exemplaire de chaque sorte y reste.",
+    "body": "Actuellement {gc_kisten_keepone}. Lors de la fabrication depuis les coffres, du rechargement des feux, des fonderies, des postes de cuisine, des fermenteurs et des générateurs de bouclier, à la table d'enchantement d'EpicLoot et via les [[gc.kisten.stationchests|coffres d'entrée et de sortie]], un exemplaire de chaque sorte reste dans chaque coffre. Ainsi, le coffre sait toujours ce qui lui appartient, et « Objets similaires » et le tri remettent cette sorte à cet endroit. Le dernier exemplaire ne compte pas pour la fabrication. Si un objet [[gc.schloesser.itemlock|verrouillé]] en rouge de cette sorte se trouve dans le coffre, le reste peut partir. Ce que vous retirez vous-même et « Prendre tout » ne sont pas concernés. Quand la règle s'applique se règle en dessous : lors de la fabrication et de la construction, pour les machines, à la table d'enchantement. Elle nécessite ValheimPlus ; les réglages sont des [[gc.serverrules|règles du serveur]]."
+  }
+}

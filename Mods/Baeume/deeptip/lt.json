@@ -1,0 +1,32 @@
+{
+  "$locale": "lt",
+  "gc.baeume": {
+    "title": "Medžiai atauga (modifikacija)",
+    "short": "Medžių kelmai po daigo augimo laiko vėl išauga į medį.",
+    "body": "Modifikacija leidžia nukirstiems medžiams [[gc.baeume.treeregrow|atželti]]: po laukimo laiko kelmas vėl virsta tuo pačiu medžiu. Ji priklauso paketui **ValheimPlusPlus** ([[gc.kern.stufe|lygis]] 4 „GC lengvas“), jos reikia serveriui ir visiems žaidėjams.\n\nJungiklis ir laukimo laikai yra [[gc.serverrules|serverio taisyklės]]; tik [[gc.baeume.treeregrowhover|likusį laiką ant kelmų]] nustatote patys.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Medžiai atauga",
+    "short": "Kelmai po savo daigo augimo laiko vėl virsta tuo pačiu medžiu.",
+    "body": "Nukirtus medį, jo kelmas prisimena, koks medis ten stovėjo, ir po laukimo laiko vėl jį parodo su augimo animacija. Laukimo laikas atitinka tinkamą daigą žaidime; medžiams be daigo, pavyzdžiui, [[valheim.biome.swamp|Pelkėje]] ar [[valheim.biome.ashlands|Pelenžemėse]], reikia {gc_baeume_treeregrow_fallback}, o [[gc.baeume.treeregrow_override|fiksuotas laukimo laikas]] pakeičia abu. Laikas eina žaidimo laiku ir saugomas kelme, net per perkrovimus.\n\nJei kelmą išrausite arba tiesiai ant jo kažką pastatote, niekas neataugs. Pasaulio generavimo kelmai lieka kelmais."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Fiksuotas laukimo laikas",
+    "short": "0 naudoja daigo augimo laiką; didesnė už 0 vertė šį žaidimo laiką taiko visiems medžiams.",
+    "body": "Šiuo metu {gc_baeume_treeregrow_override}. Esant 0 kiekvienas kelmas laukia tiek, kiek jo medžio daigas; jei kita modifikacija keičia šį laiką, galioja jos vertė. Didesnė už 0 vertė: laikas taikomas visiems medžiams, taip pat ir tiems be daigo; viena Valheim diena trunka 30 minučių. Fiksuoti laikai kinta pagal [[gc.baeume.treeregrow_spread|atsitiktinį nuokrypį]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Atsitiktinis nuokrypis",
+    "short": "Išsklaido fiksuotus laukimo laikus, kad ne visi medžiai ataugtų vienu metu.",
+    "body": "Šiuo metu {gc_baeume_treeregrow_spread}; 0,25 reiškia pliusą ar minusą 25 %. Taikoma [[gc.baeume.treeregrow_override|fiksuotam laukimo laikui]] ir laukimo laikui be daigo, nes daigų laikai jau turi savo ribas."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Likęs laikas ant kelmų",
+    "short": "Kelmo užvedimo tekstas rodo, kada medis atauga.",
+    "body": "Pažvelgus į kelmą, jo būsena rodoma kaip augalams: likęs laikas, „netrukus atauga“ arba „kliudo statinio dalis, neataugs“. Kelmai, kurie neatauga ([[gc.baeume.treeregrow|atauga]]), to nerodo. Šį rodymą nustatote sau patys."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "es",
+  "gc.stackfix": {
+    "title": "Arreglo de apilado automático para ValheimPlus",
+    "short": "El apilado automático de ValheimPlus también guarda armadura, joyas y objetos de EpicLoot; la barra rápida sigue protegida.",
+    "body": "El mod añade dos funciones: [[gc.stackfix.stackfix|guardar armadura, joyas y materiales de EpicLoot]], que solo funciona con ValheimPlus, y la [[gc.stackfix.hotbar|protección de la barra rápida]]. Pertenece al paquete **ValheimPlusPlus** ([[gc.kern.stufe|nivel]] 3 “Vanilla+”) y solo se ejecuta en tu lado; si un servidor solo permite un nivel inferior, allí está desactivado.\n\nConfigúralo en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Guardar armadura, joyas y materiales de EpicLoot",
+    "short": "El apilado automático de ValheimPlus vuelve a guardar armadura, escudos, joyas y materiales de EpicLoot en los cofres adecuados.",
+    "body": "Si ValheimPlus está configurado para ignorar el equipo durante el apilado automático, se salta todo objeto equipable, de modo que los objetos de EpicLoot nunca llegan al cofre, aunque allí haya el mismo objeto. Con esta función, la armadura, los escudos y las joyas, también los mágicos, vuelven a ir a los cofres que contienen el mismo objeto. Lo mismo ocurre con los materiales de EpicLoot, como polvo, esencias, reactivos, piedras rúnicas y piedras de fragmento, que ValheimPlus confunde con munición por una etiqueta.\n\nLas armas, las herramientas, las antorchas y la munición real siguen el ajuste de ValheimPlus. Los objetos equipados, la [[gc.stackfix.hotbar|barra rápida]] si quieres, y los [[gc.schloesser.itemlock|objetos bloqueados]] se quedan en tu inventario."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Proteger la barra rápida",
+    "short": "Los objetos de la fila superior del inventario nunca se apilan en cofres.",
+    "body": "Esto se aplica a todo apilado desde tu inventario a los cofres, con o sin ValheimPlus: el botón “Colocar montones”, mantener E en un cofre y el apilado automático de ValheimPlus. Así, las herramientas, las armas y la comida en las teclas 1 a 8 se quedan contigo. Los objetos sueltos los proteges en cualquier lugar con los [[gc.schloesser.itemlock|candados]]."
+  }
+}

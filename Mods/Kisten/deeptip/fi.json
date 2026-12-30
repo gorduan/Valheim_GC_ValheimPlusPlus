@@ -1,0 +1,72 @@
+{
+  "$locale": "fi",
+  "gc.kisten": {
+    "title": "Yhdistetyt arkut ja rakennusvalikko",
+    "short": "Yhdistetyt arkut näyttävät sisältönsä yhdessä; rakennusvalikko näyttää sulatusuunit ym. ja valitsee arkut ValheimPlusille.",
+    "body": "Modi tuo kolme ominaisuutta:\n- [[gc.kisten.linked]]: useita arkkuja yhtenä isona varastona\n- [[gc.kisten.stationmenu]]: näe sulatusuunien ym. sisältö, ota takaisin ja täytä\n- [[gc.kisten.stationchests]] ValheimPlusille sekä [[gc.kisten.table|lumouspöytä arkuista]]\n\nSe kuuluu **ValheimPlusPlus**-pakettiin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”). Kaikki kolme ominaisuutta ovat [[gc.serverrules|palvelimen sääntöjä]] ja tarvitsevat modin myös palvelimella, mikä on aina totta omassa maailmassasi; jos palvelimella on modi, kaikki pelaajat tarvitsevat sen.",
+    "see": [
+      "gc.kisten.mainchest",
+      "gc.kisten.inputchests",
+      "gc.kisten.stationchests_table"
+    ]
+  },
+  "gc.kisten.linked": {
+    "title": "Yhdistetyt arkut",
+    "short": "Alt+K yhdistää arkut pääarkkuun; avaa yksi niistä, niin näet kaikkien sisällön.",
+    "body": "Katso arkkua ja paina Alt+K (säädettävissä): siitä tulee [[gc.kisten.mainchest|pääarkku]]. Paina sen jälkeen samaa näppäintä jokaisella arkulla, jonka haluat mukaan; uusi painallus yhdistetyllä arkulla irrottaa sen. Kun avaat ryhmän arkun, ikkuna näyttää kaikkien arkkujen paikat allekkain, ja voit ottaa, tallettaa, lajitella ja [[gc.schloesser.itemlock|lukita]] missä tahansa.\n\nJokainen arkku säilyttää omat esineensä, vaikka modi joskus puuttuisi; arkku, jonka joku muu on juuri avannut, puuttuu näkymästä. Yhdistetyt arkut ovat [[gc.serverrules|palvelimen sääntö]].",
+    "aliases": [
+      "Yhdistetyt arkut",
+      "yhdistetty arkku",
+      "Yhdistä arkut"
+    ]
+  },
+  "gc.kisten.mainchest": {
+    "title": "Pääarkku",
+    "short": "Arkku, johon muut arkut liitetään; sen paikat tulevat ensin yhteisessä näkymässä.",
+    "body": "Jokaisella [[gc.kisten.linked|yhdistettyjen arkkujen]] ryhmällä on täsmälleen yksi pääarkku, eikä pääarkkua voi itse liittää toiseen. Yhdistää voi vain rakennettuja arkkuja, joilla on sama yksityisyys (julkinen tai yksityinen), joihin sinulla on pääsy, jotka ovat samojen suojeluskivien alueella ja enintään {gc_kisten_linked_distance} päässä pääarkusta.\n\nPidä Altia pohjassa ja katso arkkua, niin sen ryhmä hehkuu: pääarkku oranssina, muut vihreinä. Osoitinteksti kertoo yhdistettyjen arkkujen määrän.",
+    "aliases": [
+      "Pääarkku"
+    ]
+  },
+  "gc.kisten.stationmenu": {
+    "title": "Rakennusvalikko",
+    "short": "Shift+E sulatusuunilla ym.: näe sisältö, ota malmi ja polttoaine takaisin, lisää kaikki.",
+    "body": "Käytä tuotantorakennusta, kuten sulatusuunia, masuunia, hiiliuunia, tuulimyllyä, rukkia tai eitrijalostamoa, Shift+E:llä: valikko näyttää jonon ja polttoaineen, otat ulos raaka-aineita, polttoainetta tai valmiita tuotteita, ja ”Lisää kaikki” täyttää rakennuksen repustasi. Mehiläispesillä, linnunpesillä ja mahlanpoistimilla se näyttää täyttötason ja satoa; pelkkä E toimii kaikkialla kuten tavallisesti.\n\nValheimPlusin kanssa valitset täällä myös [[gc.kisten.stationchests|sisääntulo- ja ulostuloarkut]] ja EpicLootin lumouspöydällä arkut sen [[gc.kisten.table|materiaalille]]. Valikko on [[gc.serverrules|palvelimen sääntö]].",
+    "aliases": [
+      "Rakennusvalikko",
+      "Sisältö ja arkut"
+    ]
+  },
+  "gc.kisten.stationchests": {
+    "title": "Sisääntulo- ja ulostuloarkut",
+    "short": "Rakennuskohtaiset arkut ValheimPlusin automaatiolle: mistä täytetään ja minne tuotto menee.",
+    "body": "[[gc.kisten.stationmenu|Rakennusvalikossa]] valitset sulatusuuneille ym. raaka-ainekohtaisesti ja polttoaineelle [[gc.kisten.inputchests|sisääntuloarkut]] sekä tuotteille ulostuloarkut; mehiläispesillä, linnunpesillä ja mahlanpoistimilla on vain ulostuloarkkuja. Ilman määritystä ValheimPlus käyttää kuten ennenkin kaikkia arkkuja kantamalla.\n\nMääritetyt arkut hehkuvat halutessasi niin kauan kuin valikko on auki: sisääntulo vihreänä, ulostulo punaisena, molemmat sinisenä. Ominaisuus vaatii ValheimPlusin ja on [[gc.serverrules|palvelimen sääntö]]; sen avulla myös EpicLootin [[gc.kisten.table|lumouspöytä arkuista]] voi maksaa."
+  },
+  "gc.kisten.inputchests": {
+    "title": "Sisääntuloarkut",
+    "short": "Arkut, joista rakennus tai lumouspöytä hakee materiaalinsa kaikkien ympäröivien arkkujen sijaan.",
+    "body": "Jos rakennuksen raaka-aineella tai polttoaineella on sisääntuloarkkuja, ValheimPlusin automaatio ottaa sen vain niistä; mille ei ole määritystä, se tulee edelleen kaikista arkuista kantamalla. EpicLootin lumouspöydällä on yksi sisääntuloarkkujen joukko kaikelle [[gc.kisten.table|materiaalille]].\n\nNapsauta [[gc.kisten.stationmenu|rakennusvalikossa]] ”Valitse” ja sitten arkkua, oikea napsautus peruu. Arkun täytyy olla julkinen, samojen suojeluskivien alueella kuin rakennus ja enintään {gc_kisten_stationchests_distance} päässä; [[gc.kisten.linked|yhdistetty arkku]] tuo koko ryhmänsä mukanaan. Alt+L:llä [[gc.schloesser.chestlock|lukitut arkut]] eivät koskaan lasketa.",
+    "aliases": [
+      "Sisääntuloarkut",
+      "sisääntuloarkku"
+    ]
+  },
+  "gc.kisten.table": {
+    "title": "Lumouspöytä arkuista",
+    "short": "EpicLootin lumouspöytä maksaa kustannukset ensin repustasi, sitten arkuista.",
+    "body": "Jos repussasi ei ole tarpeeksi materiaalia, kolikoita tai riimuja EpicLootin lumouspöydällä, pöytä maksaa loput arkuista. Ilman määritystä se käyttää kuten ValheimPlus valmistaessa (Craft from Chest) kaikkia arkkuja sen kantamalla ja sen asetusten mukaan; jos Craft from Chest on pois päältä, se pysyy repussasi. Jos valitset pöydällä Shift+E:llä [[gc.kisten.inputchests|sisääntuloarkut]], se maksaa vain niistä, vaikka Craft from Chest olisi pois päältä.\n\nAlt+L:llä [[gc.schloesser.chestlock|lukitut arkut]] ja [[gc.schloesser.red|punaisella lukitut]] esineet eivät koskaan maksa. Arkkujen esineet eivät näy uhraus- tai lumouslistoilla, ne vain kattavat kustannuksia.",
+    "aliases": [
+      "Materiaali lumouspöydälle"
+    ]
+  },
+  "gc.kisten.stationchests_table": {
+    "title": "EpicLootin lumouspöytä arkuista",
+    "short": "Palvelimen sääntö: EpicLootin lumouspöytä saa maksaa kustannukset myös arkuista.",
+    "body": "Tällä hetkellä {gc_kisten_stationchests_table}. Miten se toimii, kerrotaan kohdassa [[gc.kisten.table]]. Se vaatii EpicLootin ja ValheimPlusin, päälle kytketyt [[gc.kisten.stationchests|sisääntulo- ja ulostuloarkut]] ja modin myös palvelimella; asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.kisten.keepone": {
+    "title": "Yksi jää arkkuun",
+    "short": "Palvelimen sääntö: kun ValheimPlus ottaa arkuista, jokaista lajia jää yksi kappale sisälle.",
+    "body": "Tällä hetkellä {gc_kisten_keepone}. Kun valmistetaan arkuista, täytetään tulia, sulatusuuneja, ruoanlaittopisteitä, käymisastioita ja suojageneraattoreita, EpicLootin lumouspöydällä ja [[gc.kisten.stationchests|sisääntulo- ja ulostuloarkkujen]] kautta, jokaista lajia jää yksi kappale jokaiseen arkkuun. Näin arkku tietää edelleen, mitä sinne kuuluu, ja pinojen asetus ja lajittelu panevat tämän lajin takaisin sinne. Viimeistä kappaletta ei lasketa valmistuksessa. Jos arkussa on punaisella [[gc.schloesser.itemlock|lukittu]] kappale tätä lajia, loput saa viedä. Mitä otat itse ulos ja ”Ota kaikki” eivät kuulu tähän. Milloin sääntö pätee, asetetaan sen alla: valmistettaessa ja rakennettaessa, koneille, lumouspöydällä. Se vaatii ValheimPlusin; asetukset ovat [[gc.serverrules|palvelimen sääntöjä]]."
+  }
+}

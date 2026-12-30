@@ -1,0 +1,18 @@
+{
+  "$locale": "lv",
+  "gc.stackfix": {
+    "title": "Automātiskās kaudzēšanas labojums priekš ValheimPlus",
+    "short": "ValheimPlus automātiskā kaudzēšana noliek glabāšanā arī bruņas, rotaslietas un EpicLoot mantas; ātrā josla paliek aizsargāta.",
+    "body": "Modifikācija pievieno divas funkcijas: [[gc.stackfix.stackfix|bruņu, rotaslietu un EpicLoot materiālu glabāšana]], kas darbojas tikai ar ValheimPlus, un [[gc.stackfix.hotbar|ātrās joslas aizsardzība]]. Tā pieder pie pakotnes **ValheimPlusPlus** ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nIestati to [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]]."
+  },
+  "gc.stackfix.stackfix": {
+    "title": "Bruņu, rotaslietu un EpicLoot materiālu glabāšana",
+    "short": "ValheimPlus automātiskā kaudzēšana atkal noliek bruņas, vairogus, rotaslietas un EpicLoot materiālus atbilstošās kastēs.",
+    "body": "Ja ValheimPlus ir iestatīts automātiskās kaudzēšanas laikā ignorēt ekipējumu, tas izlaiž katru uzvelkamo mantu, tāpēc EpicLoot mantas nekad nenonāk kastē, pat ja tajā ir tā pati manta. Ar šo funkciju bruņas, vairogi un rotaslietas, arī maģiskās, atkal nonāk kastēs, kurās ir tā pati manta. Tas pats attiecas uz EpicLoot materiāliem, piemēram, putekļiem, esencēm, reaģentiem, rūnakmeņiem un lauskakmeņiem, ko ValheimPlus marķējuma dēļ uzskata par munīciju.\n\nIeroči, rīki, lāpas un īsta munīcija joprojām seko ValheimPlus uzstādījumam. Uzvilktās mantas, ja vēlies, [[gc.stackfix.hotbar|ātrā josla]] un [[gc.schloesser.itemlock|fiksētās mantas]] paliek tavā inventārā."
+  },
+  "gc.stackfix.hotbar": {
+    "title": "Aizsargāt ātro joslu",
+    "short": "Mantas inventāra augšējā rindā kaudzējot nekad nenonāk kastēs.",
+    "body": "Tas attiecas uz jebkuru kaudzēšanu no tava inventāra kastēs, ar ValheimPlus vai bez tā: pogu “Novietot kaudzes”, E turēšanu pie kastes un ValheimPlus automātisko kaudzēšanu. Tā rīki, ieroči un ēdiens uz taustiņiem no 1 līdz 8 paliek pie tevis. Atsevišķas mantas jebkur aizsargā ar [[gc.schloesser.itemlock|slēdzenēm]]."
+  }
+}

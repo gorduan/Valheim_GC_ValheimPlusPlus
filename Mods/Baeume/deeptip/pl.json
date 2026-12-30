@@ -1,0 +1,32 @@
+{
+  "$locale": "pl",
+  "gc.baeume": {
+    "title": "Drzewa odrastają",
+    "short": "Pnie drzew odrastają w drzewo po czasie wzrostu sadzonki.",
+    "body": "Mod sprawia, że ścięte drzewa [[gc.baeume.treeregrow|odrastają]]: po czasie oczekiwania pień zamienia się z powrotem w to samo drzewo. Należy do pakietu **ValheimPlusPlus** ([[gc.kern.stufe|poziom]] 4 „GC lekki”), a potrzebują go serwer i wszyscy gracze.\n\nPrzełącznik i czasy oczekiwania to [[gc.serverrules|reguły serwera]]; tylko [[gc.baeume.treeregrowhover|pozostały czas na pniach]] ustawiasz sam.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Drzewa odrastają",
+    "short": "Pnie zamieniają się z powrotem w to samo drzewo po czasie wzrostu jego sadzonki.",
+    "body": "Gdy drzewo zostanie ścięte, jego pień zapamiętuje, jakie drzewo tam stało, i po czasie oczekiwania sprawia, że pojawia się ono ponownie z animacją wzrostu. Czas oczekiwania odpowiada odpowiedniej sadzonce w grze; drzewa bez sadzonki, na przykład na [[valheim.biome.swamp|Mokradłach]] lub [[valheim.biome.ashlands|Ziemiach Popiołów]], potrzebują {gc_baeume_treeregrow_fallback}, a [[gc.baeume.treeregrow_override|stały czas oczekiwania]] zastępuje oba. Czas płynie jako czas gry i jest zapisany w pniu, także po ponownym uruchomieniu.\n\nJeśli usuniesz pień lub zbudujesz coś bezpośrednio na nim, nic nie odrośnie. Pnie z generowania świata pozostają pniami."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Stały czas oczekiwania",
+    "short": "0 oznacza czas wzrostu sadzonki; powyżej 0 ten czas gry obowiązuje wszystkie drzewa.",
+    "body": "Obecnie {gc_baeume_treeregrow_override}. Przy 0 każdy pień czeka tak długo, jak sadzonka jego drzewa; jeśli inny mod zmienia ten czas, obowiązuje jego wartość. Powyżej 0 czas dotyczy wszystkich drzew, także tych bez sadzonki; jeden dzień w Valheimie trwa 30 minut. Stałe czasy różnią się o [[gc.baeume.treeregrow_spread|losowe odchylenie]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Losowe odchylenie",
+    "short": "Rozprasza stałe czasy oczekiwania, aby nie wszystkie drzewa odrastały jednocześnie.",
+    "body": "Obecnie {gc_baeume_treeregrow_spread}; 0,25 oznacza plus minus 25 %. Dotyczy [[gc.baeume.treeregrow_override|stałego czasu oczekiwania]] oraz czasu bez sadzonki, ponieważ czasy sadzonek mają już własny rozrzut."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Pozostały czas na pniach",
+    "short": "Tekst po najechaniu na pień pokazuje, kiedy drzewo odrośnie.",
+    "body": "Gdy patrzysz na pień, jego stan wyświetla się tak jak przy roślinach: pozostały czas, „odrośnie lada chwila” lub „zablokowane przez element budowli”. Pnie, które nie [[gc.baeume.treeregrow|odrastają]], nie pokazują nic z tego. To wyświetlanie jest twoim własnym ustawieniem."
+  }
+}

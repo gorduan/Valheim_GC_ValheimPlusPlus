@@ -1,0 +1,21 @@
+{
+  "$locale": "tr",
+  "gc.basisessen": {
+    "title": "Üste daha az açlık (mod)",
+    "short": "Yiyecekler, bir tezgâhın yanında ve nazarlığın içinde daha yavaş tükenir.",
+    "body": "Mod, [[gc.basisessen.basefood|üste daha az açlık]] getirir: bir tezgâhın veya aktif bir nazarlığın menzilindeyken yiyeceğin daha uzun sürer. **ValheimPlusPlus** paketine ([[gc.kern.stufe|seviye]] 4 “GC hafif”) aittir; sunucunun ve tüm oyuncuların buna ihtiyacı vardır ve tüm değerleri [[gc.serverrules|sunucu kurallarıdır]].\n\nOyunu kolaylaştırdığı için, açıkken [[gc.kern.bossscale|boss ilerlemesine]] yenilen her boss başına %1 telafi ekler; çalışan tüm modların en yüksek değeri geçerlidir.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Üste daha az açlık",
+    "short": "Yiyecekler, bir tezgâhın veya aktif bir nazarlığın menzilinde daha uzun sürer.",
+    "body": "Bir [[valheim.station.workbench|tezgâhın]] inşa yarıçapı içinde açlık kaybın {gc_basisessen_basefood_workbench} azalır, böylece [[valheim.food.food|yiyeceğin]] daha uzun sürer; aktif bir nazarlığın içinde {gc_basisessen_basefood_ward} azalır. %100 hiç açlık kaybı olmaması demektir ve ikisinin de alanında duruyorsan büyük olan değer geçerlidir.\n\nVarsayılan olarak yalnızca tezgâh bir istasyon sayılır ve yalnızca [[gc.basisessen.basefood_access|erişimin]] olan nazarlıklar sayılır. Yiyecek süresini değiştiren diğer modlar, örneğin ValheimPlus, çalışmaya devam eder; tasarruf bunların üstüne eklenir."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Yalnızca erişimin olan nazarlıklar",
+    "short": "Yalnızca kendi nazarlıkların veya izin verilen nazarlıklar açlığı azaltır.",
+    "body": "Açık: yalnızca erişimin olan aktif bir nazarlık sayılır, yani kendinin ya da izinli olduğun bir nazarlık. Kapalı: başkasının olanlar da dahil, her aktif nazarlık sayılır. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  }
+}

@@ -1,0 +1,9 @@
+# texte.French.yml - French. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Un exemplaire reste dans le coffre"
+vpp_t_keepone_desc: "Quand ValheimPlus prend dans des coffres (fabrication, feux, fonderies, postes de cuisine, fermenteurs, table d'enchantement, coffres d'entrée et de sortie), un exemplaire de chaque type reste dans le coffre, pour le tri et Objets similaires."
+vpp_t_keepone_craft_name: "… lors de la fabrication et de la construction"
+vpp_t_keepone_craft_desc: "Aussi quand vous fabriquez ou construisez depuis les coffres (Craft from Chest de ValheimPlus)."
+vpp_t_keepone_machines_name: "… pour les machines"
+vpp_t_keepone_machines_desc: "Aussi quand les feux, fonderies, postes de cuisine, fermenteurs et générateurs de bouclier se réapprovisionnent depuis les coffres, y compris via les coffres d'entrée et de sortie."
+vpp_t_keepone_table_name: "… à la table d'enchantement"
+vpp_t_keepone_table_desc: "Aussi quand la table d'enchantement EpicLoot paie depuis les coffres."

@@ -1,0 +1,32 @@
+{
+  "$locale": "cs",
+  "gc.baeume": {
+    "title": "Stromy znovu rostou (mod)",
+    "short": "Pařezy po době růstu sazenice znovu vyrostou ve strom.",
+    "body": "Mod nechá pokácené stromy [[gc.baeume.treeregrow|znovu vyrůst]]: po čekací době se z pařezu stane znovu stejný strom. Patří do balíčku **ValheimPlusPlus** ([[gc.kern.stufe|úroveň]] 4 „GC lehká“) a potřebují ho server i všichni hráči.\n\nVypínač a čekací doby jsou [[gc.serverrules|pravidla serveru]]; jen [[gc.baeume.treeregrowhover|zbývající čas na pařezech]] si nastavuješ sám.",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "Stromy znovu rostou",
+    "short": "Pařezy se po době růstu své sazenice znovu změní ve stejný strom.",
+    "body": "Když je strom pokácen, jeho pařez si pamatuje, jaký strom tam stál, a po čekací době ho nechá s animací růstu znovu objevit. Čekací doba odpovídá příslušné sazenici ve hře; stromy bez sazenice, například v [[valheim.biome.swamp|Bažině]] nebo v [[valheim.biome.ashlands|Zemi Popelu]], potřebují {gc_baeume_treeregrow_fallback} a [[gc.baeume.treeregrow_override|pevná čekací doba]] nahradí obojí. Čas běží ve hře a je uložen v pařezu, i přes restarty.\n\nPokud pařez odstraníš nebo na něm přímo něco postavíš, nic nevyroste. Pařezy z generování světa zůstávají pařezy."
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "Pevná čekací doba",
+    "short": "0 použije dobu růstu sazenice; nad 0 platí tato herní doba pro všechny stromy.",
+    "body": "Nastaveno je {gc_baeume_treeregrow_override}. Při 0 čeká každý pařez tak dlouho jako sazenice jeho stromu; pokud tuto dobu změní jiný mod, platí jeho hodnota. Nad 0 platí tato doba pro všechny stromy, i ty bez sazenice; jeden den ve Valheimu trvá 30 minut. Pevné doby kolísají o [[gc.baeume.treeregrow_spread|náhodnou odchylku]]."
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "Náhodná odchylka",
+    "short": "Rozptýlí pevné čekací doby: stromy znovu rostou v různou dobu, ne všechny najednou.",
+    "body": "Nastaveno je {gc_baeume_treeregrow_spread}; 0,25 znamená plus minus 25 %. Platí pro [[gc.baeume.treeregrow_override|pevnou čekací dobu]] a dobu bez sazenice, protože doby sazenic mají už svůj vlastní rozsah."
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "Zbývající čas na pařezech",
+    "short": "Text při najetí na pařez ukazuje, kdy strom znovu vyroste.",
+    "body": "Když se podíváš na pařez, zobrazí se jeho stav jako u rostlin: zbývající čas, „každou chvíli znovu vyroste“ nebo „blokováno stavebním dílem“. Pařezy, které [[gc.baeume.treeregrow|znovu nerostou]], nic z toho nezobrazují. Toto zobrazení je tvé vlastní nastavení."
+  }
+}

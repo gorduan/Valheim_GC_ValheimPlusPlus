@@ -1,0 +1,18 @@
+{
+  "$locale": "ja",
+  "gc.stackfix": {
+    "title": "ValheimPlus用オートスタック修正",
+    "short": "ValheimPlusのオートスタックが、アーマー、装飾品、EpicLootのアイテムも収納できるようになります。ホットバーは保護されたままです。",
+    "body": "このModには2つの機能があります。ValheimPlusがある場合にのみ動作する[[gc.stackfix.stackfix|アーマー、装飾品、EpicLoot素材の収納]]と、[[gc.stackfix.hotbar|ホットバーの保護]]です。**ValheimPlusPlus**パッケージ（[[gc.kern.stufe|レベル]]3「バニラ+」）に含まれ、自分の側でのみ動作します。サーバーが許可するレベルがそれより低い場合、そのサーバーではオフになります。\n\n設定は[[gc.option|GC Optionメニュー]]で行います。Mod全体は[[gc.modswitch|Mod]]タブでオフにできます。"
+  },
+  "gc.stackfix.stackfix": {
+    "title": "アーマー、装飾品、EpicLoot素材を収納する",
+    "short": "ValheimPlusのオートスタックが、アーマー、盾、装飾品、EpicLoot素材を、再び該当するチェストに入れます。",
+    "body": "ValheimPlusがオートスタックで装備を除外する設定になっている場合、装備可能なアイテムはすべてスキップされるため、チェストに同じアイテムがあってもEpicLootのアイテムがチェストに入ることはありません。この機能があれば、アーマー、盾、装飾品（魔法のものも含む）が、同じアイテムの入っているチェストに再び入るようになります。同様に、ダスト、エッセンス、試薬、ルーンストーン、欠片などのEpicLoot素材も入ります。これらは、ValheimPlusがタグのせいで弾薬と誤認するものです。\n\n武器、道具、松明、本物の弾薬は、引き続きValheimPlusの設定に従います。装備中のアイテム、お好みで[[gc.stackfix.hotbar|ホットバー]]、そして[[gc.schloesser.itemlock|ロックされたアイテム]]はインベントリに残ります。"
+  },
+  "gc.stackfix.hotbar": {
+    "title": "ホットバーを保護する",
+    "short": "インベントリの一番上の行にあるアイテムは、スタックしてもチェストに入りません。",
+    "body": "これは、ValheimPlusの有無にかかわらず、自分のインベントリからチェストへのすべてのスタックに適用されます。「スタックを置く」ボタン、チェストでのEの長押し、ValheimPlusのオートスタックが対象です。そのため、1～8キーにある道具、武器、食物は手元に残ります。個別のアイテムは、どこでも[[gc.schloesser.itemlock|ロック]]で保護できます。"
+  }
+}

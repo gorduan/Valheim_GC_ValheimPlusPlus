@@ -1,0 +1,21 @@
+{
+  "$locale": "lt",
+  "gc.basisessen": {
+    "title": "Mažiau alkio bazėje (modifikacija)",
+    "short": "Maistas prie darbo stalo ir apsauginio akmens zonoje senka lėčiau.",
+    "body": "Modifikacija suteikia [[gc.basisessen.basefood|mažiau alkio bazėje]]: darbo stalo ar aktyvaus apsauginio akmens zonoje jūsų maistas išsilaiko ilgiau. Ji priklauso paketui **ValheimPlusPlus** ([[gc.kern.stufe|lygis]] 4 „GC lengvas“); jos reikia serveriui ir visiems žaidėjams, o visos jos vertės yra [[gc.serverrules|serverio taisyklės]].\n\nKadangi ji žaidimą palengvina, kol įjungta, prie [[gc.kern.bossscale|bosų progreso]] prideda kompensaciją po 1 % už kiekvieną nugalėtą bosą; skaičiuojama aukščiausia visų veikiančių modifikacijų vertė.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Mažiau alkio bazėje",
+    "short": "Maistas išsilaiko ilgiau darbo stalo ar aktyvaus apsauginio akmens zonoje.",
+    "body": "[[valheim.station.workbench|Darbo stalo]] statymo spinduliu jūsų alkio nuostolis sumažėja {gc_basisessen_basefood_workbench}, taigi jūsų [[valheim.food.food|maistas]] išsilaiko ilgiau; aktyvaus apsauginio akmens zonoje – {gc_basisessen_basefood_ward}. 100 % reiškia visai jokio alkio nuostolio, o jei stovite abiejose zonose, taikoma didesnė vertė.\n\nPagal numatymą stotimi laikomas tik darbo stalas ir tik apsauginiai akmenys, prie kurių turite [[gc.basisessen.basefood_access|prieigą]]. Kitos modifikacijos, keičiančios maisto trukmę, pavyzdžiui, ValheimPlus, ir toliau veikia; sutaupymas pridedamas papildomai."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Tik apsauginiai akmenys su prieiga",
+    "short": "Alkį mažina tik jūsų paties ar leidžiami apsauginiai akmenys.",
+    "body": "Įjungta: skaičiuojamas tik aktyvus apsauginis akmuo, prie kurio turite prieigą, tai yra jūsų paties arba toks, kuriame jums leista. Išjungta: skaičiuojamas kiekvienas aktyvus apsauginis akmuo, taip pat svetimas. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "is",
+  "gc.basisessen": {
+    "title": "Minna hungur í bækistöð (mod)",
+    "short": "Matur klárast hægar við vinnustöð og innan varnarsteins.",
+    "body": "Modið færir [[gc.basisessen.basefood|minna hungur í bækistöð]]: innan drægni vinnustöðvar eða virks varnarsteins endist maturinn þinn lengur. Það tilheyrir pakkanum **ValheimPlusPlus** ([[gc.kern.stufe|stig]] 4 „GC létt“); netþjónninn og allir spilarar þurfa það, og öll gildi þess eru [[gc.serverrules|netþjónareglur]].\n\nÞar sem það gerir leikinn auðveldari bætir það við 1 % jöfnun fyrir hvern sigraðan yfirmann við [[gc.kern.bossscale|framvindu yfirmanna]] meðan kveikt er á því; hæsta gildi allra mod sem eru í gangi gildir.",
+    "see": [
+      "gc.basisessen.basefood_access"
+    ]
+  },
+  "gc.basisessen.basefood": {
+    "title": "Minna hungur í bækistöð",
+    "short": "Matur endist lengur innan drægni vinnustöðvar eða virks varnarsteins.",
+    "body": "Innan byggingarradíusar [[valheim.station.workbench|vinnustöðvar]] minnkar hungurtap þitt um {gc_basisessen_basefood_workbench}, svo [[valheim.food.food|maturinn]] þinn endist lengur; innan virks varnarsteins minnkar það um {gc_basisessen_basefood_ward}. 100 % þýðir ekkert hungurtap, og ef þú stendur á báðum svæðum gildir hærra gildið.\n\nSjálfgefið telst aðeins vinnustöðin sem stöð, og aðeins varnarsteinar sem þú hefur [[gc.basisessen.basefood_access|aðgang]] að. Önnur mod sem breyta tímalengd matar, eins og ValheimPlus, virka áfram; sparnaðurinn bætist ofan á."
+  },
+  "gc.basisessen.basefood_access": {
+    "title": "Aðeins varnarsteinar með aðgang",
+    "short": "Aðeins þínir eigin eða leyfilegir varnarsteinar draga úr hungri.",
+    "body": "Kveikt: aðeins virkur varnarsteinn sem þú hefur aðgang að telst með, það er þinn eigin eða einn þar sem þú ert leyfilegur. Slökkt: allir virkir varnarsteinar teljast, líka annarra. Stillingin er [[gc.serverrules|netþjónaregla]]."
+  }
+}

@@ -1,0 +1,9 @@
+# texte.Serbian.yml - Serbian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+vpp_t_keepone_name: "Jedan komad ostaje u sanduku"
+vpp_t_keepone_desc: "Kada ValheimPlus uzima iz sanduka (izrada, vatre, topionice, mesta za kuvanje, fermentori, sto za očaravanje, ulazni i izlazni sanduci), po jedan komad svake vrste ostaje u sanduku, za sortiranje i odlaganje gomila."
+vpp_t_keepone_craft_name: "… pri izradi i građenju"
+vpp_t_keepone_craft_desc: "Takođe kada izrađuješ ili gradiš iz sanduka (ValheimPlus Craft from Chest)."
+vpp_t_keepone_machines_name: "… kod mašina"
+vpp_t_keepone_machines_desc: "Takođe kada se vatre, topionice, mesta za kuvanje, fermentori i generator štita dopunjuju iz sanduka, i preko ulaznih i izlaznih sanduka."
+vpp_t_keepone_table_name: "… kod stola za očaravanje"
+vpp_t_keepone_table_desc: "Takođe kada EpicLoot sto za očaravanje plaća iz sanduka."

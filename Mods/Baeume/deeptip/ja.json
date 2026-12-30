@@ -1,0 +1,32 @@
+{
+  "$locale": "ja",
+  "gc.baeume": {
+    "title": "木が再び育つ",
+    "short": "切り株は、苗木の成長時間が経つと再び木に育ちます。",
+    "body": "このModは、伐採した木が[[gc.baeume.treeregrow|再び育つ]]ようにします。待ち時間が経つと、切り株は同じ木に戻ります。**ValheimPlusPlus**パッケージ（[[gc.kern.stufe|レベル]]4「GCライト」）に含まれ、サーバーと全プレイヤーに必要です。\n\nスイッチと待ち時間は[[gc.serverrules|サーバールール]]です。[[gc.baeume.treeregrowhover|切り株の残り時間]]の表示だけは、自分で設定できます。",
+    "see": [
+      "gc.baeume.treeregrow_override",
+      "gc.baeume.treeregrow_spread"
+    ]
+  },
+  "gc.baeume.treeregrow": {
+    "title": "木が再び育つ",
+    "short": "切り株は、苗木の成長時間が経つと同じ木に戻ります。",
+    "body": "木を伐採すると、切り株がそこに立っていた木を記憶しており、待ち時間が経つと成長アニメーションとともにその木が再び現れます。待ち時間はゲーム内の対応する苗木のものと同じです。苗木のない木（たとえば[[valheim.biome.swamp|沼]]や[[valheim.biome.ashlands|灰の地]]の木）には{gc_baeume_treeregrow_fallback}かかり、[[gc.baeume.treeregrow_override|固定の待ち時間]]を設定すると両方ともそちらに置き換わります。時間はゲーム内時間で進み、再起動しても切り株に保存されます。\n\n切り株を壊したり、そのすぐ上に何かを建てたりすると、何も育ちません。ワールド生成時からある切り株は、切り株のままです。"
+  },
+  "gc.baeume.treeregrow_override": {
+    "title": "固定の待ち時間",
+    "short": "0なら苗木の成長時間を使い、0より大きいとこのゲーム内時間がすべての木に適用されます。",
+    "body": "現在は{gc_baeume_treeregrow_override}です。0の場合、各切り株は自分の木の苗木と同じだけ待ちます。他のModがその時間を変更している場合は、その値が適用されます。0より大きい場合は、苗木のない木も含め、すべての木にその時間が適用されます。Valheimの1日は30分です。固定の待ち時間は、[[gc.baeume.treeregrow_spread|ランダムなばらつき]]の分だけ変動します。"
+  },
+  "gc.baeume.treeregrow_spread": {
+    "title": "ランダムなばらつき",
+    "short": "固定の待ち時間にばらつきを与え、木が再び育つタイミングが一斉にならないようにします。",
+    "body": "現在は{gc_baeume_treeregrow_spread}です。0.25は±25%を意味します。[[gc.baeume.treeregrow_override|固定の待ち時間]]と、苗木のない木の待ち時間に適用されます。苗木の時間には、すでに独自の幅があるためです。"
+  },
+  "gc.baeume.treeregrowhover": {
+    "title": "切り株の残り時間",
+    "short": "切り株にカーソルを合わせたときのテキストに、木が再び育つ時期が表示されます。",
+    "body": "切り株を見ると、植物と同じようにその状態が表示されます。残り時間、「まもなく再び育つ」、または「建築パーツが邪魔をしている」のいずれかです。[[gc.baeume.treeregrow|再び育たない]]切り株には、これらは表示されません。この表示は自分用の設定です。"
+  }
+}

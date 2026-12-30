@@ -1,0 +1,51 @@
+{
+  "$locale": "zh-tw",
+  "gc.schloesser": {
+    "title": "鎖",
+    "short": "給物品使用的白色與紅色鎖，以及讓寶箱不受 ValheimPlus 自動化影響的鎖。",
+    "body": "此模組新增兩項功能：使用[[gc.schloesser.white|白色]]與[[gc.schloesser.red|紅色鎖]]的[[gc.schloesser.itemlock|物品鎖]]，以及[[gc.schloesser.chestlock|防止自動化的寶箱鎖]]。搭配 EpicLoot 時，這些鎖在[[gc.schloesser.epicloot|附魔台]]也能提供保護。\n\n它屬於 **ValheimPlusPlus** 套件（[[gc.kern.stufe|等級]] 2「原版」）。物品鎖只要你這端有此模組就能運作，寶箱鎖則伺服器上也需要它；若伺服器有此模組，所有玩家也都需要。請在 [[gc.option|GC Option 選單]]中設定。",
+    "see": [
+      "gc.schloesser.itemlock_grave"
+    ]
+  },
+  "gc.schloesser.itemlock": {
+    "title": "鎖定物品",
+    "short": "Alt + 點擊左鍵會在物品上加白色鎖，Alt + 點擊右鍵則加紅色鎖。",
+    "body": "按住鎖定按鍵（目前為 {gc_schloesser_itemlock_key}）並點擊物品：點擊左鍵會設定或解除[[gc.schloesser.white|白色鎖]]，點擊右鍵則是[[gc.schloesser.red|紅色鎖]]。這在你自己的物品欄以及打開的寶箱、推車與船中都有效；欄位角落的鎖圖示與提示中的一行文字會顯示鎖定狀態。\n\n已鎖定的物品會保留它的欄位：堆疊與「全部拿取」不會動它，而死亡後它們會回到[[gc.schloesser.itemlock_grave|原本的欄位]]。鎖會在存檔、丟下、撿起與升級後保留。搭配 EpicLoot 時，它在[[gc.schloesser.epicloot|附魔台]]也能提供保護。"
+  },
+  "gc.schloesser.white": {
+    "title": "白色鎖",
+    "short": "物品會保留它的欄位：不會被存入或排序，死亡後會回到原欄位。",
+    "body": "以白色鎖定的物品不會在堆疊時被放進寶箱（放置物品堆、按住 E、ValheimPlus 的自動堆疊），而且在從寶箱與載具「全部拿取」時會留在原處。排序與銷毀都不會動它，而你清空墓碑時，它會回到[[gc.schloesser.itemlock_grave|原本的欄位]]。\n\n製作與建造可以消耗它；如果絕不能發生這種情況，請使用[[gc.schloesser.red|紅色鎖]]。預設情況下，同類的新物品會進入白色鎖定的堆疊。在 EpicLoot 附魔台，它受到[[gc.schloesser.epicloot|保護]]，但仍可在那裡支付費用。",
+    "aliases": [
+      "白色鎖"
+    ]
+  },
+  "gc.schloesser.red": {
+    "title": "紅色鎖",
+    "short": "與白色鎖相同，而且製作、升級與建造永遠不會使用該物品，即使在寶箱中也一樣。",
+    "body": "以紅色鎖定的物品不會計入製作、升級與建造，即使透過 ValheimPlus 的「Craft from Chest」也一樣，數量顯示也會略過它。ValheimPlus 的機器，例如冶煉爐、烤爐或營火，不會從寶箱取走它。其他部分都與[[gc.schloesser.white|白色鎖]]相同。\n\n預設情況下，同類的新物品會有自己的堆疊；如果它們確實進入紅色鎖定的堆疊，也會被鎖定。在 EpicLoot 附魔台，以紅色鎖定的物品[[gc.schloesser.epicloot|絕不會支付]]。",
+    "aliases": [
+      "紅色鎖"
+    ]
+  },
+  "gc.schloesser.epicloot": {
+    "title": "附魔台上的鎖",
+    "short": "搭配 EpicLoot 時，已鎖定的物品不會被提供用於獻祭、解除附魔、鑑定，也不會作為符文來源。",
+    "body": "EpicLoot 附魔台中每個會消耗物品或從物品取走東西的視窗，都會略過帶有[[gc.schloesser.white|白色]]或[[gc.schloesser.red|紅色鎖]]的物品：獻祭、解除附魔、鑑定、取出符文，以及作為來源的符文與套裝符文。對已鎖定物品進行附魔與強化仍然允許，因為物品只是被改變，並未被消耗。\n\n支付時的規則與製作相同：以白色鎖定的物品可以支付費用，以紅色鎖定的則絕不行。沒有 EpicLoot 時，一切不變。"
+  },
+  "gc.schloesser.itemlock_grave": {
+    "title": "死亡後回到原欄位",
+    "short": "你清空自己的墓碑時，所有物品都會回到原本的欄位。",
+    "body": "這也包括快捷列（1–8）。如果欄位中已經放了其他東西，那件東西會移到空欄位，盡可能不放在快捷列。若沒有空欄位，已鎖定的物品會與之交換位置，被擠開的物品會留在墓碑中；未鎖定的物品則不會擠開任何東西。配備中的物品與任務物品絕不會以這種方式進入墓碑。訊息會告訴你有多少物品回來了、多少被移動；放不進物品欄的東西，會像原版一樣留在墓碑中。"
+  },
+  "gc.schloesser.chestlock": {
+    "title": "鎖定寶箱以防自動化",
+    "short": "Alt+L 會讓寶箱不受 ValheimPlus 機器、從寶箱製作與自動堆疊影響。",
+    "body": "注視一個已建造的寶箱並按下 Alt+L（可調整）：它會被鎖定，不參與自動化，再按一次即可解除。這樣 ValheimPlus 就不會從中取走燃料或礦石，也不會把成品放進去，也不會把它用於 Craft from Chest 與自動堆疊；GC 模組也不會動它。寶箱的游標提示文字會顯示「已為自動化鎖定」。\n\n此鎖是一項[[gc.serverrules|伺服器規則]]，伺服器上也需要安裝此模組；選單中只有搭配 ValheimPlus 時才會列出它。",
+    "aliases": [
+      "自動化鎖",
+      "已為自動化鎖定"
+    ]
+  }
+}
